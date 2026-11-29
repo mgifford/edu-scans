@@ -8,11 +8,11 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 16,569 scanned pages. Legacy only: 5,528 (33.4%), Modern only: 37 (0.2%), Mixed: 2,866 (17.3%), No Social: 7,718 (46.6%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 195.281,159.323 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,528 (34.2%)</title></path>
-<path d="M 120,110 L 195.281,159.323 A 90,90 0 0,1 194.563,160.402 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 37 (0.2%)</title></path>
-<path d="M 120,110 L 194.563,160.402 A 90,90 0 0,1 107.556,199.136 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,866 (17.7%)</title></path>
-<path d="M 120,110 L 107.556,199.136 A 90,90 0 0,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 7,718 (47.8%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 16,569 scanned pages. Legacy only: 5,530 (33.4%), Modern only: 37 (0.2%), Mixed: 2,866 (17.3%), No Social: 7,725 (46.6%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 195.302,159.292 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,530 (34.2%)</title></path>
+<path d="M 120,110 L 195.302,159.292 A 90,90 0 0,1 194.585,160.370 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 37 (0.2%)</title></path>
+<path d="M 120,110 L 194.585,160.370 A 90,90 0 0,1 107.650,199.149 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,866 (17.7%)</title></path>
+<path d="M 120,110 L 107.650,199.149 A 90,90 0 0,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 7,725 (47.8%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
 <text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (34.2%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
@@ -25,27 +25,27 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-11-28 14:10 UTC — last scan: 2026-11-28_
+_Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-28_
 
-**36** scan batches run
+**37** scan batches run
 
-**12,726** of **23,026** available pages scanned (**55.3%** coverage)
-**11,769** of **12,726** scanned pages were reachable (**92.5%**)
+**12,726** of **24,094** available pages scanned (**52.8%** coverage)
+**11,770** of **12,726** scanned pages were reachable (**92.5%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **2,955** | 23.2% | 25.1% |
-| ✖ X | **1,274** | 10.0% | 10.8% |
+| 🐦 Twitter | **2,956** | 23.2% | 25.1% |
+| ✖ X | **1,275** | 10.0% | 10.8% |
 | 👍 Facebook | **5,754** | 45.2% | 48.9% |
-| 💼 LinkedIn | **4,050** | 31.8% | 34.4% |
+| 💼 LinkedIn | **4,053** | 31.8% | 34.4% |
 
 **Modern / open social media** (decentralised or open platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🦋 Bluesky | **117** | 0.9% | 1.0% |
+| 🦋 Bluesky | **118** | 0.9% | 1.0% |
 | 🐘 Mastodon / Fediverse | **1,878** | 14.8% | 16.0% |
 
 <div style="clear:both;"></div>
@@ -61,7 +61,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Rank | Country | Sovereignty Score | No Social | Modern Only | Legacy Exposure | Tier |
 |------|---------|:-----------------:|:---------:|:-----------:|:---------------:|------|
 | 1 | Usa Edu Master Subdomains | 56.3% | 6,590 | 30 | 49.8% | 🥉 Growing |
-| 2 | Usa Edu Master | 38.9% | 1,100 | 7 | 85.6% | ⚠️ Legacy-heavy |
+| 2 | Usa Edu Master | 39.1% | 1,107 | 7 | 85.5% | ⚠️ Legacy-heavy |
 | 3 | Usa Edu Top100 | 31.1% | 28 | 0 | 90.0% | ⚠️ Legacy-heavy |
 
 ---
@@ -72,10 +72,10 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 
 | Country | Scanned | Available | Reachable | Sov. Score | No Social | Legacy-only | Twitter | X | Facebook | LinkedIn | Modern | Mixed | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|:----------:|-----------|-------------|---------|---|----------|----------|--------|-------|---------|----------|-------------|
-| Usa Edu Master | 3,749 | 3,763 | 2,848 | 38.9% | 1,100 | 1,507 | 1,226 | 460 | 2,427 | 1,688 | 7 | 936 | 58 | 922 | Oct 2026 – Nov 2026 |
-| Usa Edu Master Subdomains | 12,720 | 19,163 | 11,764 | 56.3% | 6,590 | 3,986 | 2,951 | 1,272 | 5,749 | 4,047 | 30 | 1,884 | 116 | 1,875 | Oct 2026 – Nov 2026 |
+| Usa Edu Master | 3,749 | 3,763 | 2,850 | 39.1% | 1,107 | 1,509 | 1,227 | 462 | 2,428 | 1,691 | 7 | 936 | 59 | 922 | Oct 2026 – Nov 2026 |
+| Usa Edu Master Subdomains | 12,720 | 20,231 | 11,764 | 56.3% | 6,590 | 3,986 | 2,951 | 1,272 | 5,749 | 4,047 | 30 | 1,884 | 116 | 1,875 | Oct 2026 – Nov 2026 |
 | Usa Edu Top100 | 100 | 100 | 90 | 31.1% | 28 | 35 | 47 | 27 | 81 | 64 | 0 | 46 | 8 | 43 | Oct 2026 – Nov 2026 |
-| **Total** | **16,569** | **23,026** | **14,702** | **52.7%** | **7,718** | **5,528** | **4,224** | **1,759** | **8,257** | **5,799** | **37** | **2,866** | **182** | **2,840** | — |
+| **Total** | **16,569** | **24,094** | **14,704** | **52.8%** | **7,725** | **5,530** | **4,225** | **1,761** | **8,258** | **5,802** | **37** | **2,866** | **183** | **2,840** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 

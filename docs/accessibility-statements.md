@@ -5,11 +5,11 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-11-28 14:10 UTC — last scan: 2026-11-28_
+_Stats as of 2026-11-29 14:13 UTC — last scan: 2026-11-29_
 
-**89** scan batches run
+**92** scan batches run
 
-**9,351** of **23,026** available domains scanned (**40.6%** coverage)
+**9,351** of **24,094** available domains scanned (**38.8%** coverage)
 **8,401** of **9,351** scanned domains were reachable (**89.8%**)
 **3,221** of **8,401** reachable domains have an accessibility statement (**38.3%**)
 **2,644** domains have the statement link in the footer (**82.1%** of domains with a statement)
@@ -27,9 +27,9 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Country | Domains | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
 | Usa Edu Master | 3,780 | 3,763 | 2,855 | 1,552 | 1,276 | 54.4% | Oct 2026 – Nov 2026 |
-| Usa Edu Master Subdomains | 9,345 | 19,163 | 8,394 | 3,206 | 2,631 | 38.2% | Oct 2026 – Nov 2026 |
+| Usa Edu Master Subdomains | 9,345 | 20,231 | 8,394 | 3,207 | 2,632 | 38.2% | Oct 2026 – Nov 2026 |
 | Usa Edu Top100 | 101 | 100 | 91 | 76 | 71 | 83.5% | Oct 2026 – Nov 2026 |
-| **Total** | **13,226** | **23,026** | **11,340** | **4,834** | **3,978** | **42.6%** | — |
+| **Total** | **13,226** | **24,094** | **11,340** | **4,835** | **3,979** | **42.6%** | — |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
 
