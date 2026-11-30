@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-08-20",
-    "total_available": 19984,
-    "accessibility_count": 12052,
-    "accessibility_pct": 60.3,
-    "social_count": 13058,
-    "social_pct": 65.3,
-    "technology_count": 13058,
-    "technology_pct": 65.3,
-    "third_party_js_count": 3070,
-    "third_party_js_pct": 15.4,
-    "lighthouse_count": 0,
-    "lighthouse_pct": 0.0
-  },
-  {
     "date": "2026-08-21",
     "total_available": 19984,
     "accessibility_count": 12092,
@@ -1254,6 +1240,20 @@
     "social_pct": 68.8,
     "technology_count": 16569,
     "technology_pct": 68.8,
+    "third_party_js_count": 3330,
+    "third_party_js_pct": 13.8,
+    "lighthouse_count": 7037,
+    "lighthouse_pct": 29.2
+  },
+  {
+    "date": "2026-11-30",
+    "total_available": 24094,
+    "accessibility_count": 13242,
+    "accessibility_pct": 55.0,
+    "social_count": 17320,
+    "social_pct": 71.9,
+    "technology_count": 17320,
+    "technology_pct": 71.9,
     "third_party_js_count": 3330,
     "third_party_js_pct": 13.8,
     "lighthouse_count": 7037,
