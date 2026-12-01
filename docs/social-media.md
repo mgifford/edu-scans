@@ -25,9 +25,9 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-11-30 16:53 UTC — last scan: 2026-11-30_
+_Stats as of 2026-12-01 23:50 UTC — last scan: 2026-11-30_
 
-**43** scan batches run
+**44** scan batches run
 
 **13,477** of **24,094** available pages scanned (**55.9%** coverage)
 **12,522** of **13,477** scanned pages were reachable (**92.9%**)
