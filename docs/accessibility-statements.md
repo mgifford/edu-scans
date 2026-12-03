@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
+_Stats as of 2026-12-03 04:58 UTC — last scan: 2026-12-02_
 
-**96** scan batches run
+**98** scan batches run
 
-**9,367** of **24,094** available domains scanned (**38.9%** coverage)
-**8,418** of **9,367** scanned domains were reachable (**89.9%**)
-**3,225** of **8,418** reachable domains have an accessibility statement (**38.3%**)
-**2,648** domains have the statement link in the footer (**82.1%** of domains with a statement)
+**9,392** of **24,094** available domains scanned (**39.0%** coverage)
+**8,444** of **9,392** scanned domains were reachable (**89.9%**)
+**3,228** of **8,444** reachable domains have an accessibility statement (**38.2%**)
+**2,651** domains have the statement link in the footer (**82.1%** of domains with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -27,9 +27,9 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Country | Domains | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
 | Usa Edu Master | 3,780 | 3,763 | 2,856 | 1,552 | 1,276 | 54.3% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,361 | 20,231 | 8,410 | 3,211 | 2,636 | 38.2% | Oct 2026 – Nov 2026 |
+| Usa Edu Master Subdomains | 9,386 | 20,231 | 8,436 | 3,214 | 2,639 | 38.1% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 100 | 91 | 76 | 71 | 83.5% | Oct 2026 – Nov 2026 |
-| **Total** | **13,242** | **24,094** | **11,357** | **4,839** | **3,983** | **42.6%** | — |
+| **Total** | **13,267** | **24,094** | **11,383** | **4,842** | **3,986** | **42.5%** | — |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
 

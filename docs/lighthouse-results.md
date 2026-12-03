@@ -5,18 +5,18 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
+_Stats as of 2026-12-03 04:58 UTC — last scan: 2026-12-02_
 
-**43** scan batches run
+**45** scan batches run
 
-**7,993** of **20,331** available pages audited (**39.3%** coverage)
-**7,398** successful audits (**92.6%** of audited)
+**8,147** of **20,331** available pages audited (**40.1%** coverage)
+**7,552** successful audits (**92.7%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
 | Performance | Accessibility | Best Practices | SEO |
 |:-----------:|:-------------:|:--------------:|:---:|
-| 92 | 92 | 81 | 83 |
+| 92 | 92 | 81 | 82 |
 
 ---
 
@@ -24,8 +24,8 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 
 | Country | Audited | Available | Perf | A11y | Best Practices | SEO | Last Scan |
 |---------|--------:|----------:|:----:|:----:|:--------------:|:---:|-----------|
-| Usa Edu Master Subdomains | 7,916 | 20,231 | 92 | 92 | 81 | 82 | 2026-12-01 |
-| Usa Edu Top100 | 100 | 100 | 85 | 95 | 77 | 92 | 2026-12-01 |
+| Usa Edu Master Subdomains | 8,071 | 20,231 | 92 | 92 | 81 | 82 | 2026-12-02 |
+| Usa Edu Top100 | 100 | 100 | 86 | 95 | 78 | 92 | 2026-12-02 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
@@ -36,7 +36,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <div class="lh-filter-bar">
 <label for="lh-institution-search" class="sr-only">Filter institutions</label>
 <input type="search" id="lh-institution-search" placeholder="Filter by institution name or domain…" aria-controls="lighthouse-institution-table">
-<span id="lh-institution-count" aria-live="polite">Showing 5,719 of 5,719 institutions</span>
+<span id="lh-institution-count" aria-live="polite">Showing 5,779 of 5,779 institutions</span>
 </div>
 
 <table id="lighthouse-institution-table">
@@ -53,8 +53,8 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 </thead>
 <tbody>
 <tr data-search="022e3553-cda3-4e37-af88-3087e9c9a9e3.iad.login.instructure.com 022e3553-cda3-4e37-af88-3087e9c9a9e3.iad.login.instructure.com"><td>022e3553-cda3-4e37-af88-3087e9c9a9e3.iad.login.instructure.com</td><td>022e3553-cda3-4e37-af88-3087e9c9a9e3.iad.login.instructure.com</td><td>4</td><td>93</td><td>100</td><td>94</td><td>45</td></tr>
-<tr data-search="05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com 05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com"><td>05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com</td><td>05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com</td><td>2</td><td>100</td><td>96</td><td>75</td><td>54</td></tr>
-<tr data-search="07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com 07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com"><td>07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com</td><td>07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com</td><td>2</td><td>100</td><td>95</td><td>92</td><td>91</td></tr>
+<tr data-search="05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com 05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com"><td>05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com</td><td>05e1a2e1-eadf-478c-8fca-cf6a625540f9.iad.login.instructure.com</td><td>3</td><td>100</td><td>96</td><td>76</td><td>54</td></tr>
+<tr data-search="07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com 07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com"><td>07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com</td><td>07da9245-791c-4bfa-800f-73a95dbe676d.iad.login.instructure.com</td><td>3</td><td>100</td><td>95</td><td>92</td><td>91</td></tr>
 <tr data-search="0ad01de6-ba12-40f9-9413-9b8d028d47e2.iad.login.instructure.com 0ad01de6-ba12-40f9-9413-9b8d028d47e2.iad.login.instructure.com"><td>0ad01de6-ba12-40f9-9413-9b8d028d47e2.iad.login.instructure.com</td><td>0ad01de6-ba12-40f9-9413-9b8d028d47e2.iad.login.instructure.com</td><td>4</td><td>99</td><td>86</td><td>98</td><td>45</td></tr>
 <tr data-search="1162950f-a053-41a7-a015-3109632c9009.iad.login.instructure.com 1162950f-a053-41a7-a015-3109632c9009.iad.login.instructure.com"><td>1162950f-a053-41a7-a015-3109632c9009.iad.login.instructure.com</td><td>1162950f-a053-41a7-a015-3109632c9009.iad.login.instructure.com</td><td>8</td><td>100</td><td>80</td><td>88</td><td>91</td></tr>
 <tr data-search="20e8407c-66b1-4e28-b58b-97a085665bf0.iad.login.instructure.com 20e8407c-66b1-4e28-b58b-97a085665bf0.iad.login.instructure.com"><td>20e8407c-66b1-4e28-b58b-97a085665bf0.iad.login.instructure.com</td><td>20e8407c-66b1-4e28-b58b-97a085665bf0.iad.login.instructure.com</td><td>4</td><td>100</td><td>92</td><td>99</td><td>58</td></tr>
@@ -76,20 +76,22 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="57ff251b-8c13-4b48-900f-360e0f2c307e.pdx.login.instructure.com 57ff251b-8c13-4b48-900f-360e0f2c307e.pdx.login.instructure.com"><td>57ff251b-8c13-4b48-900f-360e0f2c307e.pdx.login.instructure.com</td><td>57ff251b-8c13-4b48-900f-360e0f2c307e.pdx.login.instructure.com</td><td>2</td><td>100</td><td>96</td><td>98</td><td>58</td></tr>
 <tr data-search="5df235ca-d22e-4614-b503-e18064473454.iad.login.instructure.com 5df235ca-d22e-4614-b503-e18064473454.iad.login.instructure.com"><td>5df235ca-d22e-4614-b503-e18064473454.iad.login.instructure.com</td><td>5df235ca-d22e-4614-b503-e18064473454.iad.login.instructure.com</td><td>1</td><td>100</td><td>92</td><td>96</td><td>54</td></tr>
 <tr data-search="68fce277-a17e-4e88-a21a-71db476f53c9.pdx.login.instructure.com 68fce277-a17e-4e88-a21a-71db476f53c9.pdx.login.instructure.com"><td>68fce277-a17e-4e88-a21a-71db476f53c9.pdx.login.instructure.com</td><td>68fce277-a17e-4e88-a21a-71db476f53c9.pdx.login.instructure.com</td><td>4</td><td>100</td><td>96</td><td>77</td><td>45</td></tr>
+<tr data-search="700c2e94-de72-4517-98e1-862402d56cbb.pdx.login.instructure.com 700c2e94-de72-4517-98e1-862402d56cbb.pdx.login.instructure.com"><td>700c2e94-de72-4517-98e1-862402d56cbb.pdx.login.instructure.com</td><td>700c2e94-de72-4517-98e1-862402d56cbb.pdx.login.instructure.com</td><td>1</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
 <tr data-search="711c4c0a-ece6-490d-8f36-66a86de8fee8.iad.login.instructure.com 711c4c0a-ece6-490d-8f36-66a86de8fee8.iad.login.instructure.com"><td>711c4c0a-ece6-490d-8f36-66a86de8fee8.iad.login.instructure.com</td><td>711c4c0a-ece6-490d-8f36-66a86de8fee8.iad.login.instructure.com</td><td>4</td><td>100</td><td>100</td><td>76</td><td>54</td></tr>
 <tr data-search="74e9d6db-13fd-40e0-8792-1fa7ede24e45.iad.login.instructure.com 74e9d6db-13fd-40e0-8792-1fa7ede24e45.iad.login.instructure.com"><td>74e9d6db-13fd-40e0-8792-1fa7ede24e45.iad.login.instructure.com</td><td>74e9d6db-13fd-40e0-8792-1fa7ede24e45.iad.login.instructure.com</td><td>1</td><td>97</td><td>100</td><td>73</td><td>54</td></tr>
+<tr data-search="7635a759-706c-419f-b58e-51a153b61483.iad.login.instructure.com 7635a759-706c-419f-b58e-51a153b61483.iad.login.instructure.com"><td>7635a759-706c-419f-b58e-51a153b61483.iad.login.instructure.com</td><td>7635a759-706c-419f-b58e-51a153b61483.iad.login.instructure.com</td><td>1</td><td>89</td><td>100</td><td>100</td><td>91</td></tr>
 <tr data-search="80337986-10a8-48c0-9482-3557bb98e336.iad.login.instructure.com 80337986-10a8-48c0-9482-3557bb98e336.iad.login.instructure.com"><td>80337986-10a8-48c0-9482-3557bb98e336.iad.login.instructure.com</td><td>80337986-10a8-48c0-9482-3557bb98e336.iad.login.instructure.com</td><td>4</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
 <tr data-search="86bdb639-39ee-453f-8dd8-91da06bfc26d.iad.login.instructure.com 86bdb639-39ee-453f-8dd8-91da06bfc26d.iad.login.instructure.com"><td>86bdb639-39ee-453f-8dd8-91da06bfc26d.iad.login.instructure.com</td><td>86bdb639-39ee-453f-8dd8-91da06bfc26d.iad.login.instructure.com</td><td>4</td><td>100</td><td>96</td><td>100</td><td>58</td></tr>
 <tr data-search="8783b12f-5d64-42aa-b623-35bc6a26f8f3.iad.login.instructure.com 8783b12f-5d64-42aa-b623-35bc6a26f8f3.iad.login.instructure.com"><td>8783b12f-5d64-42aa-b623-35bc6a26f8f3.iad.login.instructure.com</td><td>8783b12f-5d64-42aa-b623-35bc6a26f8f3.iad.login.instructure.com</td><td>4</td><td>100</td><td>100</td><td>99</td><td>91</td></tr>
 <tr data-search="8acd261a-37b2-4e04-be01-eb09c445c916.iad.login.instructure.com 8acd261a-37b2-4e04-be01-eb09c445c916.iad.login.instructure.com"><td>8acd261a-37b2-4e04-be01-eb09c445c916.iad.login.instructure.com</td><td>8acd261a-37b2-4e04-be01-eb09c445c916.iad.login.instructure.com</td><td>4</td><td>100</td><td>89</td><td>92</td><td>91</td></tr>
-<tr data-search="91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com 91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com"><td>91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com</td><td>91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com</td><td>2</td><td>100</td><td>100</td><td>71</td><td>54</td></tr>
+<tr data-search="91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com 91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com"><td>91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com</td><td>91a3b65c-6fa7-431c-b19b-e7af8d549b1e.iad.login.instructure.com</td><td>3</td><td>100</td><td>100</td><td>72</td><td>54</td></tr>
 <tr data-search="91a8cbfe-25ce-4134-936b-6552e7e79cff.iad.login.instructure.com 91a8cbfe-25ce-4134-936b-6552e7e79cff.iad.login.instructure.com"><td>91a8cbfe-25ce-4134-936b-6552e7e79cff.iad.login.instructure.com</td><td>91a8cbfe-25ce-4134-936b-6552e7e79cff.iad.login.instructure.com</td><td>4</td><td>100</td><td>100</td><td>72</td><td>54</td></tr>
-<tr data-search="9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com 9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com"><td>9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com</td><td>9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com</td><td>2</td><td>95</td><td>100</td><td>100</td><td>91</td></tr>
+<tr data-search="9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com 9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com"><td>9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com</td><td>9ae446fb-e95a-496c-8de1-65414a1b2889.iad.login.instructure.com</td><td>3</td><td>83</td><td>100</td><td>99</td><td>91</td></tr>
 <tr data-search="9c15ad6c-3707-4b4d-9ac4-e3deae175028.iad.login.instructure.com 9c15ad6c-3707-4b4d-9ac4-e3deae175028.iad.login.instructure.com"><td>9c15ad6c-3707-4b4d-9ac4-e3deae175028.iad.login.instructure.com</td><td>9c15ad6c-3707-4b4d-9ac4-e3deae175028.iad.login.instructure.com</td><td>4</td><td>100</td><td>100</td><td>75</td><td>54</td></tr>
 <tr data-search="9ebdf3e1-4aa3-43ef-9eb8-ea1afcb534f6.iad.login.instructure.com 9ebdf3e1-4aa3-43ef-9eb8-ea1afcb534f6.iad.login.instructure.com"><td>9ebdf3e1-4aa3-43ef-9eb8-ea1afcb534f6.iad.login.instructure.com</td><td>9ebdf3e1-4aa3-43ef-9eb8-ea1afcb534f6.iad.login.instructure.com</td><td>1</td><td>100</td><td>92</td><td>100</td><td>58</td></tr>
-<tr data-search="a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com"><td>a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com</td><td>a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com</td><td>2</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
+<tr data-search="a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com"><td>a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com</td><td>a07629b2-90c3-4b2e-811e-5d5604d30a79.pdx.login.instructure.com</td><td>3</td><td>100</td><td>100</td><td>76</td><td>54</td></tr>
 <tr data-search="a404bb2e-366a-4b2b-b6b0-d272d9440a73.pdx.login.instructure.com a404bb2e-366a-4b2b-b6b0-d272d9440a73.pdx.login.instructure.com"><td>a404bb2e-366a-4b2b-b6b0-d272d9440a73.pdx.login.instructure.com</td><td>a404bb2e-366a-4b2b-b6b0-d272d9440a73.pdx.login.instructure.com</td><td>4</td><td>100</td><td>91</td><td>99</td><td>83</td></tr>
-<tr data-search="aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com"><td>aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com</td><td>aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com</td><td>2</td><td>98</td><td>94</td><td>92</td><td>91</td></tr>
+<tr data-search="aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com"><td>aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com</td><td>aa11e145-984c-48c9-9104-c24e470a5519.iad.login.instructure.com</td><td>3</td><td>99</td><td>94</td><td>92</td><td>91</td></tr>
 <tr data-search="anne arundel community college aacc.edu"><td>Anne Arundel Community College</td><td>aacc.edu</td><td>1</td><td>77</td><td>87</td><td>73</td><td>83</td></tr>
 <tr data-search="aai.ancoraed.com aai.ancoraed.com"><td>aai.ancoraed.com</td><td>aai.ancoraed.com</td><td>1</td><td>65</td><td>95</td><td>77</td><td>82</td></tr>
 <tr data-search="arizona automotive institute aai.edu"><td>Arizona Automotive Institute</td><td>aai.edu</td><td>1</td><td>96</td><td>91</td><td>73</td><td>100</td></tr>
@@ -147,7 +149,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="eastern washington university accounts.ewu.edu"><td>Eastern Washington University</td><td>accounts.ewu.edu</td><td>1</td><td>97</td><td>89</td><td>100</td><td>50</td></tr>
 <tr data-search="accounts.faulkner.edu accounts.faulkner.edu"><td>accounts.faulkner.edu</td><td>accounts.faulkner.edu</td><td>1</td><td>97</td><td>77</td><td>100</td><td>45</td></tr>
 <tr data-search="frederick community college accounts.frederick.edu"><td>Frederick Community College</td><td>accounts.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
-<tr data-search="accounts.google.com accounts.google.com"><td>accounts.google.com</td><td>accounts.google.com</td><td>107</td><td>100</td><td>94</td><td>100</td><td>100</td></tr>
+<tr data-search="accounts.google.com accounts.google.com"><td>accounts.google.com</td><td>accounts.google.com</td><td>110</td><td>100</td><td>94</td><td>100</td><td>100</td></tr>
 <tr data-search="hacc, central pennsylvania&#x27;s community college home page accounts.hacc.edu"><td>HACC, Central Pennsylvania&#x27;s Community College Home Page</td><td>accounts.hacc.edu</td><td>1</td><td>100</td><td>97</td><td>96</td><td>90</td></tr>
 <tr data-search="hartford seminary accounts.hartwick.edu"><td>Hartford Seminary</td><td>accounts.hartwick.edu</td><td>1</td><td>100</td><td>55</td><td>92</td><td>83</td></tr>
 <tr data-search="haverford college in pennsylvania accounts.haverford.edu"><td>Haverford College in Pennsylvania</td><td>accounts.haverford.edu</td><td>1</td><td>—</td><td>98</td><td>96</td><td>54</td></tr>
@@ -383,7 +385,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="anderson medical career college amcc.edu"><td>Anderson Medical Career College</td><td>amcc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="american college dublin amcd.edu"><td>American College Dublin</td><td>amcd.edu</td><td>1</td><td>11</td><td>88</td><td>54</td><td>92</td></tr>
 <tr data-search="american coastline university amercoastuniv.edu"><td>American Coastline University</td><td>amercoastuniv.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="american university washington d.c. american.edu"><td>American University Washington D.C.</td><td>american.edu</td><td>1</td><td>99</td><td>93</td><td>92</td><td>50</td></tr>
+<tr data-search="american university washington d.c. american.edu"><td>American University Washington D.C.</td><td>american.edu</td><td>1</td><td>70</td><td>100</td><td>46</td><td>83</td></tr>
 <tr data-search="american.wd1.myworkdayjobs.com american.wd1.myworkdayjobs.com"><td>american.wd1.myworkdayjobs.com</td><td>american.wd1.myworkdayjobs.com</td><td>1</td><td>80</td><td>99</td><td>96</td><td>100</td></tr>
 <tr data-search="american career college americancareercollege.edu"><td>American Career College</td><td>americancareercollege.edu</td><td>1</td><td>85</td><td>96</td><td>54</td><td>92</td></tr>
 <tr data-search="distance learning, distance education, online degree at american global university americanglobalu.edu"><td>Distance Learning, Distance Education, Online Degree at American Global University</td><td>americanglobalu.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -559,7 +561,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia southwestern state university apps.gsw.edu"><td>Georgia Southwestern State University</td><td>apps.gsw.edu</td><td>1</td><td>83</td><td>98</td><td>54</td><td>91</td></tr>
 <tr data-search="hawkeye community college apps.hawkeyecollege.edu"><td>Hawkeye Community College</td><td>apps.hawkeyecollege.edu</td><td>1</td><td>100</td><td>80</td><td>96</td><td>91</td></tr>
 <tr data-search="georgia highlands college apps.highlands.edu"><td>Georgia Highlands College</td><td>apps.highlands.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="apps.hofstra.edu apps.hofstra.edu"><td>apps.hofstra.edu</td><td>apps.hofstra.edu</td><td>1</td><td>100</td><td>96</td><td>100</td><td>58</td></tr>
+<tr data-search="apps.hofstra.edu apps.hofstra.edu"><td>apps.hofstra.edu</td><td>apps.hofstra.edu</td><td>2</td><td>100</td><td>96</td><td>100</td><td>58</td></tr>
 <tr data-search="college of the holy cross apps.holycross.edu"><td>College of the Holy Cross</td><td>apps.holycross.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="home » saint mary\&#x27;s college, notre dame, in apps.saintmarys.edu"><td>Home » Saint Mary\&#x27;s College, Notre Dame, IN</td><td>apps.saintmarys.edu</td><td>1</td><td>99</td><td>89</td><td>69</td><td>92</td></tr>
 <tr data-search="apps.sandburg.edu apps.sandburg.edu"><td>apps.sandburg.edu</td><td>apps.sandburg.edu</td><td>1</td><td>100</td><td>98</td><td>50</td><td>100</td></tr>
@@ -626,7 +628,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="assumption college assumption.edu"><td>Assumption College</td><td>assumption.edu</td><td>1</td><td>98</td><td>98</td><td>73</td><td>92</td></tr>
 <tr data-search="arkansas state university astate.edu"><td>Arkansas State University</td><td>astate.edu</td><td>1</td><td>93</td><td>93</td><td>69</td><td>100</td></tr>
 <tr data-search="astate.sodexomyway.com astate.sodexomyway.com"><td>astate.sodexomyway.com</td><td>astate.sodexomyway.com</td><td>1</td><td>74</td><td>97</td><td>77</td><td>92</td></tr>
-<tr data-search="arizona state university asu.edu"><td>Arizona State University</td><td>asu.edu</td><td>1</td><td>100</td><td>96</td><td>69</td><td>85</td></tr>
+<tr data-search="arizona state university asu.edu"><td>Arizona State University</td><td>asu.edu</td><td>1</td><td>94</td><td>96</td><td>69</td><td>85</td></tr>
 <tr data-search="arkansas state university, beebe asub.edu"><td>Arkansas State University, Beebe</td><td>asub.edu</td><td>1</td><td>78</td><td>77</td><td>77</td><td>92</td></tr>
 <tr data-search="asuevents.asu.edu asuevents.asu.edu"><td>asuevents.asu.edu</td><td>asuevents.asu.edu</td><td>1</td><td>100</td><td>91</td><td>73</td><td>92</td></tr>
 <tr data-search="asuhealth.asu.edu asuhealth.asu.edu"><td>asuhealth.asu.edu</td><td>asuhealth.asu.edu</td><td>1</td><td>95</td><td>100</td><td>69</td><td>100</td></tr>
@@ -774,7 +776,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="bay state · bay state college baystate.edu"><td>Bay State · Bay State College</td><td>baystate.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="accredited christian bible college &amp; seminary bbc.edu"><td>Accredited Christian Bible College &amp; Seminary</td><td>bbc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="bblearn.atu.edu bblearn.atu.edu"><td>bblearn.atu.edu</td><td>bblearn.atu.edu</td><td>1</td><td>93</td><td>94</td><td>77</td><td>42</td></tr>
-<tr data-search="boston college bc.edu"><td>Boston College</td><td>bc.edu</td><td>1</td><td>90</td><td>83</td><td>73</td><td>85</td></tr>
+<tr data-search="boston college bc.edu"><td>Boston College</td><td>bc.edu</td><td>1</td><td>95</td><td>83</td><td>73</td><td>85</td></tr>
 <tr data-search="butler county community college bc3.edu"><td>Butler County Community College</td><td>bc3.edu</td><td>2</td><td>94</td><td>100</td><td>96</td><td>88</td></tr>
 <tr data-search="baptist college of america bca.edu"><td>Baptist College of America</td><td>bca.edu</td><td>1</td><td>99</td><td>92</td><td>77</td><td>85</td></tr>
 <tr data-search="baltimore city community college bccc.edu"><td>Baltimore City Community College</td><td>bccc.edu</td><td>1</td><td>95</td><td>100</td><td>77</td><td>85</td></tr>
@@ -807,7 +809,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="bereaevents.wpenginepowered.com bereaevents.wpenginepowered.com"><td>bereaevents.wpenginepowered.com</td><td>bereaevents.wpenginepowered.com</td><td>1</td><td>100</td><td>96</td><td>81</td><td>58</td></tr>
 <tr data-search="bergen community college homepage bergen.edu"><td>Bergen Community College Homepage</td><td>bergen.edu</td><td>1</td><td>94</td><td>67</td><td>69</td><td>77</td></tr>
 <tr data-search="bergin university of canine studies berginu.edu"><td>Bergin University of Canine Studies</td><td>berginu.edu</td><td>1</td><td>76</td><td>88</td><td>31</td><td>92</td></tr>
-<tr data-search="university of california, berkeley berkeley.edu"><td>University of California, Berkeley</td><td>berkeley.edu</td><td>1</td><td>74</td><td>100</td><td>100</td><td>92</td></tr>
+<tr data-search="university of california, berkeley berkeley.edu"><td>University of California, Berkeley</td><td>berkeley.edu</td><td>1</td><td>97</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="berkeley college berkeleycollege.edu"><td>Berkeley College</td><td>berkeleycollege.edu</td><td>1</td><td>92</td><td>95</td><td>73</td><td>85</td></tr>
 <tr data-search="berklee.atlassian.net berklee.atlassian.net"><td>berklee.atlassian.net</td><td>berklee.atlassian.net</td><td>1</td><td>65</td><td>96</td><td>73</td><td>92</td></tr>
 <tr data-search="berklee college of music berklee.edu"><td>Berklee College of Music</td><td>berklee.edu</td><td>1</td><td>94</td><td>95</td><td>77</td><td>92</td></tr>
@@ -856,6 +858,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgetown university biology.georgetown.edu"><td>Georgetown University</td><td>biology.georgetown.edu</td><td>1</td><td>97</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="georgia state university biology.gsu.edu"><td>Georgia State University</td><td>biology.gsu.edu</td><td>1</td><td>85</td><td>80</td><td>58</td><td>58</td></tr>
 <tr data-search="hanover college biology.hanover.edu"><td>Hanover College</td><td>biology.hanover.edu</td><td>1</td><td>100</td><td>96</td><td>100</td><td>82</td></tr>
+<tr data-search="howard university biology.howard.edu"><td>Howard University</td><td>biology.howard.edu</td><td>1</td><td>100</td><td>96</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college biology.ozarka.edu"><td>Home Ozarka College</td><td>biology.ozarka.edu</td><td>1</td><td>98</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="biosciences.gatech.edu biosciences.gatech.edu"><td>biosciences.gatech.edu</td><td>biosciences.gatech.edu</td><td>1</td><td>89</td><td>90</td><td>96</td><td>85</td></tr>
 <tr data-search="bircham international university bircham.edu"><td>Bircham International University</td><td>bircham.edu</td><td>1</td><td>95</td><td>93</td><td>96</td><td>100</td></tr>
@@ -994,7 +997,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="brooks college in long beach brookscollege.edu"><td>Brooks College in Long Beach</td><td>brookscollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="brookstone college of business brookstone.edu"><td>Brookstone College Of Business</td><td>brookstone.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="broward college, formerly broward community college broward.edu"><td>Broward College, formerly Broward Community College</td><td>broward.edu</td><td>1</td><td>71</td><td>80</td><td>73</td><td>42</td></tr>
-<tr data-search="brown university brown.edu"><td>Brown University</td><td>brown.edu</td><td>1</td><td>98</td><td>96</td><td>96</td><td>100</td></tr>
+<tr data-search="brown university brown.edu"><td>Brown University</td><td>brown.edu</td><td>1</td><td>92</td><td>96</td><td>96</td><td>100</td></tr>
 <tr data-search="brown mackie college brownmackie.edu"><td>Brown Mackie College</td><td>brownmackie.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="brunswick community college brunswickcc.edu"><td>Brunswick Community College</td><td>brunswickcc.edu</td><td>1</td><td>84</td><td>97</td><td>58</td><td>92</td></tr>
 <tr data-search="bryan college bryan.edu"><td>Bryan College</td><td>bryan.edu</td><td>1</td><td>78</td><td>96</td><td>77</td><td>100</td></tr>
@@ -1013,7 +1016,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="ball state university bsu.edu"><td>Ball State University</td><td>bsu.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>100</td></tr>
 <tr data-search="bangor theological seminary bts.edu"><td>Bangor Theological Seminary</td><td>bts.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="baptist theological seminary at richmond btsr.edu"><td>Baptist Theological Seminary at Richmond</td><td>btsr.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="boston university bu.edu"><td>Boston University</td><td>bu.edu</td><td>1</td><td>100</td><td>86</td><td>77</td><td>85</td></tr>
+<tr data-search="boston university bu.edu"><td>Boston University</td><td>bu.edu</td><td>1</td><td>94</td><td>86</td><td>100</td><td>85</td></tr>
 <tr data-search="bucknell university bucknell.edu"><td>Bucknell University</td><td>bucknell.edu</td><td>1</td><td>91</td><td>100</td><td>73</td><td>100</td></tr>
 <tr data-search="bucknell.teamdynamix.com bucknell.teamdynamix.com"><td>bucknell.teamdynamix.com</td><td>bucknell.teamdynamix.com</td><td>1</td><td>70</td><td>88</td><td>81</td><td>82</td></tr>
 <tr data-search="bucks county community college bucks.edu"><td>Bucks County Community College</td><td>bucks.edu</td><td>1</td><td>92</td><td>93</td><td>50</td><td>92</td></tr>
@@ -1047,6 +1050,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of technology business.gatech.edu"><td>Georgia Institute of Technology</td><td>business.gatech.edu</td><td>1</td><td>100</td><td>94</td><td>81</td><td>100</td></tr>
 <tr data-search="georgetown university business.georgetown.edu"><td>Georgetown University</td><td>business.georgetown.edu</td><td>1</td><td>82</td><td>100</td><td>73</td><td>58</td></tr>
 <tr data-search="george washington university business.gwu.edu"><td>George Washington University</td><td>business.gwu.edu</td><td>1</td><td>68</td><td>97</td><td>54</td><td>92</td></tr>
+<tr data-search="howard university business.howard.edu"><td>Howard University</td><td>business.howard.edu</td><td>1</td><td>100</td><td>100</td><td>92</td><td>85</td></tr>
 <tr data-search="homepage — university of louisville business.louisville.edu"><td>Homepage — University of Louisville</td><td>business.louisville.edu</td><td>1</td><td>97</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college business.ozarka.edu"><td>Home Ozarka College</td><td>business.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="butler university butler.edu"><td>Butler University</td><td>butler.edu</td><td>1</td><td>78</td><td>100</td><td>77</td><td>100</td></tr>
@@ -1060,8 +1064,8 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="brigham young university hawaii byuh.edu"><td>Brigham Young University Hawaii</td><td>byuh.edu</td><td>1</td><td>100</td><td>85</td><td>92</td><td>92</td></tr>
 <tr data-search="brigham young university - idaho byui.edu"><td>Brigham Young University - Idaho</td><td>byui.edu</td><td>1</td><td>82</td><td>92</td><td>73</td><td>100</td></tr>
 <tr data-search="c40e3f24-ff5a-4c40-9543-b5030f743881.iad.login.instructure.com c40e3f24-ff5a-4c40-9543-b5030f743881.iad.login.instructure.com"><td>c40e3f24-ff5a-4c40-9543-b5030f743881.iad.login.instructure.com</td><td>c40e3f24-ff5a-4c40-9543-b5030f743881.iad.login.instructure.com</td><td>2</td><td>100</td><td>92</td><td>100</td><td>50</td></tr>
-<tr data-search="c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com"><td>c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com</td><td>c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com</td><td>2</td><td>100</td><td>96</td><td>75</td><td>54</td></tr>
-<tr data-search="c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com"><td>c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com</td><td>c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com</td><td>2</td><td>100</td><td>96</td><td>75</td><td>54</td></tr>
+<tr data-search="c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com"><td>c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com</td><td>c4bef272-df63-4991-a820-15d6df06674c.iad.login.instructure.com</td><td>3</td><td>100</td><td>96</td><td>74</td><td>54</td></tr>
+<tr data-search="c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com"><td>c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com</td><td>c586d42e-c3d1-42f1-b276-53173fb71fbb.pdx.login.instructure.com</td><td>3</td><td>100</td><td>96</td><td>76</td><td>54</td></tr>
 <tr data-search="cabrillo college home page cabrillo.edu"><td>Cabrillo College Home Page</td><td>cabrillo.edu</td><td>1</td><td>99</td><td>90</td><td>92</td><td>100</td></tr>
 <tr data-search="cabrini university cabrini.edu"><td>Cabrini University</td><td>cabrini.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="central alabama community college cacc.edu"><td>Central Alabama Community College</td><td>cacc.edu</td><td>1</td><td>93</td><td>97</td><td>77</td><td>92</td></tr>
@@ -1142,7 +1146,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="california southern university calsouthern.edu"><td>California Southern University</td><td>calsouthern.edu</td><td>1</td><td>87</td><td>97</td><td>54</td><td>92</td></tr>
 <tr data-search="california state university system calstate.edu"><td>California State University System</td><td>calstate.edu</td><td>1</td><td>90</td><td>97</td><td>58</td><td>75</td></tr>
 <tr data-search="california state university, los angeles calstatela.edu"><td>California State University, Los Angeles</td><td>calstatela.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="california institute of technology caltech.edu"><td>California Institute of Technology</td><td>caltech.edu</td><td>1</td><td>84</td><td>86</td><td>92</td><td>92</td></tr>
+<tr data-search="california institute of technology caltech.edu"><td>California Institute of Technology</td><td>caltech.edu</td><td>1</td><td>91</td><td>86</td><td>92</td><td>92</td></tr>
 <tr data-search="california university of pennsylvania calu.edu"><td>California University of Pennsylvania</td><td>calu.edu</td><td>1</td><td>75</td><td>100</td><td>73</td><td>100</td></tr>
 <tr data-search="a christian bible college in kansas city, missouri calvary.edu"><td>A Christian Bible College in Kansas City, Missouri</td><td>calvary.edu</td><td>1</td><td>100</td><td>83</td><td>35</td><td>92</td></tr>
 <tr data-search="calvary midwest bible college calvarymidwest.edu"><td>Calvary Midwest Bible College</td><td>calvarymidwest.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -1489,6 +1493,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of technology chemistry.gatech.edu"><td>Georgia Institute of Technology</td><td>chemistry.gatech.edu</td><td>1</td><td>87</td><td>82</td><td>96</td><td>85</td></tr>
 <tr data-search="georgetown university chemistry.georgetown.edu"><td>Georgetown University</td><td>chemistry.georgetown.edu</td><td>1</td><td>99</td><td>91</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia state university chemistry.gsu.edu"><td>Georgia State University</td><td>chemistry.gsu.edu</td><td>1</td><td>81</td><td>81</td><td>58</td><td>85</td></tr>
+<tr data-search="howard university chemistry.howard.edu"><td>Howard University</td><td>chemistry.howard.edu</td><td>1</td><td>88</td><td>98</td><td>96</td><td>85</td></tr>
 <tr data-search="home ozarka college chemistry.ozarka.edu"><td>Home Ozarka College</td><td>chemistry.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="chesapeake college chesapeake.edu"><td>Chesapeake College</td><td>chesapeake.edu</td><td>1</td><td>96</td><td>96</td><td>77</td><td>100</td></tr>
 <tr data-search="chester college of new england â· fine arts â· graphic design â· photography â· creative writing â· professional writing â· interdisciplinary arts â· chester, new hampshire chestercollege.edu"><td>Chester College of New England Â· Fine Arts Â· Graphic Design Â· Photography Â· Creative Writing Â· Professional Writing Â· Interdisciplinary Arts Â· Chester, New Hampshire</td><td>chestercollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -1561,7 +1566,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="cmich.teamdynamix.com cmich.teamdynamix.com"><td>cmich.teamdynamix.com</td><td>cmich.teamdynamix.com</td><td>1</td><td>84</td><td>96</td><td>81</td><td>91</td></tr>
 <tr data-search="central maine medical center college of nursing and health professions cmmccollege.edu"><td>Central Maine Medical Center College of Nursing and Health Professions</td><td>cmmccollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="college of mount saint vincent cmsv.edu"><td>College of Mount Saint Vincent</td><td>cmsv.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="cmu.edu cmu.edu"><td>cmu.edu</td><td>cmu.edu</td><td>1</td><td>86</td><td>95</td><td>77</td><td>100</td></tr>
+<tr data-search="cmu.edu cmu.edu"><td>cmu.edu</td><td>cmu.edu</td><td>1</td><td>79</td><td>95</td><td>77</td><td>92</td></tr>
 <tr data-search="carson-newman college cn.edu"><td>Carson-Newman College</td><td>cn.edu</td><td>1</td><td>56</td><td>89</td><td>73</td><td>92</td></tr>
 <tr data-search="caribbean nazarene college cnc.edu"><td>Caribbean Nazarene College</td><td>cnc.edu</td><td>1</td><td>100</td><td>93</td><td>77</td><td>54</td></tr>
 <tr data-search="colorado northwestern community college cncc.edu"><td>Colorado Northwestern Community College</td><td>cncc.edu</td><td>1</td><td>82</td><td>100</td><td>73</td><td>77</td></tr>
@@ -1607,14 +1612,14 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="colleges.ccc.edu colleges.ccc.edu"><td>colleges.ccc.edu</td><td>colleges.ccc.edu</td><td>2</td><td>100</td><td>97</td><td>60</td><td>64</td></tr>
 <tr data-search="collin county community college district collin.edu"><td>Collin County Community College District</td><td>collin.edu</td><td>1</td><td>92</td><td>95</td><td>77</td><td>100</td></tr>
 <tr data-search="design training, game production school, arizona design colleges collinscollege.edu"><td>Design Training, Game Production School, Arizona Design Colleges</td><td>collinscollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="university of colorado health sciences center colorado.edu"><td>University of Colorado Health Sciences Center</td><td>colorado.edu</td><td>1</td><td>99</td><td>87</td><td>100</td><td>92</td></tr>
+<tr data-search="university of colorado health sciences center colorado.edu"><td>University of Colorado Health Sciences Center</td><td>colorado.edu</td><td>1</td><td>90</td><td>90</td><td>77</td><td>92</td></tr>
 <tr data-search="colorado college coloradocollege.edu"><td>Colorado College</td><td>coloradocollege.edu</td><td>1</td><td>90</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="colorado mesa university coloradomesa.edu"><td>Colorado Mesa University</td><td>coloradomesa.edu</td><td>1</td><td>93</td><td>100</td><td>54</td><td>100</td></tr>
 <tr data-search="colorado mountain college coloradomtn.edu"><td>Colorado Mountain College</td><td>coloradomtn.edu</td><td>2</td><td>94</td><td>96</td><td>69</td><td>100</td></tr>
 <tr data-search="colorado state university colostate.edu"><td>Colorado State University</td><td>colostate.edu</td><td>1</td><td>72</td><td>95</td><td>58</td><td>92</td></tr>
 <tr data-search="an online university with unlimited possibilities colsouth.edu"><td>An Online University with Unlimited Possibilities</td><td>colsouth.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="columbia college chicago colum.edu"><td>Columbia College Chicago</td><td>colum.edu</td><td>1</td><td>88</td><td>98</td><td>73</td><td>100</td></tr>
-<tr data-search="columbia university in the city of new york columbia.edu"><td>Columbia University in the City of New York</td><td>columbia.edu</td><td>1</td><td>100</td><td>93</td><td>77</td><td>40</td></tr>
+<tr data-search="columbia university in the city of new york columbia.edu"><td>Columbia University in the City of New York</td><td>columbia.edu</td><td>1</td><td>84</td><td>93</td><td>96</td><td>40</td></tr>
 <tr data-search="columbia basin college (cbc) columbiabasin.edu"><td>Columbia Basin College (CBC)</td><td>columbiabasin.edu</td><td>1</td><td>74</td><td>93</td><td>73</td><td>85</td></tr>
 <tr data-search="columbia college hollywood columbiacollege.edu"><td>Columbia College Hollywood</td><td>columbiacollege.edu</td><td>1</td><td>94</td><td>100</td><td>69</td><td>100</td></tr>
 <tr data-search="columbia college (sc) columbiacollegesc.edu"><td>Columbia College (SC)</td><td>columbiacollegesc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -1637,6 +1642,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college communications.frederick.edu"><td>Frederick Community College</td><td>communications.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="california state university, fullerton communications.fullerton.edu"><td>California State University, Fullerton</td><td>communications.fullerton.edu</td><td>1</td><td>95</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="george washington university communications.gwu.edu"><td>George Washington University</td><td>communications.gwu.edu</td><td>1</td><td>73</td><td>97</td><td>73</td><td>100</td></tr>
+<tr data-search="howard university communications.howard.edu"><td>Howard University</td><td>communications.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college communications.ozarka.edu"><td>Home Ozarka College</td><td>communications.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="home â salem college communications.salem.edu"><td>Home â Salem College</td><td>communications.salem.edu</td><td>1</td><td>99</td><td>96</td><td>100</td><td>92</td></tr>
 <tr data-search="community.chamberlain.edu community.chamberlain.edu"><td>community.chamberlain.edu</td><td>community.chamberlain.edu</td><td>1</td><td>73</td><td>89</td><td>54</td><td>54</td></tr>
@@ -1764,6 +1770,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gordon college, one of the top christian colleges in america &amp; new england cs.gordon.edu"><td>Gordon College, one of the top Christian colleges in America &amp; New England</td><td>cs.gordon.edu</td><td>1</td><td>100</td><td>59</td><td>92</td><td>83</td></tr>
 <tr data-search="grinnell college cs.grinnell.edu"><td>Grinnell College</td><td>cs.grinnell.edu</td><td>1</td><td>100</td><td>88</td><td>96</td><td>82</td></tr>
 <tr data-search="harding university cs.harding.edu"><td>Harding University</td><td>cs.harding.edu</td><td>1</td><td>100</td><td>89</td><td>96</td><td>92</td></tr>
+<tr data-search="hebron university cs.hebron.edu"><td>Hebron University</td><td>cs.hebron.edu</td><td>1</td><td>55</td><td>67</td><td>77</td><td>83</td></tr>
 <tr data-search="hesston college cs.hesston.edu"><td>Hesston College</td><td>cs.hesston.edu</td><td>1</td><td>76</td><td>50</td><td>62</td><td>83</td></tr>
 <tr data-search="hofstra university cs.hofstra.edu"><td>Hofstra University</td><td>cs.hofstra.edu</td><td>1</td><td>99</td><td>81</td><td>81</td><td>100</td></tr>
 <tr data-search="college of marin cs.marin.edu"><td>College of Marin</td><td>cs.marin.edu</td><td>1</td><td>100</td><td>94</td><td>96</td><td>61</td></tr>
@@ -1839,6 +1846,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="central washington university cwu.edu"><td>Central Washington University</td><td>cwu.edu</td><td>1</td><td>98</td><td>92</td><td>50</td><td>92</td></tr>
 <tr data-search="cypress college cypresscollege.edu"><td>Cypress College</td><td>cypresscollege.edu</td><td>1</td><td>69</td><td>89</td><td>73</td><td>77</td></tr>
 <tr data-search="d1917f10-50b7-45bd-91bc-c025a8fc6cc1.iad.login.instructure.com d1917f10-50b7-45bd-91bc-c025a8fc6cc1.iad.login.instructure.com"><td>d1917f10-50b7-45bd-91bc-c025a8fc6cc1.iad.login.instructure.com</td><td>d1917f10-50b7-45bd-91bc-c025a8fc6cc1.iad.login.instructure.com</td><td>4</td><td>99</td><td>100</td><td>76</td><td>54</td></tr>
+<tr data-search="d9954ed8-ce76-4766-8523-a2b1edf6f657.iad.login.instructure.com d9954ed8-ce76-4766-8523-a2b1edf6f657.iad.login.instructure.com"><td>d9954ed8-ce76-4766-8523-a2b1edf6f657.iad.login.instructure.com</td><td>d9954ed8-ce76-4766-8523-a2b1edf6f657.iad.login.instructure.com</td><td>1</td><td>100</td><td>56</td><td>100</td><td>90</td></tr>
 <tr data-search="danville area community college dacc.edu"><td>Danville Area Community College</td><td>dacc.edu</td><td>1</td><td>94</td><td>95</td><td>69</td><td>92</td></tr>
 <tr data-search="dade medical college dademedical.edu"><td>Dade Medical College</td><td>dademedical.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="daemen college daemen.edu"><td>Daemen College</td><td>daemen.edu</td><td>1</td><td>92</td><td>95</td><td>73</td><td>92</td></tr>
@@ -1850,7 +1858,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="dallas theological seminary (dts) dallasseminary.edu"><td>Dallas Theological Seminary (DTS)</td><td>dallasseminary.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="dallas theological seminary (dts) daltonstate.edu"><td>Dallas Theological Seminary (DTS)</td><td>daltonstate.edu</td><td>1</td><td>87</td><td>100</td><td>69</td><td>85</td></tr>
 <tr data-search="dana college dana.edu"><td>Dana College</td><td>dana.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="dartmouth college dartmouth.edu"><td>Dartmouth College</td><td>dartmouth.edu</td><td>1</td><td>100</td><td>89</td><td>54</td><td>85</td></tr>
+<tr data-search="dartmouth college dartmouth.edu"><td>Dartmouth College</td><td>dartmouth.edu</td><td>1</td><td>70</td><td>98</td><td>54</td><td>85</td></tr>
 <tr data-search="dartmouthsports.com dartmouthsports.com"><td>dartmouthsports.com</td><td>dartmouthsports.com</td><td>1</td><td>76</td><td>100</td><td>46</td><td>100</td></tr>
 <tr data-search="darton state college darton.edu"><td>Darton State College</td><td>darton.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="dasa.fiu.edu dasa.fiu.edu"><td>dasa.fiu.edu</td><td>dasa.fiu.edu</td><td>2</td><td>100</td><td>100</td><td>100</td><td>100</td></tr>
@@ -1923,6 +1931,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="american international university - bangladesh dentistry.aiub.edu"><td>American International University - Bangladesh</td><td>dentistry.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: dentistry.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>dentistry.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college dentistry.frederick.edu"><td>Frederick Community College</td><td>dentistry.frederick.edu</td><td>1</td><td>98</td><td>100</td><td>77</td><td>92</td></tr>
+<tr data-search="howard university dentistry.howard.edu"><td>Howard University</td><td>dentistry.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="homepage — university of louisville dentistry.louisville.edu"><td>Homepage — University of Louisville</td><td>dentistry.louisville.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college dentistry.ozarka.edu"><td>Home Ozarka College</td><td>dentistry.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="academic medical center at state university of new york at stony brook dentistry.stonybrookmedicine.edu"><td>Academic medical center at State University of New York at Stony Brook</td><td>dentistry.stonybrookmedicine.edu</td><td>1</td><td>100</td><td>100</td><td>92</td><td>85</td></tr>
@@ -1983,6 +1992,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="guilford technical community college dev.gtcc.edu"><td>Guilford Technical Community College</td><td>dev.gtcc.edu</td><td>1</td><td>93</td><td>69</td><td>73</td><td>42</td></tr>
 <tr data-search="george wythe university dev.gw.edu"><td>George Wythe University</td><td>dev.gw.edu</td><td>1</td><td>100</td><td>92</td><td>96</td><td>92</td></tr>
 <tr data-search="herzing university dev.herzing.edu"><td>Herzing University</td><td>dev.herzing.edu</td><td>1</td><td>76</td><td>85</td><td>69</td><td>54</td></tr>
+<tr data-search="howard community college dev.howardcc.edu"><td>Howard Community College</td><td>dev.howardcc.edu</td><td>1</td><td>83</td><td>100</td><td>69</td><td>92</td></tr>
 <tr data-search="hobe sound bible college dev.hsbc.edu"><td>Hobe Sound Bible College</td><td>dev.hsbc.edu</td><td>1</td><td>100</td><td>71</td><td>96</td><td>91</td></tr>
 <tr data-search="harris-stowe state university dev.hssu.edu"><td>Harris-Stowe State University</td><td>dev.hssu.edu</td><td>1</td><td>95</td><td>92</td><td>96</td><td>50</td></tr>
 <tr data-search="hindu university of america dev.hua.edu"><td>Hindu University of America</td><td>dev.hua.edu</td><td>1</td><td>97</td><td>100</td><td>100</td><td>91</td></tr>
@@ -2035,6 +2045,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="campbell university divinity.campbell.edu"><td>Campbell University</td><td>divinity.campbell.edu</td><td>1</td><td>84</td><td>98</td><td>73</td><td>92</td></tr>
 <tr data-search="duke university divinity.duke.edu"><td>Duke University</td><td>divinity.duke.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>85</td></tr>
 <tr data-search="frederick community college divinity.frederick.edu"><td>Frederick Community College</td><td>divinity.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
+<tr data-search="howard university divinity.howard.edu"><td>Howard University</td><td>divinity.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="home ozarka college divinity.ozarka.edu"><td>Home Ozarka College</td><td>divinity.ozarka.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="division-research.brown.edu division-research.brown.edu"><td>division-research.brown.edu</td><td>division-research.brown.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="dixie state college of utah dixie.edu"><td>Dixie State College of Utah</td><td>dixie.edu</td><td>1</td><td>81</td><td>100</td><td>77</td><td>92</td></tr>
@@ -2071,7 +2082,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="university of denver du.edu"><td>University of Denver</td><td>du.edu</td><td>1</td><td>94</td><td>92</td><td>96</td><td>92</td></tr>
 <tr data-search="alfred nobel university of economics and law duep.edu"><td>Alfred Nobel University of Economics and Law</td><td>duep.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="duff\&#x27;s business institute is now everest institute duffs.edu"><td>Duff\&#x27;s Business Institute is now Everest Institute</td><td>duffs.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="duke university duke.edu"><td>Duke University</td><td>duke.edu</td><td>1</td><td>90</td><td>98</td><td>73</td><td>100</td></tr>
+<tr data-search="duke university duke.edu"><td>Duke University</td><td>duke.edu</td><td>1</td><td>91</td><td>98</td><td>73</td><td>100</td></tr>
 <tr data-search="dunwoody college of technology dunwoody.edu"><td>Dunwoody College of Technology</td><td>dunwoody.edu</td><td>2</td><td>88</td><td>90</td><td>69</td><td>84</td></tr>
 <tr data-search="duquesne university duq.edu"><td>Duquesne University</td><td>duq.edu</td><td>1</td><td>95</td><td>96</td><td>73</td><td>100</td></tr>
 <tr data-search="durham technical community college durhamtech.edu"><td>Durham Technical Community College</td><td>durhamtech.edu</td><td>1</td><td>72</td><td>89</td><td>77</td><td>92</td></tr>
@@ -2113,6 +2124,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="florida international university economics.fiu.edu"><td>Florida International University</td><td>economics.fiu.edu</td><td>1</td><td>99</td><td>96</td><td>100</td><td>92</td></tr>
 <tr data-search="foothill college home economics.fordham.edu"><td>Foothill College Home</td><td>economics.fordham.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college economics.frederick.edu"><td>Frederick Community College</td><td>economics.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
+<tr data-search="howard university economics.howard.edu"><td>Howard University</td><td>economics.howard.edu</td><td>1</td><td>100</td><td>100</td><td>92</td><td>92</td></tr>
 <tr data-search="home ozarka college economics.ozarka.edu"><td>Home Ozarka College</td><td>economics.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="ecpi university ecpi.edu"><td>ECPI University</td><td>ecpi.edu</td><td>1</td><td>100</td><td>84</td><td>77</td><td>92</td></tr>
 <tr data-search="ecpi.libguides.com ecpi.libguides.com"><td>ecpi.libguides.com</td><td>ecpi.libguides.com</td><td>1</td><td>100</td><td>90</td><td>88</td><td>42</td></tr>
@@ -2143,6 +2155,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia state university education.gsu.edu"><td>Georgia State University</td><td>education.gsu.edu</td><td>1</td><td>74</td><td>74</td><td>58</td><td>85</td></tr>
 <tr data-search="hanover college education.hanover.edu"><td>Hanover College</td><td>education.hanover.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) education.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>education.highline.edu</td><td>1</td><td>100</td><td>84</td><td>92</td><td>85</td></tr>
+<tr data-search="howard university education.howard.edu"><td>Howard University</td><td>education.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="homepage — university of louisville education.louisville.edu"><td>Homepage — University of Louisville</td><td>education.louisville.edu</td><td>1</td><td>93</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college education.ozarka.edu"><td>Home Ozarka College</td><td>education.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="college of william and mary education.wm.edu"><td>College of William and Mary</td><td>education.wm.edu</td><td>1</td><td>93</td><td>91</td><td>73</td><td>75</td></tr>
@@ -2187,7 +2200,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="eastern michigan university emich.edu"><td>Eastern Michigan University</td><td>emich.edu</td><td>1</td><td>100</td><td>93</td><td>96</td><td>40</td></tr>
 <tr data-search="denver&#x27;s college of opportunity emilygriffith.edu"><td>Denver&#x27;s College of Opportunity</td><td>emilygriffith.edu</td><td>1</td><td>98</td><td>93</td><td>77</td><td>100</td></tr>
 <tr data-search="emmaus bible college home page emmaus.edu"><td>Emmaus Bible College Home Page</td><td>emmaus.edu</td><td>1</td><td>100</td><td>98</td><td>77</td><td>92</td></tr>
-<tr data-search="emory university home page emory.edu"><td>Emory University Home Page</td><td>emory.edu</td><td>1</td><td>100</td><td>93</td><td>58</td><td>92</td></tr>
+<tr data-search="emory university home page emory.edu"><td>Emory University Home Page</td><td>emory.edu</td><td>1</td><td>93</td><td>93</td><td>58</td><td>92</td></tr>
 <tr data-search="emory.service-now.com emory.service-now.com"><td>emory.service-now.com</td><td>emory.service-now.com</td><td>1</td><td>100</td><td>100</td><td>73</td><td>45</td></tr>
 <tr data-search="empire college empcol.edu"><td>Empire College</td><td>empcol.edu</td><td>1</td><td>100</td><td>52</td><td>100</td><td>69</td></tr>
 <tr data-search="empire.edu empire.edu"><td>empire.edu</td><td>empire.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -2232,6 +2245,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="california state university, fullerton english.fullerton.edu"><td>California State University, Fullerton</td><td>english.fullerton.edu</td><td>1</td><td>75</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="georgetown university english.georgetown.edu"><td>Georgetown University</td><td>english.georgetown.edu</td><td>1</td><td>98</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="georgia state university english.gsu.edu"><td>Georgia State University</td><td>english.gsu.edu</td><td>1</td><td>89</td><td>80</td><td>58</td><td>85</td></tr>
+<tr data-search="howard university english.howard.edu"><td>Howard University</td><td>english.howard.edu</td><td>1</td><td>88</td><td>95</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college english.ozarka.edu"><td>Home Ozarka College</td><td>english.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="earthnet institute is a nonprofit organization working to ameilorate global issues through research and partnerships. eni.edu"><td>Earthnet Institute is a nonprofit organization working to ameilorate global issues through research and partnerships.</td><td>eni.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="eastern new mexico university-roswell campus enmu.edu"><td>Eastern New Mexico University-Roswell Campus</td><td>enmu.edu</td><td>1</td><td>100</td><td>90</td><td>65</td><td>92</td></tr>
@@ -2254,7 +2268,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="east texas baptist university etbu.edu"><td>East Texas Baptist University</td><td>etbu.edu</td><td>1</td><td>91</td><td>91</td><td>54</td><td>83</td></tr>
 <tr data-search="ethicsandcompliance.emory.edu ethicsandcompliance.emory.edu"><td>ethicsandcompliance.emory.edu</td><td>ethicsandcompliance.emory.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>91</td></tr>
 <tr data-search="ethos01w.albion.edu:9443 ethos01w.albion.edu:9443"><td>ethos01w.albion.edu:9443</td><td>ethos01w.albion.edu:9443</td><td>4</td><td>99</td><td>75</td><td>85</td><td>91</td></tr>
-<tr data-search="ethos1.heidelberg.edu:9444 ethos1.heidelberg.edu:9444"><td>ethos1.heidelberg.edu:9444</td><td>ethos1.heidelberg.edu:9444</td><td>2</td><td>100</td><td>73</td><td>81</td><td>90</td></tr>
+<tr data-search="ethos1.heidelberg.edu:9444 ethos1.heidelberg.edu:9444"><td>ethos1.heidelberg.edu:9444</td><td>ethos1.heidelberg.edu:9444</td><td>3</td><td>100</td><td>73</td><td>86</td><td>90</td></tr>
 <tr data-search="eti technical college of niles eticollege.edu"><td>ETI Technical College of Niles</td><td>eticollege.edu</td><td>1</td><td>100</td><td>78</td><td>73</td><td>85</td></tr>
 <tr data-search="elizabethtown college etown.edu"><td>Elizabethtown College</td><td>etown.edu</td><td>1</td><td>96</td><td>90</td><td>73</td><td>92</td></tr>
 <tr data-search="etown.teamdynamix.com etown.teamdynamix.com"><td>etown.teamdynamix.com</td><td>etown.teamdynamix.com</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
@@ -2386,6 +2400,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hope international university events.hiu.edu"><td>Hope International University</td><td>events.hiu.edu</td><td>1</td><td>100</td><td>89</td><td>100</td><td>92</td></tr>
 <tr data-search="holmes community college events.holmescc.edu"><td>Holmes Community College</td><td>events.holmescc.edu</td><td>1</td><td>100</td><td>88</td><td>77</td><td>100</td></tr>
 <tr data-search="college of the holy cross events.holycross.edu"><td>College of the Holy Cross</td><td>events.holycross.edu</td><td>1</td><td>77</td><td>92</td><td>54</td><td>100</td></tr>
+<tr data-search="howard university events.howard.edu"><td>Howard University</td><td>events.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="homepage — university of louisville events.louisville.edu"><td>Homepage — University of Louisville</td><td>events.louisville.edu</td><td>2</td><td>88</td><td>94</td><td>58</td><td>92</td></tr>
 <tr data-search="::midwestern career college:: events.mccollege.edu"><td>::Midwestern Career College::</td><td>events.mccollege.edu</td><td>1</td><td>95</td><td>100</td><td>73</td><td>92</td></tr>
 <tr data-search="an-najah national university events.najah.edu"><td>An-Najah National University</td><td>events.najah.edu</td><td>1</td><td>77</td><td>95</td><td>100</td><td>100</td></tr>
@@ -2430,7 +2445,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="home ozarka college extension.ozarka.edu"><td>Home Ozarka College</td><td>extension.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="f0a833d2-f185-465e-80f3-c70925e7a00e.pdx.login.instructure.com f0a833d2-f185-465e-80f3-c70925e7a00e.pdx.login.instructure.com"><td>f0a833d2-f185-465e-80f3-c70925e7a00e.pdx.login.instructure.com</td><td>f0a833d2-f185-465e-80f3-c70925e7a00e.pdx.login.instructure.com</td><td>2</td><td>100</td><td>100</td><td>100</td><td>90</td></tr>
 <tr data-search="f1489e43-4a93-4d7e-a623-cf8c8ba63d9e.dub.login.instructure.com f1489e43-4a93-4d7e-a623-cf8c8ba63d9e.dub.login.instructure.com"><td>f1489e43-4a93-4d7e-a623-cf8c8ba63d9e.dub.login.instructure.com</td><td>f1489e43-4a93-4d7e-a623-cf8c8ba63d9e.dub.login.instructure.com</td><td>4</td><td>99</td><td>100</td><td>76</td><td>54</td></tr>
-<tr data-search="f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com"><td>f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com</td><td>f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com</td><td>2</td><td>100</td><td>100</td><td>75</td><td>54</td></tr>
+<tr data-search="f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com"><td>f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com</td><td>f223615c-4a9e-4bfc-bc6f-c50a4f0c87d2.pdx.login.instructure.com</td><td>3</td><td>100</td><td>100</td><td>74</td><td>54</td></tr>
 <tr data-search="fa-eutm-saasfaprod1.fa.ocs.oraclecloud.com fa-eutm-saasfaprod1.fa.ocs.oraclecloud.com"><td>fa-eutm-saasfaprod1.fa.ocs.oraclecloud.com</td><td>fa-eutm-saasfaprod1.fa.ocs.oraclecloud.com</td><td>1</td><td>88</td><td>93</td><td>96</td><td>91</td></tr>
 <tr data-search="american international university - bangladesh facilities.aiub.edu"><td>American International University - Bangladesh</td><td>facilities.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: facilities.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>facilities.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -2487,6 +2502,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="goucher college faculty.goucher.edu"><td>Goucher College</td><td>faculty.goucher.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="georgia state university faculty.gsu.edu"><td>Georgia State University</td><td>faculty.gsu.edu</td><td>1</td><td>94</td><td>82</td><td>54</td><td>92</td></tr>
 <tr data-search="haskell indian nations university faculty.haskell.edu"><td>Haskell Indian Nations University</td><td>faculty.haskell.edu</td><td>1</td><td>99</td><td>74</td><td>69</td><td>90</td></tr>
+<tr data-search="howard community college faculty.howardcollege.edu"><td>Howard Community College</td><td>faculty.howardcollege.edu</td><td>1</td><td>98</td><td>82</td><td>85</td><td>82</td></tr>
 <tr data-search="college of mount st. joseph faculty.msj.edu"><td>College of Mount St. Joseph</td><td>faculty.msj.edu</td><td>1</td><td>100</td><td>50</td><td>88</td><td>80</td></tr>
 <tr data-search="home ozarka college faculty.ozarka.edu"><td>Home Ozarka College</td><td>faculty.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="college of saint catherine faculty.stkate.edu"><td>College of Saint Catherine</td><td>faculty.stkate.edu</td><td>1</td><td>100</td><td>90</td><td>100</td><td>92</td></tr>
@@ -2531,10 +2547,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="::akkineni nageswara rao college,gudivada:: financial-aid.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>financial-aid.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college financial-aid.frederick.edu"><td>Frederick Community College</td><td>financial-aid.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college financial-aid.ozarka.edu"><td>Home Ozarka College</td><td>financial-aid.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
+<tr data-search="financialservices.howard.edu financialservices.howard.edu"><td>financialservices.howard.edu</td><td>financialservices.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>85</td></tr>
 <tr data-search="american international university - bangladesh fine-arts.aiub.edu"><td>American International University - Bangladesh</td><td>fine-arts.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: fine-arts.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>fine-arts.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college fine-arts.frederick.edu"><td>Frederick Community College</td><td>fine-arts.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college fine-arts.ozarka.edu"><td>Home Ozarka College</td><td>fine-arts.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
+<tr data-search="finearts.howard.edu finearts.howard.edu"><td>finearts.howard.edu</td><td>finearts.howard.edu</td><td>1</td><td>100</td><td>96</td><td>96</td><td>92</td></tr>
 <tr data-search="finger lakes community college fingerlakes.edu"><td>Finger Lakes Community College</td><td>fingerlakes.edu</td><td>1</td><td>90</td><td>100</td><td>58</td><td>85</td></tr>
 <tr data-search="finlandia university finlandia.edu"><td>Finlandia University</td><td>finlandia.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="fireup.cmich.edu fireup.cmich.edu"><td>fireup.cmich.edu</td><td>fireup.cmich.edu</td><td>1</td><td>97</td><td>90</td><td>77</td><td>42</td></tr>
@@ -2568,7 +2586,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="florida metropolitan university (fmu) online is now everest university online fmuonline.edu"><td>Florida Metropolitan University (FMU) Online is now Everest University Online</td><td>fmuonline.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="fontbonne university fontbonne.edu"><td>Fontbonne University</td><td>fontbonne.edu</td><td>1</td><td>90</td><td>81</td><td>65</td><td>85</td></tr>
 <tr data-search="foothill college home foothill.edu"><td>Foothill College Home</td><td>foothill.edu</td><td>1</td><td>98</td><td>100</td><td>73</td><td>85</td></tr>
-<tr data-search="foothill college home fordham.edu"><td>Foothill College Home</td><td>fordham.edu</td><td>1</td><td>75</td><td>97</td><td>58</td><td>92</td></tr>
+<tr data-search="foothill college home fordham.edu"><td>Foothill College Home</td><td>fordham.edu</td><td>1</td><td>74</td><td>97</td><td>58</td><td>92</td></tr>
 <tr data-search="fordhamsports.com fordhamsports.com"><td>fordhamsports.com</td><td>fordhamsports.com</td><td>2</td><td>72</td><td>95</td><td>69</td><td>96</td></tr>
 <tr data-search="forest institute forest.edu"><td>Forest Institute</td><td>forest.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="forever.fordham.edu forever.fordham.edu"><td>forever.fordham.edu</td><td>forever.fordham.edu</td><td>1</td><td>100</td><td>87</td><td>77</td><td>75</td></tr>
@@ -2610,6 +2628,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) foundation.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>foundation.highline.edu</td><td>1</td><td>100</td><td>91</td><td>96</td><td>82</td></tr>
 <tr data-search="hinds community college in mississippi foundation.hindscc.edu"><td>Hinds Community College in Mississippi</td><td>foundation.hindscc.edu</td><td>1</td><td>99</td><td>91</td><td>35</td><td>92</td></tr>
 <tr data-search="foundations bible college &amp; theological seminary foundations.edu"><td>Foundations Bible College &amp; Theological Seminary</td><td>foundations.edu</td><td>1</td><td>100</td><td>88</td><td>100</td><td>92</td></tr>
+<tr data-search="founders.howard.edu founders.howard.edu"><td>founders.howard.edu</td><td>founders.howard.edu</td><td>1</td><td>100</td><td>100</td><td>92</td><td>92</td></tr>
 <tr data-search="fountainhead college of technology in knoxville tn fountainheadcollege.edu"><td>Fountainhead College of Technology in Knoxville TN</td><td>fountainheadcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="fox college foxcollege.edu"><td>Fox College</td><td>foxcollege.edu</td><td>1</td><td>100</td><td>86</td><td>69</td><td>83</td></tr>
 <tr data-search="fort peck community college fpcc.edu"><td>Fort Peck Community College</td><td>fpcc.edu</td><td>1</td><td>98</td><td>93</td><td>77</td><td>92</td></tr>
@@ -2629,12 +2648,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frontier nursing university frontier.edu"><td>Frontier Nursing University</td><td>frontier.edu</td><td>1</td><td>91</td><td>87</td><td>88</td><td>85</td></tr>
 <tr data-search="front range community college frontrange.edu"><td>Front Range Community College</td><td>frontrange.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="frostburg state university is a comprehensive regional university offering strong programs in liberal arts and sciences, business, education, environmental studies and the arts frostburg.edu"><td>Frostburg State University is a comprehensive regional university offering strong programs in liberal arts and sciences, business, education, environmental studies and the arts</td><td>frostburg.edu</td><td>1</td><td>99</td><td>80</td><td>73</td><td>82</td></tr>
-<tr data-search="fs.hawkeyecollege.edu fs.hawkeyecollege.edu"><td>fs.hawkeyecollege.edu</td><td>fs.hawkeyecollege.edu</td><td>2</td><td>98</td><td>95</td><td>92</td><td>91</td></tr>
+<tr data-search="fs.hawkeyecollege.edu fs.hawkeyecollege.edu"><td>fs.hawkeyecollege.edu</td><td>fs.hawkeyecollege.edu</td><td>3</td><td>99</td><td>95</td><td>92</td><td>91</td></tr>
 <tr data-search="fitchburg state college fsc.edu"><td>Fitchburg State College</td><td>fsc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="fscj.atlassian.net fscj.atlassian.net"><td>fscj.atlassian.net</td><td>fscj.atlassian.net</td><td>1</td><td>93</td><td>93</td><td>73</td><td>66</td></tr>
 <tr data-search="florida state college at jacksonville fscj.edu"><td>Florida State College at Jacksonville</td><td>fscj.edu</td><td>1</td><td>84</td><td>90</td><td>73</td><td>85</td></tr>
 <tr data-search="fscj.onelogin.com fscj.onelogin.com"><td>fscj.onelogin.com</td><td>fscj.onelogin.com</td><td>2</td><td>100</td><td>100</td><td>100</td><td>58</td></tr>
-<tr data-search="the florida state university fsu.edu"><td>The Florida State University</td><td>fsu.edu</td><td>1</td><td>82</td><td>97</td><td>58</td><td>85</td></tr>
+<tr data-search="the florida state university fsu.edu"><td>The Florida State University</td><td>fsu.edu</td><td>1</td><td>73</td><td>97</td><td>58</td><td>85</td></tr>
 <tr data-search="florida southwestern state college fsw.edu"><td>Florida SouthWestern State College</td><td>fsw.edu</td><td>1</td><td>86</td><td>94</td><td>77</td><td>100</td></tr>
 <tr data-search="fsw.elluciancrmrecruit.com fsw.elluciancrmrecruit.com"><td>fsw.elluciancrmrecruit.com</td><td>fsw.elluciancrmrecruit.com</td><td>1</td><td>99</td><td>90</td><td>73</td><td>80</td></tr>
 <tr data-search="five towns college ftc.edu"><td>Five Towns College</td><td>ftc.edu</td><td>1</td><td>47</td><td>92</td><td>58</td><td>92</td></tr>
@@ -2659,7 +2678,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gallaudet.blackboard.com gallaudet.blackboard.com"><td>gallaudet.blackboard.com</td><td>gallaudet.blackboard.com</td><td>1</td><td>100</td><td>96</td><td>54</td><td>58</td></tr>
 <tr data-search="gallaudet university gallaudet.edu"><td>Gallaudet University</td><td>gallaudet.edu</td><td>1</td><td>93</td><td>93</td><td>96</td><td>40</td></tr>
 <tr data-search="gallaudet.service-now.com gallaudet.service-now.com"><td>gallaudet.service-now.com</td><td>gallaudet.service-now.com</td><td>1</td><td>89</td><td>95</td><td>81</td><td>50</td></tr>
-<tr data-search="gallaudet.starrezhousing.com gallaudet.starrezhousing.com"><td>gallaudet.starrezhousing.com</td><td>gallaudet.starrezhousing.com</td><td>2</td><td>100</td><td>98</td><td>96</td><td>100</td></tr>
+<tr data-search="gallaudet.starrezhousing.com gallaudet.starrezhousing.com"><td>gallaudet.starrezhousing.com</td><td>gallaudet.starrezhousing.com</td><td>3</td><td>100</td><td>98</td><td>96</td><td>100</td></tr>
 <tr data-search="gallaudetbison.com gallaudetbison.com"><td>gallaudetbison.com</td><td>gallaudetbison.com</td><td>1</td><td>65</td><td>89</td><td>73</td><td>100</td></tr>
 <tr data-search="gallipolis career college gallipoliscareercollege.edu"><td>Gallipolis Career College</td><td>gallipoliscareercollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="gallipolis career college gannon.edu"><td>Gallipolis Career College</td><td>gannon.edu</td><td>1</td><td>100</td><td>99</td><td>73</td><td>85</td></tr>
@@ -2668,7 +2687,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gardner webb university gardner-webb.edu"><td>Gardner Webb University</td><td>gardner-webb.edu</td><td>2</td><td>62</td><td>98</td><td>77</td><td>100</td></tr>
 <tr data-search="garrett college garrettcollege.edu"><td>Garrett College</td><td>garrettcollege.edu</td><td>1</td><td>99</td><td>100</td><td>69</td><td>100</td></tr>
 <tr data-search="garrett college gaston.edu"><td>Garrett College</td><td>gaston.edu</td><td>1</td><td>86</td><td>87</td><td>69</td><td>92</td></tr>
-<tr data-search="georgia institute of technology gatech.edu"><td>Georgia Institute of Technology</td><td>gatech.edu</td><td>1</td><td>96</td><td>85</td><td>96</td><td>100</td></tr>
+<tr data-search="georgia institute of technology gatech.edu"><td>Georgia Institute of Technology</td><td>gatech.edu</td><td>1</td><td>94</td><td>85</td><td>96</td><td>100</td></tr>
 <tr data-search="gateway community college gatewaycc.edu"><td>GateWay Community College</td><td>gatewaycc.edu</td><td>1</td><td>77</td><td>100</td><td>73</td><td>92</td></tr>
 <tr data-search="gavilan college gavilan.edu"><td>Gavilan College</td><td>gavilan.edu</td><td>1</td><td>100</td><td>91</td><td>69</td><td>100</td></tr>
 <tr data-search="goldey-beacom college gbc.edu"><td>Goldey-Beacom College</td><td>gbc.edu</td><td>1</td><td>84</td><td>94</td><td>77</td><td>100</td></tr>
@@ -2691,7 +2710,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="genesis career college genesiscareer.edu"><td>Genesis Career College</td><td>genesiscareer.edu</td><td>1</td><td>100</td><td>87</td><td>73</td><td>92</td></tr>
 <tr data-search="geneva college geneva.edu"><td>Geneva College</td><td>geneva.edu</td><td>1</td><td>83</td><td>79</td><td>54</td><td>82</td></tr>
 <tr data-search="george fox university georgefox.edu"><td>George Fox University</td><td>georgefox.edu</td><td>1</td><td>99</td><td>85</td><td>77</td><td>92</td></tr>
-<tr data-search="georgetown university georgetown.edu"><td>Georgetown University</td><td>georgetown.edu</td><td>1</td><td>96</td><td>91</td><td>96</td><td>85</td></tr>
+<tr data-search="georgetown university georgetown.edu"><td>Georgetown University</td><td>georgetown.edu</td><td>1</td><td>95</td><td>91</td><td>96</td><td>85</td></tr>
 <tr data-search="georgetown college georgetowncollege.edu"><td>Georgetown College</td><td>georgetowncollege.edu</td><td>1</td><td>99</td><td>95</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia medical institute (gmi) is now everest georgiamed.edu"><td>Georgia Medical Institute (GMI) is now Everest</td><td>georgiamed.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="georgia medical institute (gmi) is now everest georgian.edu"><td>Georgia Medical Institute (GMI) is now Everest</td><td>georgian.edu</td><td>1</td><td>95</td><td>80</td><td>73</td><td>100</td></tr>
@@ -2758,6 +2777,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hanover college giving.hanover.edu"><td>Hanover College</td><td>giving.hanover.edu</td><td>1</td><td>93</td><td>85</td><td>58</td><td>64</td></tr>
 <tr data-search="harper college, palatine, il giving.harpercollege.edu"><td>Harper College, Palatine, Il</td><td>giving.harpercollege.edu</td><td>1</td><td>95</td><td>76</td><td>77</td><td>82</td></tr>
 <tr data-search="herzing university giving.herzing.edu"><td>Herzing University</td><td>giving.herzing.edu</td><td>1</td><td>95</td><td>89</td><td>100</td><td>83</td></tr>
+<tr data-search="howard university giving.howard.edu"><td>Howard University</td><td>giving.howard.edu</td><td>1</td><td>100</td><td>85</td><td>96</td><td>92</td></tr>
 <tr data-search=":: thomas jefferson university : jefferson medical college : jefferson college of graduate studies : jefferson school of health profession : jefferson school of nursing : jefferson school of pharmacy : jefferson school of population health :: giving.jefferson.edu"><td>:: Thomas Jefferson University : Jefferson Medical College : Jefferson College of Graduate Studies : Jefferson School of Health Profession : Jefferson School of Nursing : Jefferson School of Pharmacy : Jefferson School of Population Health ::</td><td>giving.jefferson.edu</td><td>1</td><td>100</td><td>85</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college giving.ozarka.edu"><td>Home Ozarka College</td><td>giving.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="baylor college of medicine giving.tlu.edu"><td>Baylor College of Medicine</td><td>giving.tlu.edu</td><td>1</td><td>68</td><td>77</td><td>77</td><td>82</td></tr>
@@ -2784,6 +2804,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgetown university global.georgetown.edu"><td>Georgetown University</td><td>global.georgetown.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="gonzaga university, spokane washington global.gonzaga.edu"><td>Gonzaga University, Spokane Washington</td><td>global.gonzaga.edu</td><td>1</td><td>97</td><td>80</td><td>100</td><td>100</td></tr>
 <tr data-search="george washington university global.gwu.edu"><td>George Washington University</td><td>global.gwu.edu</td><td>2</td><td>98</td><td>97</td><td>73</td><td>100</td></tr>
+<tr data-search="howard university global.howard.edu"><td>Howard University</td><td>global.howard.edu</td><td>1</td><td>99</td><td>88</td><td>50</td><td>92</td></tr>
 <tr data-search=":: thomas jefferson university : jefferson medical college : jefferson college of graduate studies : jefferson school of health profession : jefferson school of nursing : jefferson school of pharmacy : jefferson school of population health :: global.jefferson.edu"><td>:: Thomas Jefferson University : Jefferson Medical College : Jefferson College of Graduate Studies : Jefferson School of Health Profession : Jefferson School of Nursing : Jefferson School of Pharmacy : Jefferson School of Population Health ::</td><td>global.jefferson.edu</td><td>1</td><td>96</td><td>87</td><td>73</td><td>83</td></tr>
 <tr data-search="home ozarka college global.ozarka.edu"><td>Home Ozarka College</td><td>global.ozarka.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="global.sjsu.edu global.sjsu.edu"><td>global.sjsu.edu</td><td>global.sjsu.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -2794,7 +2815,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gwynedd-mercy college gmc.edu"><td>Gwynedd-Mercy College</td><td>gmc.edu</td><td>1</td><td>71</td><td>61</td><td>54</td><td>85</td></tr>
 <tr data-search="gwynedd mercy university gmercyu.edu"><td>Gwynedd Mercy University</td><td>gmercyu.edu</td><td>1</td><td>95</td><td>100</td><td>73</td><td>85</td></tr>
 <tr data-search="gmi engineering and management institute gmi.edu"><td>GMI Engineering and Management Institute</td><td>gmi.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="welcome to george mason university gmu.edu"><td>Welcome to George Mason University</td><td>gmu.edu</td><td>1</td><td>67</td><td>95</td><td>54</td><td>92</td></tr>
+<tr data-search="welcome to george mason university gmu.edu"><td>Welcome to George Mason University</td><td>gmu.edu</td><td>1</td><td>65</td><td>98</td><td>54</td><td>85</td></tr>
 <tr data-search="georgia northwestern technical college gntc.edu"><td>Georgia Northwestern Technical College</td><td>gntc.edu</td><td>1</td><td>83</td><td>97</td><td>58</td><td>92</td></tr>
 <tr data-search="go.canvas.duke.edu go.canvas.duke.edu"><td>go.canvas.duke.edu</td><td>go.canvas.duke.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="go.graduate.cau.edu go.graduate.cau.edu"><td>go.graduate.cau.edu</td><td>go.graduate.cau.edu</td><td>1</td><td>96</td><td>100</td><td>77</td><td>54</td></tr>
@@ -2879,7 +2900,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gsutech.service-now.com gsutech.service-now.com"><td>gsutech.service-now.com</td><td>gsutech.service-now.com</td><td>1</td><td>99</td><td>82</td><td>77</td><td>50</td></tr>
 <tr data-search="georgia southwestern state university gsw.edu"><td>Georgia Southwestern State University</td><td>gsw.edu</td><td>1</td><td>85</td><td>98</td><td>73</td><td>91</td></tr>
 <tr data-search="gateway technical college gtc.edu"><td>Gateway Technical College</td><td>gtc.edu</td><td>1</td><td>100</td><td>99</td><td>73</td><td>100</td></tr>
-<tr data-search="gtc.onelogin.com gtc.onelogin.com"><td>gtc.onelogin.com</td><td>gtc.onelogin.com</td><td>4</td><td>100</td><td>100</td><td>100</td><td>58</td></tr>
+<tr data-search="gtc.onelogin.com gtc.onelogin.com"><td>gtc.onelogin.com</td><td>gtc.onelogin.com</td><td>6</td><td>100</td><td>100</td><td>100</td><td>58</td></tr>
 <tr data-search="guilford technical community college gtcc.edu"><td>Guilford Technical Community College</td><td>gtcc.edu</td><td>1</td><td>93</td><td>69</td><td>73</td><td>75</td></tr>
 <tr data-search="gtcc.haloitsm.com gtcc.haloitsm.com"><td>gtcc.haloitsm.com</td><td>gtcc.haloitsm.com</td><td>1</td><td>35</td><td>100</td><td>96</td><td>50</td></tr>
 <tr data-search="guam community college guamcc.edu"><td>Guam Community College</td><td>guamcc.edu</td><td>1</td><td>90</td><td>85</td><td>96</td><td>85</td></tr>
@@ -2897,7 +2918,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="george wythe university gw.edu"><td>George Wythe University</td><td>gw.edu</td><td>1</td><td>100</td><td>92</td><td>96</td><td>92</td></tr>
 <tr data-search="gwinnett college gwinnettcollege.edu"><td>Gwinnett College</td><td>gwinnettcollege.edu</td><td>1</td><td>99</td><td>95</td><td>58</td><td>85</td></tr>
 <tr data-search="gwinnett technical college gwinnetttech.edu"><td>Gwinnett Technical College</td><td>gwinnetttech.edu</td><td>1</td><td>77</td><td>86</td><td>77</td><td>92</td></tr>
-<tr data-search="george washington university gwu.edu"><td>George Washington University</td><td>gwu.edu</td><td>1</td><td>88</td><td>95</td><td>73</td><td>100</td></tr>
+<tr data-search="george washington university gwu.edu"><td>George Washington University</td><td>gwu.edu</td><td>1</td><td>96</td><td>95</td><td>73</td><td>100</td></tr>
 <tr data-search="hacc, central pennsylvania&#x27;s community college home page hacc.edu"><td>HACC, Central Pennsylvania&#x27;s Community College Home Page</td><td>hacc.edu</td><td>1</td><td>64</td><td>93</td><td>77</td><td>92</td></tr>
 <tr data-search="hacc.teamdynamix.com hacc.teamdynamix.com"><td>hacc.teamdynamix.com</td><td>hacc.teamdynamix.com</td><td>1</td><td>100</td><td>100</td><td>81</td><td>92</td></tr>
 <tr data-search="hagerstown maryland university degrees hagerstownbusinesscol.edu"><td>Hagerstown Maryland University Degrees</td><td>hagerstownbusinesscol.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -2940,9 +2961,10 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hillsdale free will baptist college hc.edu"><td>Hillsdale Free Will Baptist College</td><td>hc.edu</td><td>1</td><td>100</td><td>96</td><td>54</td><td>100</td></tr>
 <tr data-search="holy cross college hcc-nd.edu"><td>Holy Cross College</td><td>hcc-nd.edu</td><td>1</td><td>94</td><td>90</td><td>58</td><td>85</td></tr>
 <tr data-search="futures inspired l holyoke community college, holyoke, ma hcc.edu"><td>Futures Inspired l Holyoke Community College, Holyoke, MA</td><td>hcc.edu</td><td>1</td><td>75</td><td>82</td><td>50</td><td>82</td></tr>
-<tr data-search="hccadfs.heartland.edu hccadfs.heartland.edu"><td>hccadfs.heartland.edu</td><td>hccadfs.heartland.edu</td><td>2</td><td>100</td><td>94</td><td>92</td><td>91</td></tr>
+<tr data-search="hccadfs.heartland.edu hccadfs.heartland.edu"><td>hccadfs.heartland.edu</td><td>hccadfs.heartland.edu</td><td>3</td><td>100</td><td>94</td><td>92</td><td>91</td></tr>
 <tr data-search="futures inspired l holyoke community college, holyoke, ma hccc.edu"><td>Futures Inspired l Holyoke Community College, Holyoke, MA</td><td>hccc.edu</td><td>1</td><td>91</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="hillsborough community college home hccfl.edu"><td>Hillsborough Community College Home</td><td>hccfl.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>85</td></tr>
+<tr data-search="humacao community college hccpr.edu"><td>Humacao Community College</td><td>hccpr.edu</td><td>1</td><td>75</td><td>72</td><td>69</td><td>69</td></tr>
 <tr data-search="houston community college hccs.edu"><td>Houston Community College</td><td>hccs.edu</td><td>1</td><td>99</td><td>91</td><td>73</td><td>92</td></tr>
 <tr data-search="hellenic college and holy cross greek orthodox school of theology hchc.edu"><td>Hellenic College and Holy Cross Greek Orthodox School of Theology</td><td>hchc.edu</td><td>1</td><td>92</td><td>65</td><td>96</td><td>92</td></tr>
 <tr data-search="health career institute, home page hci.edu"><td>Health Career Institute, Home Page</td><td>hci.edu</td><td>1</td><td>100</td><td>67</td><td>54</td><td>85</td></tr>
@@ -3007,7 +3029,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college help.frederick.edu"><td>Frederick Community College</td><td>help.frederick.edu</td><td>1</td><td>94</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="florida state college at jacksonville help.fscj.edu"><td>Florida State College at Jacksonville</td><td>help.fscj.edu</td><td>1</td><td>98</td><td>98</td><td>100</td><td>92</td></tr>
 <tr data-search="georgetown university help.georgetown.edu"><td>Georgetown University</td><td>help.georgetown.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>58</td></tr>
-<tr data-search="grinnell college help.grinnell.edu"><td>Grinnell College</td><td>help.grinnell.edu</td><td>2</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
+<tr data-search="grinnell college help.grinnell.edu"><td>Grinnell College</td><td>help.grinnell.edu</td><td>3</td><td>100</td><td>100</td><td>57</td><td>54</td></tr>
 <tr data-search="greenville technical college help.gvltec.edu"><td>Greenville Technical College</td><td>help.gvltec.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="hilbert college help.hilbert.edu"><td>Hilbert College</td><td>help.hilbert.edu</td><td>1</td><td>100</td><td>95</td><td>77</td><td>91</td></tr>
 <tr data-search="hindu university of america help.hua.edu"><td>Hindu University of America</td><td>help.hua.edu</td><td>1</td><td>99</td><td>98</td><td>77</td><td>100</td></tr>
@@ -3075,7 +3097,8 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college helpdesk.frederick.edu"><td>Frederick Community College</td><td>helpdesk.frederick.edu</td><td>1</td><td>98</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="frostburg state university is a comprehensive regional university offering strong programs in liberal arts and sciences, business, education, environmental studies and the arts helpdesk.frostburg.edu"><td>Frostburg State University is a comprehensive regional university offering strong programs in liberal arts and sciences, business, education, environmental studies and the arts</td><td>helpdesk.frostburg.edu</td><td>1</td><td>100</td><td>98</td><td>88</td><td>90</td></tr>
 <tr data-search="gardner webb university helpdesk.gardner-webb.edu"><td>Gardner Webb University</td><td>helpdesk.gardner-webb.edu</td><td>1</td><td>87</td><td>86</td><td>96</td><td>58</td></tr>
-<tr data-search="georgia medical institute (gmi) is now everest helpdesk.georgian.edu"><td>Georgia Medical Institute (GMI) is now Everest</td><td>helpdesk.georgian.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr data-search="garrett college helpdesk.gaston.edu"><td>Garrett College</td><td>helpdesk.gaston.edu</td><td>1</td><td>100</td><td>80</td><td>85</td><td>82</td></tr>
+<tr data-search="georgia medical institute (gmi) is now everest helpdesk.georgian.edu"><td>Georgia Medical Institute (GMI) is now Everest</td><td>helpdesk.georgian.edu</td><td>1</td><td>99</td><td>96</td><td>92</td><td>58</td></tr>
 <tr data-search="great falls college montana state university helpdesk.gfcmsu.edu"><td>Great Falls College Montana State University</td><td>helpdesk.gfcmsu.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>50</td></tr>
 <tr data-search="georgia gwinnett college helpdesk.ggc.edu"><td>Georgia Gwinnett College</td><td>helpdesk.ggc.edu</td><td>1</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
 <tr data-search="gemological institute of america helpdesk.ghc.edu"><td>Gemological Institute of America</td><td>helpdesk.ghc.edu</td><td>1</td><td>100</td><td>86</td><td>73</td><td>58</td></tr>
@@ -3154,6 +3177,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgetown university history.georgetown.edu"><td>Georgetown University</td><td>history.georgetown.edu</td><td>1</td><td>99</td><td>95</td><td>73</td><td>92</td></tr>
 <tr data-search="georgia state university history.gsu.edu"><td>Georgia State University</td><td>history.gsu.edu</td><td>1</td><td>73</td><td>91</td><td>58</td><td>85</td></tr>
 <tr data-search="hanover college history.hanover.edu"><td>Hanover College</td><td>history.hanover.edu</td><td>1</td><td>76</td><td>88</td><td>96</td><td>75</td></tr>
+<tr data-search="howard university history.howard.edu"><td>Howard University</td><td>history.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college history.ozarka.edu"><td>Home Ozarka College</td><td>history.ozarka.edu</td><td>1</td><td>98</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="hope international university hiu.edu"><td>Hope International University</td><td>hiu.edu</td><td>1</td><td>98</td><td>44</td><td>69</td><td>67</td></tr>
 <tr data-search="hiuroyals.com hiuroyals.com"><td>hiuroyals.com</td><td>hiuroyals.com</td><td>1</td><td>62</td><td>88</td><td>73</td><td>92</td></tr>
@@ -3164,14 +3188,14 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="holy names university, oakland ca hnu.edu"><td>Holy Names University, Oakland CA</td><td>hnu.edu</td><td>1</td><td>100</td><td>93</td><td>73</td><td>92</td></tr>
 <tr data-search="hodges university hodges.edu"><td>Hodges University</td><td>hodges.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="hofstra university hofstra.edu"><td>Hofstra University</td><td>hofstra.edu</td><td>1</td><td>98</td><td>100</td><td>73</td><td>92</td></tr>
-<tr data-search="hofstra.service-now.com hofstra.service-now.com"><td>hofstra.service-now.com</td><td>hofstra.service-now.com</td><td>1</td><td>100</td><td>75</td><td>73</td><td>91</td></tr>
+<tr data-search="hofstra.service-now.com hofstra.service-now.com"><td>hofstra.service-now.com</td><td>hofstra.service-now.com</td><td>2</td><td>100</td><td>75</td><td>73</td><td>91</td></tr>
 <tr data-search="hollins university hollins.edu"><td>Hollins University</td><td>hollins.edu</td><td>1</td><td>100</td><td>95</td><td>73</td><td>92</td></tr>
 <tr data-search="holmes bible college holmes.edu"><td>Holmes Bible College</td><td>holmes.edu</td><td>1</td><td>99</td><td>71</td><td>100</td><td>92</td></tr>
 <tr data-search="holmes community college holmescc.edu"><td>Holmes Community College</td><td>holmescc.edu</td><td>1</td><td>91</td><td>86</td><td>77</td><td>92</td></tr>
 <tr data-search="holy apostles college &amp; seminary holyapostles.edu"><td>Holy Apostles College &amp; Seminary</td><td>holyapostles.edu</td><td>1</td><td>74</td><td>82</td><td>77</td><td>92</td></tr>
 <tr data-search="college of the holy cross holycross.edu"><td>College of the Holy Cross</td><td>holycross.edu</td><td>1</td><td>78</td><td>100</td><td>73</td><td>92</td></tr>
 <tr data-search="home.dartmouth.edu home.dartmouth.edu"><td>home.dartmouth.edu</td><td>home.dartmouth.edu</td><td>3</td><td>97</td><td>94</td><td>73</td><td>85</td></tr>
-<tr data-search="home.hamptonu.edu home.hamptonu.edu"><td>home.hamptonu.edu</td><td>home.hamptonu.edu</td><td>6</td><td>96</td><td>91</td><td>64</td><td>86</td></tr>
+<tr data-search="home.hamptonu.edu home.hamptonu.edu"><td>home.hamptonu.edu</td><td>home.hamptonu.edu</td><td>7</td><td>96</td><td>90</td><td>65</td><td>86</td></tr>
 <tr data-search="home.heartland.edu home.heartland.edu"><td>home.heartland.edu</td><td>home.heartland.edu</td><td>1</td><td>76</td><td>96</td><td>92</td><td>100</td></tr>
 <tr data-search="homeopathic college of canada homeopathy.edu"><td>Homeopathic College of Canada</td><td>homeopathy.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="american international university - bangladesh honors.aiub.edu"><td>American International University - Bangladesh</td><td>honors.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
@@ -3220,11 +3244,15 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="florida polytechnic university housing.floridapoly.edu"><td>Florida Polytechnic University</td><td>housing.floridapoly.edu</td><td>4</td><td>100</td><td>100</td><td>87</td><td>100</td></tr>
 <tr data-search="frederick community college housing.frederick.edu"><td>Frederick Community College</td><td>housing.frederick.edu</td><td>1</td><td>90</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia institute of technology housing.gatech.edu"><td>Georgia Institute of Technology</td><td>housing.gatech.edu</td><td>1</td><td>94</td><td>86</td><td>96</td><td>100</td></tr>
-<tr data-search="hope college housing.hope.edu"><td>Hope College</td><td>housing.hope.edu</td><td>1</td><td>100</td><td>98</td><td>100</td><td>50</td></tr>
-<tr data-search="howard university howard.edu"><td>Howard University</td><td>howard.edu</td><td>1</td><td>65</td><td>93</td><td>77</td><td>92</td></tr>
+<tr data-search="hope college housing.hope.edu"><td>Hope College</td><td>housing.hope.edu</td><td>2</td><td>98</td><td>98</td><td>100</td><td>50</td></tr>
+<tr data-search="howard university howard.edu"><td>Howard University</td><td>howard.edu</td><td>1</td><td>77</td><td>93</td><td>73</td><td>92</td></tr>
+<tr data-search="howard community college howardcc.edu"><td>Howard Community College</td><td>howardcc.edu</td><td>1</td><td>82</td><td>100</td><td>69</td><td>92</td></tr>
+<tr data-search="howardcctech.atlassian.net howardcctech.atlassian.net"><td>howardcctech.atlassian.net</td><td>howardcctech.atlassian.net</td><td>1</td><td>52</td><td>92</td><td>92</td><td>92</td></tr>
+<tr data-search="howard community college howardcollege.edu"><td>Howard Community College</td><td>howardcollege.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="hawaii pacific university hpu.edu"><td>Hawaii Pacific University</td><td>hpu.edu</td><td>1</td><td>96</td><td>71</td><td>73</td><td>75</td></tr>
 <tr data-search="hpu.libguides.com hpu.libguides.com"><td>hpu.libguides.com</td><td>hpu.libguides.com</td><td>1</td><td>100</td><td>92</td><td>100</td><td>77</td></tr>
 <tr data-search="hpuedu.service-now.com hpuedu.service-now.com"><td>hpuedu.service-now.com</td><td>hpuedu.service-now.com</td><td>1</td><td>87</td><td>94</td><td>77</td><td>50</td></tr>
+<tr data-search="howard payne university hputx.edu"><td>Howard Payne University</td><td>hputx.edu</td><td>1</td><td>79</td><td>87</td><td>73</td><td>92</td></tr>
 <tr data-search="american international university - bangladesh hr.aiub.edu"><td>American International University - Bangladesh</td><td>hr.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: hr.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>hr.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search=":: american university in dubai :: hr.aud.edu"><td>:: American University in Dubai ::</td><td>hr.aud.edu</td><td>1</td><td>99</td><td>57</td><td>92</td><td>83</td></tr>
@@ -3248,10 +3276,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgetown university hr.georgetown.edu"><td>Georgetown University</td><td>hr.georgetown.edu</td><td>1</td><td>100</td><td>95</td><td>100</td><td>92</td></tr>
 <tr data-search="georgia state university hr.gsu.edu"><td>Georgia State University</td><td>hr.gsu.edu</td><td>1</td><td>53</td><td>94</td><td>58</td><td>92</td></tr>
 <tr data-search="george washington university hr.gwu.edu"><td>George Washington University</td><td>hr.gwu.edu</td><td>1</td><td>92</td><td>97</td><td>73</td><td>100</td></tr>
+<tr data-search="howard university hr.howard.edu"><td>Howard University</td><td>hr.howard.edu</td><td>1</td><td>99</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="college of marin hr.marin.edu"><td>College of Marin</td><td>hr.marin.edu</td><td>1</td><td>89</td><td>90</td><td>96</td><td>61</td></tr>
 <tr data-search="home ozarka college hr.ozarka.edu"><td>Home Ozarka College</td><td>hr.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="academic medical center at state university of new york at stony brook hr.stonybrookmedicine.edu"><td>Academic medical center at State University of New York at Stony Brook</td><td>hr.stonybrookmedicine.edu</td><td>1</td><td>100</td><td>91</td><td>96</td><td>92</td></tr>
 <tr data-search="central virginia community college hr.vccs.edu"><td>Central Virginia Community College</td><td>hr.vccs.edu</td><td>1</td><td>100</td><td>78</td><td>92</td><td>90</td></tr>
+<tr data-search="hr college of commerce &amp; economics hrcollege.edu"><td>HR College of Commerce &amp; Economics</td><td>hrcollege.edu</td><td>1</td><td>58</td><td>68</td><td>54</td><td>77</td></tr>
 <tr data-search="hobe sound bible college hsbc.edu"><td>Hobe Sound Bible College</td><td>hsbc.edu</td><td>1</td><td>76</td><td>97</td><td>92</td><td>100</td></tr>
 <tr data-search="hampden-sydney college hsc.edu"><td>Hampden-Sydney College</td><td>hsc.edu</td><td>1</td><td>94</td><td>96</td><td>77</td><td>92</td></tr>
 <tr data-search="hsc.instructure.com hsc.instructure.com"><td>hsc.instructure.com</td><td>hsc.instructure.com</td><td>1</td><td>84</td><td>87</td><td>100</td><td>100</td></tr>
@@ -3271,12 +3301,15 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="gordon college, one of the top christian colleges in america &amp; new england humanresources.gordon.edu"><td>Gordon College, one of the top Christian colleges in America &amp; New England</td><td>humanresources.gordon.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) humanresources.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>humanresources.highline.edu</td><td>1</td><td>100</td><td>84</td><td>96</td><td>85</td></tr>
 <tr data-search="home ozarka college humanresources.ozarka.edu"><td>Home Ozarka College</td><td>humanresources.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
+<tr data-search="humboldt state university humboldt.edu"><td>Humboldt State University</td><td>humboldt.edu</td><td>1</td><td>79</td><td>97</td><td>77</td><td>100</td></tr>
+<tr data-search="hudson valley community college hvcc.edu"><td>Hudson Valley Community College</td><td>hvcc.edu</td><td>1</td><td>66</td><td>77</td><td>73</td><td>91</td></tr>
+<tr data-search="hvcc.teamdynamix.com hvcc.teamdynamix.com"><td>hvcc.teamdynamix.com</td><td>hvcc.teamdynamix.com</td><td>1</td><td>100</td><td>94</td><td>92</td><td>82</td></tr>
 <tr data-search="hobart and william smith colleges hws.edu"><td>Hobart and William Smith Colleges</td><td>hws.edu</td><td>1</td><td>99</td><td>90</td><td>77</td><td>92</td></tr>
 <tr data-search="iowa state university of science and technology iastate.edu"><td>Iowa State University of Science and Technology</td><td>iastate.edu</td><td>1</td><td>94</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search=":: welcome to ibais university :: ibais.edu"><td>:: Welcome to IBAIS University ::</td><td>ibais.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="id.atlassian.com id.atlassian.com"><td>id.atlassian.com</td><td>id.atlassian.com</td><td>2</td><td>92</td><td>98</td><td>75</td><td>58</td></tr>
 <tr data-search="id.churchofjesuschrist.org id.churchofjesuschrist.org"><td>id.churchofjesuschrist.org</td><td>id.churchofjesuschrist.org</td><td>4</td><td>76</td><td>92</td><td>88</td><td>58</td></tr>
-<tr data-search="id.quicklaunch.io id.quicklaunch.io"><td>id.quicklaunch.io</td><td>id.quicklaunch.io</td><td>54</td><td>99</td><td>92</td><td>76</td><td>44</td></tr>
+<tr data-search="id.quicklaunch.io id.quicklaunch.io"><td>id.quicklaunch.io</td><td>id.quicklaunch.io</td><td>56</td><td>99</td><td>92</td><td>76</td><td>44</td></tr>
 <tr data-search="construction school brooklyn ny technical school institute of design &amp; construction idc.edu"><td>Construction School Brooklyn NY Technical School Institute of Design &amp; Construction</td><td>idc.edu</td><td>1</td><td>80</td><td>80</td><td>73</td><td>92</td></tr>
 <tr data-search="ideas.gatech.edu ideas.gatech.edu"><td>ideas.gatech.edu</td><td>ideas.gatech.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>85</td></tr>
 <tr data-search="identity.elluciancloud.com identity.elluciancloud.com"><td>identity.elluciancloud.com</td><td>identity.elluciancloud.com</td><td>4</td><td>100</td><td>98</td><td>92</td><td>100</td></tr>
@@ -3288,12 +3321,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="idp.csustan.edu idp.csustan.edu"><td>idp.csustan.edu</td><td>idp.csustan.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="idp.duq.edu idp.duq.edu"><td>idp.duq.edu</td><td>idp.duq.edu</td><td>1</td><td>93</td><td>93</td><td>100</td><td>91</td></tr>
 <tr data-search="idp.elon.edu idp.elon.edu"><td>idp.elon.edu</td><td>idp.elon.edu</td><td>1</td><td>100</td><td>78</td><td>100</td><td>91</td></tr>
-<tr data-search="idp.gcsu.edu idp.gcsu.edu"><td>idp.gcsu.edu</td><td>idp.gcsu.edu</td><td>4</td><td>94</td><td>97</td><td>77</td><td>91</td></tr>
+<tr data-search="idp.gcsu.edu idp.gcsu.edu"><td>idp.gcsu.edu</td><td>idp.gcsu.edu</td><td>6</td><td>96</td><td>97</td><td>82</td><td>91</td></tr>
 <tr data-search="idp.gsu.edu idp.gsu.edu"><td>idp.gsu.edu</td><td>idp.gsu.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>90</td></tr>
 <tr data-search="idp.hampshire.edu idp.hampshire.edu"><td>idp.hampshire.edu</td><td>idp.hampshire.edu</td><td>1</td><td>100</td><td>71</td><td>96</td><td>90</td></tr>
-<tr data-search="idp.hfcc.edu idp.hfcc.edu"><td>idp.hfcc.edu</td><td>idp.hfcc.edu</td><td>9</td><td>100</td><td>89</td><td>100</td><td>90</td></tr>
+<tr data-search="idp.hfcc.edu idp.hfcc.edu"><td>idp.hfcc.edu</td><td>idp.hfcc.edu</td><td>13</td><td>100</td><td>89</td><td>100</td><td>90</td></tr>
 <tr data-search="inclusion.asu.edu inclusion.asu.edu"><td>inclusion.asu.edu</td><td>inclusion.asu.edu</td><td>1</td><td>95</td><td>98</td><td>92</td><td>85</td></tr>
-<tr data-search="international university of business agriculture and technology indiana.edu"><td>International University of Business Agriculture and Technology</td><td>indiana.edu</td><td>1</td><td>67</td><td>100</td><td>77</td><td>100</td></tr>
+<tr data-search="international university of business agriculture and technology indiana.edu"><td>International University of Business Agriculture and Technology</td><td>indiana.edu</td><td>1</td><td>84</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="info.abtech.edu info.abtech.edu"><td>info.abtech.edu</td><td>info.abtech.edu</td><td>1</td><td>78</td><td>83</td><td>96</td><td>54</td></tr>
 <tr data-search="info.bryant.edu info.bryant.edu"><td>info.bryant.edu</td><td>info.bryant.edu</td><td>1</td><td>100</td><td>90</td><td>73</td><td>85</td></tr>
 <tr data-search="american international university - bangladesh innovation.aiub.edu"><td>American International University - Bangladesh</td><td>innovation.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
@@ -3367,7 +3400,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search=":: southern union state community college :: intranet.suscc.edu"><td>:: Southern Union State Community College ::</td><td>intranet.suscc.edu</td><td>1</td><td>73</td><td>73</td><td>92</td><td>58</td></tr>
 <tr data-search="::institute of productivity &amp; management, india:: ipm.edu"><td>::Institute of Productivity &amp; Management, INDIA::</td><td>ipm.edu</td><td>1</td><td>96</td><td>95</td><td>73</td><td>92</td></tr>
 <tr data-search="is.bryant.edu is.bryant.edu"><td>is.bryant.edu</td><td>is.bryant.edu</td><td>1</td><td>93</td><td>98</td><td>73</td><td>85</td></tr>
-<tr data-search="university of southern california isi.edu"><td>University of Southern California</td><td>isi.edu</td><td>1</td><td>92</td><td>100</td><td>73</td><td>92</td></tr>
+<tr data-search="university of southern california isi.edu"><td>University of Southern California</td><td>isi.edu</td><td>1</td><td>99</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="american international university - bangladesh it.aiub.edu"><td>American International University - Bangladesh</td><td>it.aiub.edu</td><td>1</td><td>53</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: it.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>it.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="austin community college it.austincc.edu"><td>Austin Community College</td><td>it.austincc.edu</td><td>1</td><td>91</td><td>92</td><td>96</td><td>58</td></tr>
@@ -3417,6 +3450,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="harford community college its.harford.edu"><td>Harford Community College</td><td>its.harford.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) its.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>its.highline.edu</td><td>1</td><td>100</td><td>84</td><td>92</td><td>85</td></tr>
 <tr data-search="hofstra university its.hofstra.edu"><td>Hofstra University</td><td>its.hofstra.edu</td><td>1</td><td>100</td><td>96</td><td>77</td><td>58</td></tr>
+<tr data-search="hudson valley community college its.hvcc.edu"><td>Hudson Valley Community College</td><td>its.hvcc.edu</td><td>1</td><td>98</td><td>100</td><td>69</td><td>54</td></tr>
 <tr data-search="home ozarka college its.ozarka.edu"><td>Home Ozarka College</td><td>its.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="jacketconnect.bw.edu jacketconnect.bw.edu"><td>jacketconnect.bw.edu</td><td>jacketconnect.bw.edu</td><td>1</td><td>70</td><td>96</td><td>77</td><td>100</td></tr>
 <tr data-search=":: thomas jefferson university : jefferson medical college : jefferson college of graduate studies : jefferson school of health profession : jefferson school of nursing : jefferson school of pharmacy : jefferson school of population health :: jefferson.edu"><td>:: Thomas Jefferson University : Jefferson Medical College : Jefferson College of Graduate Studies : Jefferson School of Health Profession : Jefferson School of Nursing : Jefferson School of Pharmacy : Jefferson School of Population Health ::</td><td>jefferson.edu</td><td>1</td><td>92</td><td>90</td><td>58</td><td>100</td></tr>
@@ -3433,7 +3467,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="kace-k1000.fitchburgstate.edu kace-k1000.fitchburgstate.edu"><td>kace-k1000.fitchburgstate.edu</td><td>kace-k1000.fitchburgstate.edu</td><td>1</td><td>100</td><td>89</td><td>96</td><td>42</td></tr>
 <tr data-search="kb.fvtc.edu kb.fvtc.edu"><td>kb.fvtc.edu</td><td>kb.fvtc.edu</td><td>1</td><td>99</td><td>94</td><td>73</td><td>92</td></tr>
 <tr data-search="kansas state university ksu.edu"><td>Kansas State University</td><td>ksu.edu</td><td>1</td><td>77</td><td>100</td><td>73</td><td>100</td></tr>
-<tr data-search="the university of kansas ku.edu"><td>The University of Kansas</td><td>ku.edu</td><td>1</td><td>87</td><td>100</td><td>77</td><td>100</td></tr>
+<tr data-search="the university of kansas ku.edu"><td>The University of Kansas</td><td>ku.edu</td><td>1</td><td>95</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="american international university - bangladesh lab.aiub.edu"><td>American International University - Bangladesh</td><td>lab.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: lab.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>lab.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="dartmouth college lab.dartmouth.edu"><td>Dartmouth College</td><td>lab.dartmouth.edu</td><td>1</td><td>97</td><td>89</td><td>73</td><td>100</td></tr>
@@ -3469,6 +3503,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college law.frederick.edu"><td>Frederick Community College</td><td>law.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia state university law.gsu.edu"><td>Georgia State University</td><td>law.gsu.edu</td><td>1</td><td>48</td><td>78</td><td>58</td><td>85</td></tr>
 <tr data-search="hofstra university law.hofstra.edu"><td>Hofstra University</td><td>law.hofstra.edu</td><td>1</td><td>100</td><td>91</td><td>73</td><td>92</td></tr>
+<tr data-search="howard university law.howard.edu"><td>Howard University</td><td>law.howard.edu</td><td>1</td><td>99</td><td>96</td><td>96</td><td>100</td></tr>
 <tr data-search="homepage — university of louisville law.louisville.edu"><td>Homepage — University of Louisville</td><td>law.louisville.edu</td><td>1</td><td>76</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="an-najah national university law.najah.edu"><td>An-Najah National University</td><td>law.najah.edu</td><td>1</td><td>93</td><td>73</td><td>77</td><td>82</td></tr>
 <tr data-search="home ozarka college law.ozarka.edu"><td>Home Ozarka College</td><td>law.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
@@ -3482,7 +3517,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college legal.frederick.edu"><td>Frederick Community College</td><td>legal.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="hillsdale college legal.hillsdale.edu"><td>Hillsdale College</td><td>legal.hillsdale.edu</td><td>1</td><td>100</td><td>100</td><td>92</td><td>58</td></tr>
 <tr data-search="home ozarka college legal.ozarka.edu"><td>Home Ozarka College</td><td>legal.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
-<tr data-search="lehigh university lehigh.edu"><td>Lehigh University</td><td>lehigh.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
+<tr data-search="lehigh university lehigh.edu"><td>Lehigh University</td><td>lehigh.edu</td><td>1</td><td>99</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="lewis.gsu.edu lewis.gsu.edu"><td>lewis.gsu.edu</td><td>lewis.gsu.edu</td><td>1</td><td>88</td><td>98</td><td>58</td><td>92</td></tr>
 <tr data-search="lib.asu.edu lib.asu.edu"><td>lib.asu.edu</td><td>lib.asu.edu</td><td>1</td><td>95</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="lib.brown.edu lib.brown.edu"><td>lib.brown.edu</td><td>lib.brown.edu</td><td>1</td><td>93</td><td>95</td><td>96</td><td>100</td></tr>
@@ -3721,7 +3756,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="accredited online college lincolnonline.edu"><td>Accredited Online College</td><td>lincolnonline.edu</td><td>1</td><td>80</td><td>97</td><td>77</td><td>92</td></tr>
 <tr data-search="[lwc] lindsey wilson college lindsey.edu"><td>[LWC] Lindsey Wilson College</td><td>lindsey.edu</td><td>1</td><td>55</td><td>80</td><td>96</td><td>83</td></tr>
 <tr data-search="cankdeska cikana community college littlehoop.edu"><td>Cankdeska Cikana Community College</td><td>littlehoop.edu</td><td>1</td><td>89</td><td>85</td><td>73</td><td>92</td></tr>
-<tr data-search="live.hssu.edu live.hssu.edu"><td>live.hssu.edu</td><td>live.hssu.edu</td><td>1</td><td>100</td><td>83</td><td>77</td><td>73</td></tr>
+<tr data-search="live.hssu.edu live.hssu.edu"><td>live.hssu.edu</td><td>live.hssu.edu</td><td>2</td><td>99</td><td>86</td><td>73</td><td>73</td></tr>
 <tr data-search="american international university - bangladesh lms.aiub.edu"><td>American International University - Bangladesh</td><td>lms.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="lms.anrcollege.edu lms.anrcollege.edu"><td>lms.anrcollege.edu</td><td>lms.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="bay path university lms.baypath.edu"><td>Bay Path University</td><td>lms.baypath.edu</td><td>1</td><td>—</td><td>100</td><td>92</td><td>91</td></tr>
@@ -3787,26 +3822,27 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of technology login.gatech.edu"><td>Georgia Institute of Technology</td><td>login.gatech.edu</td><td>1</td><td>100</td><td>87</td><td>100</td><td>91</td></tr>
 <tr data-search="george fox university login.georgefox.edu"><td>George Fox University</td><td>login.georgefox.edu</td><td>1</td><td>100</td><td>96</td><td>81</td><td>58</td></tr>
 <tr data-search="georgia medical institute (gmi) is now everest login.georgian.edu"><td>Georgia Medical Institute (GMI) is now Everest</td><td>login.georgian.edu</td><td>1</td><td>100</td><td>96</td><td>81</td><td>58</td></tr>
-<tr data-search="goshen college login.goshen.edu"><td>Goshen College</td><td>login.goshen.edu</td><td>3</td><td>100</td><td>92</td><td>94</td><td>58</td></tr>
+<tr data-search="goshen college login.goshen.edu"><td>Goshen College</td><td>login.goshen.edu</td><td>4</td><td>100</td><td>92</td><td>95</td><td>58</td></tr>
 <tr data-search="georgia piedmont technical college login.gptc.edu"><td>Georgia Piedmont Technical College</td><td>login.gptc.edu</td><td>1</td><td>100</td><td>96</td><td>81</td><td>58</td></tr>
 <tr data-search="graceland university login.graceland.edu"><td>Graceland University</td><td>login.graceland.edu</td><td>1</td><td>99</td><td>67</td><td>69</td><td>73</td></tr>
 <tr data-search="georgia state university login.gsu.edu"><td>Georgia State University</td><td>login.gsu.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="gwinnett technical college login.gwinnetttech.edu"><td>Gwinnett Technical College</td><td>login.gwinnetttech.edu</td><td>1</td><td>100</td><td>92</td><td>81</td><td>58</td></tr>
-<tr data-search="harvard university login.harvard.edu"><td>Harvard University</td><td>login.harvard.edu</td><td>3</td><td>100</td><td>99</td><td>97</td><td>58</td></tr>
+<tr data-search="harvard university login.harvard.edu"><td>Harvard University</td><td>login.harvard.edu</td><td>4</td><td>100</td><td>99</td><td>97</td><td>58</td></tr>
 <tr data-search="herkimer county community college login.herkimer.edu"><td>Herkimer County Community College</td><td>login.herkimer.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="hesston college login.hesston.edu"><td>Hesston College</td><td>login.hesston.edu</td><td>2</td><td>100</td><td>94</td><td>46</td><td>45</td></tr>
+<tr data-search="hesston college login.hesston.edu"><td>Hesston College</td><td>login.hesston.edu</td><td>3</td><td>100</td><td>94</td><td>52</td><td>45</td></tr>
+<tr data-search="howard community college login.howardcc.edu"><td>Howard Community College</td><td>login.howardcc.edu</td><td>1</td><td>—</td><td>96</td><td>69</td><td>45</td></tr>
 <tr data-search="login.library.capella.edu login.library.capella.edu"><td>login.library.capella.edu</td><td>login.library.capella.edu</td><td>1</td><td>100</td><td>88</td><td>77</td><td>90</td></tr>
 <tr data-search="login.library.cocc.edu login.library.cocc.edu"><td>login.library.cocc.edu</td><td>login.library.cocc.edu</td><td>1</td><td>100</td><td>83</td><td>92</td><td>91</td></tr>
 <tr data-search="login.library.collin.edu login.library.collin.edu"><td>login.library.collin.edu</td><td>login.library.collin.edu</td><td>1</td><td>100</td><td>83</td><td>96</td><td>50</td></tr>
 <tr data-search="login.library.dbu.edu login.library.dbu.edu"><td>login.library.dbu.edu</td><td>login.library.dbu.edu</td><td>1</td><td>100</td><td>100</td><td>73</td><td>54</td></tr>
 <tr data-search="login.library.georgian.edu login.library.georgian.edu"><td>login.library.georgian.edu</td><td>login.library.georgian.edu</td><td>1</td><td>100</td><td>63</td><td>88</td><td>50</td></tr>
 <tr data-search="login.login.gtc.edu login.login.gtc.edu"><td>login.login.gtc.edu</td><td>login.login.gtc.edu</td><td>1</td><td>98</td><td>100</td><td>96</td><td>58</td></tr>
-<tr data-search="login.microsoftonline.com login.microsoftonline.com"><td>login.microsoftonline.com</td><td>login.microsoftonline.com</td><td>635</td><td>100</td><td>99</td><td>77</td><td>54</td></tr>
+<tr data-search="login.microsoftonline.com login.microsoftonline.com"><td>login.microsoftonline.com</td><td>login.microsoftonline.com</td><td>670</td><td>100</td><td>99</td><td>77</td><td>54</td></tr>
 <tr data-search="login.myschoolbuilding.com login.myschoolbuilding.com"><td>login.myschoolbuilding.com</td><td>login.myschoolbuilding.com</td><td>1</td><td>100</td><td>91</td><td>73</td><td>91</td></tr>
-<tr data-search="login.naz.edu login.naz.edu"><td>login.naz.edu</td><td>login.naz.edu</td><td>1</td><td>100</td><td>94</td><td>96</td><td>91</td></tr>
+<tr data-search="login.naz.edu login.naz.edu"><td>login.naz.edu</td><td>login.naz.edu</td><td>2</td><td>100</td><td>94</td><td>96</td><td>91</td></tr>
 <tr data-search="login.nocccd.edu login.nocccd.edu"><td>login.nocccd.edu</td><td>login.nocccd.edu</td><td>3</td><td>99</td><td>95</td><td>88</td><td>91</td></tr>
 <tr data-search="home ozarka college login.ozarka.edu"><td>Home Ozarka College</td><td>login.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
-<tr data-search="home » saint mary\&#x27;s college, notre dame, in login.saintmarys.edu"><td>Home » Saint Mary\&#x27;s College, Notre Dame, IN</td><td>login.saintmarys.edu</td><td>1</td><td>99</td><td>87</td><td>46</td><td>45</td></tr>
+<tr data-search="home » saint mary\&#x27;s college, notre dame, in login.saintmarys.edu"><td>Home » Saint Mary\&#x27;s College, Notre Dame, IN</td><td>login.saintmarys.edu</td><td>2</td><td>99</td><td>87</td><td>56</td><td>45</td></tr>
 <tr data-search="college of saint catherine login.stkate.edu"><td>College of Saint Catherine</td><td>login.stkate.edu</td><td>1</td><td>100</td><td>91</td><td>81</td><td>58</td></tr>
 <tr data-search="loginp.fordham.edu loginp.fordham.edu"><td>loginp.fordham.edu</td><td>loginp.fordham.edu</td><td>5</td><td>100</td><td>86</td><td>96</td><td>91</td></tr>
 <tr data-search="logon.bradley.edu logon.bradley.edu"><td>logon.bradley.edu</td><td>logon.bradley.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -3856,7 +3892,9 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="franklin pierce university mail.franklinpierce.edu"><td>Franklin Pierce University</td><td>mail.franklinpierce.edu</td><td>1</td><td>100</td><td>82</td><td>92</td><td>50</td></tr>
 <tr data-search="mail.garrettcollege.edu mail.garrettcollege.edu"><td>mail.garrettcollege.edu</td><td>mail.garrettcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="georgia institute of cosmetology mail.gic.edu"><td>Georgia Institute of Cosmetology</td><td>mail.gic.edu</td><td>1</td><td>100</td><td>82</td><td>92</td><td>50</td></tr>
+<tr data-search="humacao community college mail.hccpr.edu"><td>Humacao Community College</td><td>mail.hccpr.edu</td><td>1</td><td>83</td><td>72</td><td>69</td><td>69</td></tr>
 <tr data-search="henry ford community college mail.hfcc.edu"><td>Henry Ford Community College</td><td>mail.hfcc.edu</td><td>1</td><td>100</td><td>94</td><td>96</td><td>90</td></tr>
+<tr data-search="horizon college and seminary mail.horizon.edu"><td>Horizon College and Seminary</td><td>mail.horizon.edu</td><td>1</td><td>91</td><td>95</td><td>73</td><td>100</td></tr>
 <tr data-search="college of mount st. joseph mail.msj.edu"><td>College of Mount St. Joseph</td><td>mail.msj.edu</td><td>1</td><td>100</td><td>82</td><td>92</td><td>50</td></tr>
 <tr data-search="césar ritz colleges switzerland mail.ritz.edu"><td>César Ritz Colleges Switzerland</td><td>mail.ritz.edu</td><td>1</td><td>78</td><td>57</td><td>100</td><td>73</td></tr>
 <tr data-search="distance learning courses and programs at warnborough college at bachelors, masters, and phd levels mail.warnborough.edu"><td>Distance Learning Courses and Programs at Warnborough College at Bachelors, Masters, and PhD levels</td><td>mail.warnborough.edu</td><td>1</td><td>84</td><td>86</td><td>96</td><td>100</td></tr>
@@ -3937,6 +3975,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college medicine.frederick.edu"><td>Frederick Community College</td><td>medicine.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="georgetown university medicine.georgetown.edu"><td>Georgetown University</td><td>medicine.georgetown.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="hofstra university medicine.hofstra.edu"><td>Hofstra University</td><td>medicine.hofstra.edu</td><td>1</td><td>99</td><td>87</td><td>92</td><td>85</td></tr>
+<tr data-search="howard university medicine.howard.edu"><td>Howard University</td><td>medicine.howard.edu</td><td>1</td><td>98</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="homepage — university of louisville medicine.louisville.edu"><td>Homepage — University of Louisville</td><td>medicine.louisville.edu</td><td>1</td><td>76</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college medicine.ozarka.edu"><td>Home Ozarka College</td><td>medicine.ozarka.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="mentalhealth.gatech.edu mentalhealth.gatech.edu"><td>mentalhealth.gatech.edu</td><td>mentalhealth.gatech.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
@@ -3947,7 +3986,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="military.gsu.edu military.gsu.edu"><td>military.gsu.edu</td><td>military.gsu.edu</td><td>1</td><td>87</td><td>85</td><td>58</td><td>85</td></tr>
 <tr data-search="militarystudents.appstate.edu militarystudents.appstate.edu"><td>militarystudents.appstate.edu</td><td>militarystudents.appstate.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>100</td></tr>
 <tr data-search="university of missouri - columbia missouri.edu"><td>University of Missouri - Columbia</td><td>missouri.edu</td><td>1</td><td>94</td><td>93</td><td>77</td><td>92</td></tr>
-<tr data-search="massachusetts institute of technology mit.edu"><td>Massachusetts Institute of Technology</td><td>mit.edu</td><td>1</td><td>92</td><td>95</td><td>100</td><td>92</td></tr>
+<tr data-search="massachusetts institute of technology mit.edu"><td>Massachusetts Institute of Technology</td><td>mit.edu</td><td>1</td><td>100</td><td>95</td><td>100</td><td>92</td></tr>
 <tr data-search="art school, art colleges massachusetts, ma montserrat.edu"><td>Art School, Art Colleges Massachusetts, MA</td><td>montserrat.edu</td><td>1</td><td>93</td><td>87</td><td>77</td><td>85</td></tr>
 <tr data-search="american international university - bangladesh moodle.aiub.edu"><td>American International University - Bangladesh</td><td>moodle.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="alcorn state university moodle.alcorn.edu"><td>Alcorn State University</td><td>moodle.alcorn.edu</td><td>1</td><td>89</td><td>100</td><td>100</td><td>61</td></tr>
@@ -4006,7 +4045,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="globe university &amp; minnesota school of business msbcollege.edu"><td>Globe University &amp; Minnesota School of Business</td><td>msbcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="college of mount st. joseph msj.edu"><td>College of Mount St. Joseph</td><td>msj.edu</td><td>1</td><td>92</td><td>83</td><td>73</td><td>100</td></tr>
 <tr data-search="msju.instructure.com msju.instructure.com"><td>msju.instructure.com</td><td>msju.instructure.com</td><td>1</td><td>94</td><td>84</td><td>100</td><td>100</td></tr>
-<tr data-search="michigan state university. est. 1855. east lansing, michigan usa. msu.edu"><td>Michigan State University. Est. 1855. East Lansing, Michigan USA.</td><td>msu.edu</td><td>1</td><td>84</td><td>91</td><td>58</td><td>85</td></tr>
+<tr data-search="michigan state university. est. 1855. east lansing, michigan usa. msu.edu"><td>Michigan State University. Est. 1855. East Lansing, Michigan USA.</td><td>msu.edu</td><td>1</td><td>97</td><td>91</td><td>54</td><td>85</td></tr>
 <tr data-search="american international university - bangladesh music.aiub.edu"><td>American International University - Bangladesh</td><td>music.aiub.edu</td><td>1</td><td>55</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: music.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>music.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="assumption university of thailand music.au.edu"><td>Assumption University of Thailand</td><td>music.au.edu</td><td>1</td><td>81</td><td>88</td><td>96</td><td>85</td></tr>
@@ -4215,7 +4254,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="myaccount.biola.edu myaccount.biola.edu"><td>myaccount.biola.edu</td><td>myaccount.biola.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
 <tr data-search="myaccount.fit.edu myaccount.fit.edu"><td>myaccount.fit.edu</td><td>myaccount.fit.edu</td><td>3</td><td>100</td><td>92</td><td>96</td><td>54</td></tr>
 <tr data-search="myapplications.microsoft.com myapplications.microsoft.com"><td>myapplications.microsoft.com</td><td>myapplications.microsoft.com</td><td>2</td><td>100</td><td>98</td><td>56</td><td>54</td></tr>
-<tr data-search="myapps.highline.edu myapps.highline.edu"><td>myapps.highline.edu</td><td>myapps.highline.edu</td><td>3</td><td>100</td><td>92</td><td>94</td><td>58</td></tr>
+<tr data-search="myapps.highline.edu myapps.highline.edu"><td>myapps.highline.edu</td><td>myapps.highline.edu</td><td>4</td><td>100</td><td>92</td><td>95</td><td>58</td></tr>
 <tr data-search="myapps.jefferson.edu myapps.jefferson.edu"><td>myapps.jefferson.edu</td><td>myapps.jefferson.edu</td><td>1</td><td>94</td><td>62</td><td>77</td><td>45</td></tr>
 <tr data-search="myapps.microsoft.com myapps.microsoft.com"><td>myapps.microsoft.com</td><td>myapps.microsoft.com</td><td>8</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
 <tr data-search="mybpcc.instructure.com mybpcc.instructure.com"><td>mybpcc.instructure.com</td><td>mybpcc.instructure.com</td><td>1</td><td>100</td><td>87</td><td>100</td><td>100</td></tr>
@@ -4296,8 +4335,8 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="nibbler.highlands.edu nibbler.highlands.edu"><td>nibbler.highlands.edu</td><td>nibbler.highlands.edu</td><td>1</td><td>100</td><td>96</td><td>92</td><td>91</td></tr>
 <tr data-search="arkansas colleges and universities northark.edu"><td>Arkansas Colleges and Universities</td><td>northark.edu</td><td>1</td><td>94</td><td>82</td><td>77</td><td>100</td></tr>
 <tr data-search="college degrees, nebraska community college, online classes northeast.edu"><td>College Degrees, Nebraska Community College, Online Classes</td><td>northeast.edu</td><td>1</td><td>82</td><td>97</td><td>73</td><td>91</td></tr>
-<tr data-search="northeastern university northeastern.edu"><td>Northeastern University</td><td>northeastern.edu</td><td>1</td><td>46</td><td>100</td><td>77</td><td>77</td></tr>
-<tr data-search="northwestern university in qatar northwestern.edu"><td>Northwestern University In Qatar</td><td>northwestern.edu</td><td>1</td><td>100</td><td>95</td><td>100</td><td>92</td></tr>
+<tr data-search="northeastern university northeastern.edu"><td>Northeastern University</td><td>northeastern.edu</td><td>1</td><td>67</td><td>100</td><td>77</td><td>77</td></tr>
+<tr data-search="northwestern university in qatar northwestern.edu"><td>Northwestern University In Qatar</td><td>northwestern.edu</td><td>1</td><td>99</td><td>95</td><td>100</td><td>92</td></tr>
 <tr data-search="notre dame college notredame.edu"><td>Notre Dame College</td><td>notredame.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="american international university - bangladesh nursing.aiub.edu"><td>American International University - Bangladesh</td><td>nursing.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: nursing.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>nursing.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -4421,6 +4460,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hillsdale college online.hillsdale.edu"><td>Hillsdale College</td><td>online.hillsdale.edu</td><td>1</td><td>99</td><td>100</td><td>81</td><td>92</td></tr>
 <tr data-search="hinds community college in mississippi online.hiram.edu"><td>Hinds Community College in Mississippi</td><td>online.hiram.edu</td><td>1</td><td>100</td><td>96</td><td>100</td><td>54</td></tr>
 <tr data-search="hong kong adventist college online.hkac.edu"><td>Hong Kong Adventist college</td><td>online.hkac.edu</td><td>1</td><td>100</td><td>100</td><td>73</td><td>54</td></tr>
+<tr data-search="howard university online.howard.edu"><td>Howard University</td><td>online.howard.edu</td><td>1</td><td>87</td><td>88</td><td>77</td><td>100</td></tr>
 <tr data-search="hawaii pacific university online.hpu.edu"><td>Hawaii Pacific University</td><td>online.hpu.edu</td><td>1</td><td>86</td><td>95</td><td>58</td><td>92</td></tr>
 <tr data-search="hobe sound bible college online.hsbc.edu"><td>Hobe Sound Bible College</td><td>online.hsbc.edu</td><td>1</td><td>100</td><td>77</td><td>100</td><td>100</td></tr>
 <tr data-search="[lwc] lindsey wilson college online.lindsey.edu"><td>[LWC] Lindsey Wilson College</td><td>online.lindsey.edu</td><td>1</td><td>100</td><td>64</td><td>73</td><td>83</td></tr>
@@ -4433,7 +4473,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="california state university system opendata.calstate.edu"><td>California State University System</td><td>opendata.calstate.edu</td><td>1</td><td>100</td><td>78</td><td>92</td><td>91</td></tr>
 <tr data-search="frederick community college opendata.frederick.edu"><td>Frederick Community College</td><td>opendata.frederick.edu</td><td>1</td><td>98</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college opendata.ozarka.edu"><td>Home Ozarka College</td><td>opendata.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
-<tr data-search="oregon state university oregonstate.edu"><td>Oregon State University</td><td>oregonstate.edu</td><td>1</td><td>96</td><td>92</td><td>73</td><td>100</td></tr>
+<tr data-search="oregon state university oregonstate.edu"><td>Oregon State University</td><td>oregonstate.edu</td><td>1</td><td>90</td><td>92</td><td>73</td><td>100</td></tr>
 <tr data-search="org-hillsdalecollege.samanage.com org-hillsdalecollege.samanage.com"><td>org-hillsdalecollege.samanage.com</td><td>org-hillsdalecollege.samanage.com</td><td>1</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
 <tr data-search="org.ccd.edu org.ccd.edu"><td>org.ccd.edu</td><td>org.ccd.edu</td><td>1</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
 <tr data-search="org.cctech.edu org.cctech.edu"><td>org.cctech.edu</td><td>org.cctech.edu</td><td>1</td><td>100</td><td>69</td><td>96</td><td>58</td></tr>
@@ -4447,7 +4487,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="american international university - bangladesh outlook.aiub.edu"><td>American International University - Bangladesh</td><td>outlook.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: outlook.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>outlook.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="camden county college outlook.camdencc.edu"><td>Camden County College</td><td>outlook.camdencc.edu</td><td>1</td><td>100</td><td>82</td><td>92</td><td>50</td></tr>
-<tr data-search="outlook.cloud.microsoft outlook.cloud.microsoft"><td>outlook.cloud.microsoft</td><td>outlook.cloud.microsoft</td><td>59</td><td>100</td><td>96</td><td>56</td><td>63</td></tr>
+<tr data-search="outlook.cloud.microsoft outlook.cloud.microsoft"><td>outlook.cloud.microsoft</td><td>outlook.cloud.microsoft</td><td>60</td><td>100</td><td>97</td><td>56</td><td>62</td></tr>
 <tr data-search="frederick community college outlook.frederick.edu"><td>Frederick Community College</td><td>outlook.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college outlook.ozarka.edu"><td>Home Ozarka College</td><td>outlook.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college ozarka.edu"><td>Home Ozarka College</td><td>ozarka.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -4459,7 +4499,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="college of alameda peralta.edu"><td>College of Alameda</td><td>peralta.edu</td><td>1</td><td>91</td><td>99</td><td>73</td><td>100</td></tr>
 <tr data-search="peralta.samanage.com peralta.samanage.com"><td>peralta.samanage.com</td><td>peralta.samanage.com</td><td>1</td><td>100</td><td>100</td><td>58</td><td>54</td></tr>
 <tr data-search="pg.4cd.edu pg.4cd.edu"><td>pg.4cd.edu</td><td>pg.4cd.edu</td><td>4</td><td>98</td><td>95</td><td>100</td><td>91</td></tr>
-<tr data-search="pg.grcc.edu pg.grcc.edu"><td>pg.grcc.edu</td><td>pg.grcc.edu</td><td>2</td><td>98</td><td>92</td><td>96</td><td>83</td></tr>
+<tr data-search="pg.grcc.edu pg.grcc.edu"><td>pg.grcc.edu</td><td>pg.grcc.edu</td><td>3</td><td>98</td><td>92</td><td>96</td><td>83</td></tr>
 <tr data-search="american international university - bangladesh pharmacy.aiub.edu"><td>American International University - Bangladesh</td><td>pharmacy.aiub.edu</td><td>1</td><td>57</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: pharmacy.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>pharmacy.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="auburn university pharmacy.auburn.edu"><td>Auburn University</td><td>pharmacy.auburn.edu</td><td>1</td><td>98</td><td>85</td><td>73</td><td>83</td></tr>
@@ -4467,6 +4507,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="family of faith college â a light to the nations pharmacy.famu.edu"><td>Family of Faith College â A Light to the Nations</td><td>pharmacy.famu.edu</td><td>1</td><td>95</td><td>93</td><td>77</td><td>92</td></tr>
 <tr data-search="frederick community college pharmacy.frederick.edu"><td>Frederick Community College</td><td>pharmacy.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="harding university pharmacy.harding.edu"><td>Harding University</td><td>pharmacy.harding.edu</td><td>1</td><td>100</td><td>93</td><td>54</td><td>92</td></tr>
+<tr data-search="howard university pharmacy.howard.edu"><td>Howard University</td><td>pharmacy.howard.edu</td><td>1</td><td>92</td><td>100</td><td>92</td><td>92</td></tr>
 <tr data-search="an-najah national university pharmacy.najah.edu"><td>An-Najah National University</td><td>pharmacy.najah.edu</td><td>1</td><td>70</td><td>82</td><td>77</td><td>91</td></tr>
 <tr data-search="home ozarka college pharmacy.ozarka.edu"><td>Home Ozarka College</td><td>pharmacy.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="philanthropies.churchofjesuschrist.org philanthropies.churchofjesuschrist.org"><td>philanthropies.churchofjesuschrist.org</td><td>philanthropies.churchofjesuschrist.org</td><td>3</td><td>76</td><td>98</td><td>58</td><td>92</td></tr>
@@ -4495,10 +4536,11 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of technology physics.gatech.edu"><td>Georgia Institute of Technology</td><td>physics.gatech.edu</td><td>1</td><td>95</td><td>90</td><td>100</td><td>85</td></tr>
 <tr data-search="georgetown university physics.georgetown.edu"><td>Georgetown University</td><td>physics.georgetown.edu</td><td>1</td><td>96</td><td>95</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia state university physics.gsu.edu"><td>Georgia State University</td><td>physics.gsu.edu</td><td>1</td><td>78</td><td>96</td><td>31</td><td>50</td></tr>
+<tr data-search="howard university physics.howard.edu"><td>Howard University</td><td>physics.howard.edu</td><td>1</td><td>87</td><td>96</td><td>96</td><td>85</td></tr>
 <tr data-search="home ozarka college physics.ozarka.edu"><td>Home Ozarka College</td><td>physics.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="college of william and mary physics.wm.edu"><td>College of William and Mary</td><td>physics.wm.edu</td><td>1</td><td>100</td><td>100</td><td>69</td><td>85</td></tr>
 <tr data-search="pirateport.ecu.edu pirateport.ecu.edu"><td>pirateport.ecu.edu</td><td>pirateport.ecu.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>66</td></tr>
-<tr data-search="pennsylvania institute of technology, media, pa pitt.edu"><td>Pennsylvania Institute of Technology, Media, PA</td><td>pitt.edu</td><td>1</td><td>98</td><td>100</td><td>100</td><td>92</td></tr>
+<tr data-search="pennsylvania institute of technology, media, pa pitt.edu"><td>Pennsylvania Institute of Technology, Media, PA</td><td>pitt.edu</td><td>1</td><td>99</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="american international university - bangladesh police.aiub.edu"><td>American International University - Bangladesh</td><td>police.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="carl albert state college police.carlalbert.edu"><td>Carl Albert State College</td><td>police.carlalbert.edu</td><td>1</td><td>100</td><td>72</td><td>100</td><td>90</td></tr>
 <tr data-search="colorado state university police.colostate.edu"><td>Colorado State University</td><td>police.colostate.edu</td><td>1</td><td>96</td><td>98</td><td>77</td><td>85</td></tr>
@@ -4609,9 +4651,10 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia state university president.gsu.edu"><td>Georgia State University</td><td>president.gsu.edu</td><td>1</td><td>76</td><td>87</td><td>58</td><td>85</td></tr>
 <tr data-search="george washington university president.gwu.edu"><td>George Washington University</td><td>president.gwu.edu</td><td>1</td><td>98</td><td>91</td><td>73</td><td>100</td></tr>
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) president.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>president.highline.edu</td><td>1</td><td>100</td><td>82</td><td>96</td><td>77</td></tr>
+<tr data-search="howard university president.howard.edu"><td>Howard University</td><td>president.howard.edu</td><td>1</td><td>100</td><td>98</td><td>96</td><td>92</td></tr>
 <tr data-search="college of marin president.marin.edu"><td>College of Marin</td><td>president.marin.edu</td><td>1</td><td>78</td><td>95</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college president.ozarka.edu"><td>Home Ozarka College</td><td>president.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
-<tr data-search="princeton university princeton.edu"><td>Princeton University</td><td>princeton.edu</td><td>1</td><td>88</td><td>93</td><td>96</td><td>50</td></tr>
+<tr data-search="princeton university princeton.edu"><td>Princeton University</td><td>princeton.edu</td><td>1</td><td>82</td><td>93</td><td>96</td><td>50</td></tr>
 <tr data-search="american international university - bangladesh privacy.aiub.edu"><td>American International University - Bangladesh</td><td>privacy.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="frederick community college privacy.frederick.edu"><td>Frederick Community College</td><td>privacy.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="george washington university privacy.gwu.edu"><td>George Washington University</td><td>privacy.gwu.edu</td><td>1</td><td>100</td><td>96</td><td>96</td><td>100</td></tr>
@@ -4629,14 +4672,17 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="duke university provost.duke.edu"><td>Duke University</td><td>provost.duke.edu</td><td>2</td><td>86</td><td>100</td><td>100</td><td>96</td></tr>
 <tr data-search="emory university home page provost.emory.edu"><td>Emory University Home Page</td><td>provost.emory.edu</td><td>1</td><td>100</td><td>96</td><td>100</td><td>100</td></tr>
 <tr data-search="georgetown university provost.georgetown.edu"><td>Georgetown University</td><td>provost.georgetown.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
+<tr data-search="howard university provost.howard.edu"><td>Howard University</td><td>provost.howard.edu</td><td>1</td><td>100</td><td>91</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college provost.ozarka.edu"><td>Home Ozarka College</td><td>provost.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="pss.austincc.edu pss.austincc.edu"><td>pss.austincc.edu</td><td>pss.austincc.edu</td><td>1</td><td>99</td><td>95</td><td>73</td><td>92</td></tr>
+<tr data-search="pennsylvania state university - schuylkill campus psu.edu"><td>Pennsylvania State University - Schuylkill Campus</td><td>psu.edu</td><td>1</td><td>84</td><td>96</td><td>73</td><td>100</td></tr>
 <tr data-search="american international university - bangladesh psychology.aiub.edu"><td>American International University - Bangladesh</td><td>psychology.aiub.edu</td><td>1</td><td>56</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: psychology.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>psychology.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="cornell university psychology.cornell.edu"><td>Cornell University</td><td>psychology.cornell.edu</td><td>1</td><td>100</td><td>99</td><td>100</td><td>92</td></tr>
 <tr data-search="east carolina university psychology.ecu.edu"><td>East Carolina University</td><td>psychology.ecu.edu</td><td>1</td><td>88</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="foothill college home psychology.fordham.edu"><td>Foothill College Home</td><td>psychology.fordham.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="georgetown university psychology.georgetown.edu"><td>Georgetown University</td><td>psychology.georgetown.edu</td><td>1</td><td>97</td><td>100</td><td>77</td><td>92</td></tr>
+<tr data-search="howard university psychology.howard.edu"><td>Howard University</td><td>psychology.howard.edu</td><td>1</td><td>82</td><td>92</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college psychology.ozarka.edu"><td>Home Ozarka College</td><td>psychology.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="american international university - bangladesh public-health.aiub.edu"><td>American International University - Bangladesh</td><td>public-health.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: public-health.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>public-health.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -4645,10 +4691,11 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="american international university - bangladesh public-policy.aiub.edu"><td>American International University - Bangladesh</td><td>public-policy.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: public-policy.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>public-policy.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college public-policy.frederick.edu"><td>Frederick Community College</td><td>public-policy.frederick.edu</td><td>2</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
-<tr data-search="purdue university purdue.edu"><td>Purdue University</td><td>purdue.edu</td><td>2</td><td>72</td><td>100</td><td>35</td><td>92</td></tr>
-<tr data-search="aims community college recreation.aims.edu"><td>Aims Community College</td><td>recreation.aims.edu</td><td>2</td><td>96</td><td>83</td><td>78</td><td>75</td></tr>
-<tr data-search="american international university - bangladesh recreation.aiub.edu"><td>American International University - Bangladesh</td><td>recreation.aiub.edu</td><td>2</td><td>54</td><td>94</td><td>96</td><td>100</td></tr>
-<tr data-search="::akkineni nageswara rao college,gudivada:: recreation.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>recreation.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr data-search="purdue university purdue.edu"><td>Purdue University</td><td>purdue.edu</td><td>2</td><td>72</td><td>100</td><td>44</td><td>92</td></tr>
+<tr data-search="pva.caltech.edu pva.caltech.edu"><td>pva.caltech.edu</td><td>pva.caltech.edu</td><td>1</td><td>100</td><td>98</td><td>92</td><td>92</td></tr>
+<tr data-search="aims community college recreation.aims.edu"><td>Aims Community College</td><td>recreation.aims.edu</td><td>1</td><td>97</td><td>83</td><td>69</td><td>75</td></tr>
+<tr data-search="american international university - bangladesh recreation.aiub.edu"><td>American International University - Bangladesh</td><td>recreation.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
+<tr data-search="::akkineni nageswara rao college,gudivada:: recreation.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>recreation.anrcollege.edu</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="auburn university recreation.auburn.edu"><td>Auburn University</td><td>recreation.auburn.edu</td><td>2</td><td>97</td><td>83</td><td>92</td><td>83</td></tr>
 <tr data-search="ave maria university &gt; home recreation.avemaria.edu"><td>Ave Maria University &gt; Home</td><td>recreation.avemaria.edu</td><td>2</td><td>100</td><td>98</td><td>96</td><td>100</td></tr>
 <tr data-search="bemidji state university recreation.bemidjistate.edu"><td>Bemidji State University</td><td>recreation.bemidjistate.edu</td><td>2</td><td>92</td><td>93</td><td>92</td><td>83</td></tr>
@@ -4732,15 +4779,16 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="george washington university research.gwu.edu"><td>George Washington University</td><td>research.gwu.edu</td><td>1</td><td>97</td><td>97</td><td>73</td><td>100</td></tr>
 <tr data-search="harvard university research.harvard.edu"><td>Harvard University</td><td>research.harvard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="hillsdale college research.hillsdale.edu"><td>Hillsdale College</td><td>research.hillsdale.edu</td><td>1</td><td>86</td><td>97</td><td>96</td><td>83</td></tr>
+<tr data-search="howard university research.howard.edu"><td>Howard University</td><td>research.howard.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search=":: thomas jefferson university : jefferson medical college : jefferson college of graduate studies : jefferson school of health profession : jefferson school of nursing : jefferson school of pharmacy : jefferson school of population health :: research.jefferson.edu"><td>:: Thomas Jefferson University : Jefferson Medical College : Jefferson College of Graduate Studies : Jefferson School of Health Profession : Jefferson School of Nursing : Jefferson School of Pharmacy : Jefferson School of Population Health ::</td><td>research.jefferson.edu</td><td>1</td><td>96</td><td>83</td><td>77</td><td>83</td></tr>
 <tr data-search="homepage — university of louisville research.louisville.edu"><td>Homepage — University of Louisville</td><td>research.louisville.edu</td><td>1</td><td>73</td><td>98</td><td>77</td><td>100</td></tr>
 <tr data-search="home ozarka college research.ozarka.edu"><td>Home Ozarka College</td><td>research.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="college of osteopathic medicine of the pacific (western university of health sciences) research.westernu.edu"><td>College of Osteopathic Medicine of the Pacific (Western University of Health Sciences)</td><td>research.westernu.edu</td><td>1</td><td>95</td><td>98</td><td>100</td><td>100</td></tr>
 <tr data-search="researchbysubject.bucknell.edu researchbysubject.bucknell.edu"><td>researchbysubject.bucknell.edu</td><td>researchbysubject.bucknell.edu</td><td>1</td><td>100</td><td>90</td><td>100</td><td>92</td></tr>
-<tr data-search="rice university rice.edu"><td>Rice University</td><td>rice.edu</td><td>1</td><td>91</td><td>92</td><td>77</td><td>100</td></tr>
+<tr data-search="rice university rice.edu"><td>Rice University</td><td>rice.edu</td><td>1</td><td>99</td><td>92</td><td>73</td><td>100</td></tr>
 <tr data-search="césar ritz colleges switzerland ritz.edu"><td>César Ritz Colleges Switzerland</td><td>ritz.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="university of rochester rochester.edu"><td>University of Rochester</td><td>rochester.edu</td><td>1</td><td>95</td><td>100</td><td>77</td><td>100</td></tr>
-<tr data-search="rutgers, the state university of new jersey rutgers.edu"><td>Rutgers, The State University of New Jersey</td><td>rutgers.edu</td><td>1</td><td>83</td><td>93</td><td>58</td><td>100</td></tr>
+<tr data-search="university of rochester rochester.edu"><td>University of Rochester</td><td>rochester.edu</td><td>1</td><td>77</td><td>100</td><td>77</td><td>100</td></tr>
+<tr data-search="rutgers, the state university of new jersey rutgers.edu"><td>Rutgers, The State University of New Jersey</td><td>rutgers.edu</td><td>1</td><td>97</td><td>96</td><td>54</td><td>100</td></tr>
 <tr data-search="aims community college safety.aims.edu"><td>Aims Community College</td><td>safety.aims.edu</td><td>1</td><td>100</td><td>95</td><td>100</td><td>92</td></tr>
 <tr data-search="american international university - bangladesh safety.aiub.edu"><td>American International University - Bangladesh</td><td>safety.aiub.edu</td><td>1</td><td>58</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="california institute of technology safety.caltech.edu"><td>California Institute of Technology</td><td>safety.caltech.edu</td><td>1</td><td>93</td><td>100</td><td>96</td><td>92</td></tr>
@@ -4812,7 +4860,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="college of the siskiyous siskiyous.edu"><td>College of the Siskiyous</td><td>siskiyous.edu</td><td>1</td><td>100</td><td>81</td><td>69</td><td>83</td></tr>
 <tr data-search="cordoba university siss.edu"><td>Cordoba University</td><td>siss.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="sites.google.com sites.google.com"><td>sites.google.com</td><td>sites.google.com</td><td>3</td><td>98</td><td>93</td><td>85</td><td>89</td></tr>
-<tr data-search="sites.highlands.edu sites.highlands.edu"><td>sites.highlands.edu</td><td>sites.highlands.edu</td><td>8</td><td>84</td><td>98</td><td>73</td><td>84</td></tr>
+<tr data-search="sites.highlands.edu sites.highlands.edu"><td>sites.highlands.edu</td><td>sites.highlands.edu</td><td>9</td><td>86</td><td>98</td><td>73</td><td>84</td></tr>
 <tr data-search="california state university, san jose sjsu.edu"><td>California State University, San Jose</td><td>sjsu.edu</td><td>2</td><td>72</td><td>98</td><td>73</td><td>100</td></tr>
 <tr data-search="sms.asu.edu sms.asu.edu"><td>sms.asu.edu</td><td>sms.asu.edu</td><td>1</td><td>63</td><td>94</td><td>96</td><td>85</td></tr>
 <tr data-search="southern methodist university smu.edu"><td>Southern Methodist University</td><td>smu.edu</td><td>1</td><td>70</td><td>100</td><td>73</td><td>100</td></tr>
@@ -4846,7 +4894,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college sponsored.frederick.edu"><td>Frederick Community College</td><td>sponsored.frederick.edu</td><td>1</td><td>97</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college sponsored.ozarka.edu"><td>Home Ozarka College</td><td>sponsored.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="ss-prod.cloud.blueridge.edu ss-prod.cloud.blueridge.edu"><td>ss-prod.cloud.blueridge.edu</td><td>ss-prod.cloud.blueridge.edu</td><td>1</td><td>100</td><td>100</td><td>73</td><td>54</td></tr>
-<tr data-search="sso-60332717.sso.duosecurity.com sso-60332717.sso.duosecurity.com"><td>sso-60332717.sso.duosecurity.com</td><td>sso-60332717.sso.duosecurity.com</td><td>2</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
+<tr data-search="sso-60332717.sso.duosecurity.com sso-60332717.sso.duosecurity.com"><td>sso-60332717.sso.duosecurity.com</td><td>sso-60332717.sso.duosecurity.com</td><td>3</td><td>100</td><td>100</td><td>77</td><td>54</td></tr>
 <tr data-search="sso-ac3fd5f5.sso.duosecurity.com sso-ac3fd5f5.sso.duosecurity.com"><td>sso-ac3fd5f5.sso.duosecurity.com</td><td>sso-ac3fd5f5.sso.duosecurity.com</td><td>4</td><td>98</td><td>93</td><td>92</td><td>54</td></tr>
 <tr data-search="sso-fbdf7e48.sso.duosecurity.com sso-fbdf7e48.sso.duosecurity.com"><td>sso-fbdf7e48.sso.duosecurity.com</td><td>sso-fbdf7e48.sso.duosecurity.com</td><td>4</td><td>100</td><td>92</td><td>100</td><td>54</td></tr>
 <tr data-search="adams state college sso.adams.edu"><td>Adams State College</td><td>sso.adams.edu</td><td>1</td><td>100</td><td>60</td><td>69</td><td>75</td></tr>
@@ -4881,10 +4929,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="guam community college sso.guamcc.edu"><td>Guam Community College</td><td>sso.guamcc.edu</td><td>1</td><td>100</td><td>65</td><td>69</td><td>82</td></tr>
 <tr data-search="harford community college sso.harford.edu"><td>Harford Community College</td><td>sso.harford.edu</td><td>1</td><td>100</td><td>77</td><td>77</td><td>82</td></tr>
 <tr data-search="houston community college sso.hccs.edu"><td>Houston Community College</td><td>sso.hccs.edu</td><td>1</td><td>100</td><td>75</td><td>96</td><td>54</td></tr>
-<tr data-search="sso.holmescc.edu sso.holmescc.edu"><td>sso.holmescc.edu</td><td>sso.holmescc.edu</td><td>1</td><td>100</td><td>100</td><td>54</td><td>54</td></tr>
-<tr data-search="hawaii pacific university sso.hpu.edu"><td>Hawaii Pacific University</td><td>sso.hpu.edu</td><td>3</td><td>100</td><td>96</td><td>90</td><td>58</td></tr>
-<tr data-search="hobart and william smith colleges sso.hws.edu"><td>Hobart and William Smith Colleges</td><td>sso.hws.edu</td><td>5</td><td>100</td><td>59</td><td>99</td><td>90</td></tr>
-<tr data-search="sso.okta.nevada.edu sso.okta.nevada.edu"><td>sso.okta.nevada.edu</td><td>sso.okta.nevada.edu</td><td>2</td><td>97</td><td>95</td><td>96</td><td>58</td></tr>
+<tr data-search="hinds community college in mississippi sso.hindscc.edu"><td>Hinds Community College in Mississippi</td><td>sso.hindscc.edu</td><td>1</td><td>100</td><td>94</td><td>69</td><td>45</td></tr>
+<tr data-search="sso.holmescc.edu sso.holmescc.edu"><td>sso.holmescc.edu</td><td>sso.holmescc.edu</td><td>2</td><td>100</td><td>100</td><td>64</td><td>54</td></tr>
+<tr data-search="howard community college sso.howardcollege.edu"><td>Howard Community College</td><td>sso.howardcollege.edu</td><td>1</td><td>100</td><td>86</td><td>69</td><td>45</td></tr>
+<tr data-search="hawaii pacific university sso.hpu.edu"><td>Hawaii Pacific University</td><td>sso.hpu.edu</td><td>4</td><td>100</td><td>96</td><td>91</td><td>58</td></tr>
+<tr data-search="hobart and william smith colleges sso.hws.edu"><td>Hobart and William Smith Colleges</td><td>sso.hws.edu</td><td>6</td><td>100</td><td>59</td><td>99</td><td>90</td></tr>
+<tr data-search="sso.okta.nevada.edu sso.okta.nevada.edu"><td>sso.okta.nevada.edu</td><td>sso.okta.nevada.edu</td><td>3</td><td>98</td><td>95</td><td>96</td><td>58</td></tr>
 <tr data-search="home ozarka college sso.ozarka.edu"><td>Home Ozarka College</td><td>sso.ozarka.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="adirondack community college sso.sunyacc.edu"><td>Adirondack Community College</td><td>sso.sunyacc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="columbia-greene community college sso.sunycgcc.edu"><td>Columbia-Greene Community College</td><td>sso.sunycgcc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -4923,7 +4973,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="home » stamford international university (thailand) staging.stamford.edu"><td>Home » Stamford International University (Thailand)</td><td>staging.stamford.edu</td><td>1</td><td>62</td><td>89</td><td>54</td><td>61</td></tr>
 <tr data-search="distance learning courses and programs at warnborough college at bachelors, masters, and phd levels staging.warnborough.edu"><td>Distance Learning Courses and Programs at Warnborough College at Bachelors, Masters, and PhD levels</td><td>staging.warnborough.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="home » stamford international university (thailand) stamford.edu"><td>Home » Stamford International University (Thailand)</td><td>stamford.edu</td><td>1</td><td>50</td><td>89</td><td>54</td><td>92</td></tr>
-<tr data-search="stanford university stanford.edu"><td>Stanford University</td><td>stanford.edu</td><td>1</td><td>85</td><td>100</td><td>96</td><td>100</td></tr>
+<tr data-search="stanford university stanford.edu"><td>Stanford University</td><td>stanford.edu</td><td>1</td><td>84</td><td>100</td><td>92</td><td>100</td></tr>
 <tr data-search="starrez.bowdoin.edu starrez.bowdoin.edu"><td>starrez.bowdoin.edu</td><td>starrez.bowdoin.edu</td><td>4</td><td>100</td><td>96</td><td>87</td><td>100</td></tr>
 <tr data-search="american international university - bangladesh static.aiub.edu"><td>American International University - Bangladesh</td><td>static.aiub.edu</td><td>1</td><td>56</td><td>94</td><td>96</td><td>100</td></tr>
 <tr data-search="::akkineni nageswara rao college,gudivada:: static.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>static.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -4990,7 +5040,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of technology status.gatech.edu"><td>Georgia Institute of Technology</td><td>status.gatech.edu</td><td>1</td><td>100</td><td>80</td><td>100</td><td>63</td></tr>
 <tr data-search="grand canyon university is a private christian university in phoenix, az status.gcu.edu"><td>Grand Canyon University is a private Christian University in Phoenix, AZ</td><td>status.gcu.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>54</td></tr>
 <tr data-search="georgia gwinnett college status.ggc.edu"><td>Georgia Gwinnett College</td><td>status.ggc.edu</td><td>1</td><td>92</td><td>87</td><td>77</td><td>100</td></tr>
-<tr data-search="grayson college status.grayson.edu"><td>Grayson College</td><td>status.grayson.edu</td><td>1</td><td>100</td><td>90</td><td>100</td><td>63</td></tr>
+<tr data-search="grayson college status.grayson.edu"><td>Grayson College</td><td>status.grayson.edu</td><td>2</td><td>100</td><td>95</td><td>98</td><td>58</td></tr>
 <tr data-search="georgia state university status.gsu.edu"><td>Georgia State University</td><td>status.gsu.edu</td><td>1</td><td>100</td><td>86</td><td>73</td><td>69</td></tr>
 <tr data-search="gateway technical college status.gtc.edu"><td>Gateway Technical College</td><td>status.gtc.edu</td><td>1</td><td>100</td><td>94</td><td>77</td><td>100</td></tr>
 <tr data-search="george washington university status.gwu.edu"><td>George Washington University</td><td>status.gwu.edu</td><td>1</td><td>73</td><td>100</td><td>100</td><td>100</td></tr>
@@ -5000,7 +5050,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hillsdale college status.hillsdale.edu"><td>Hillsdale College</td><td>status.hillsdale.edu</td><td>1</td><td>100</td><td>83</td><td>96</td><td>66</td></tr>
 <tr data-search="hinds community college in mississippi status.hiram.edu"><td>Hinds Community College in Mississippi</td><td>status.hiram.edu</td><td>1</td><td>89</td><td>96</td><td>96</td><td>91</td></tr>
 <tr data-search="hope college status.hope.edu"><td>Hope College</td><td>status.hope.edu</td><td>1</td><td>99</td><td>97</td><td>77</td><td>100</td></tr>
-<tr data-search="hawaii pacific university status.hpu.edu"><td>Hawaii Pacific University</td><td>status.hpu.edu</td><td>1</td><td>100</td><td>47</td><td>100</td><td>82</td></tr>
+<tr data-search="hawaii pacific university status.hpu.edu"><td>Hawaii Pacific University</td><td>status.hpu.edu</td><td>2</td><td>100</td><td>70</td><td>100</td><td>91</td></tr>
 <tr data-search="homepage — university of louisville status.louisville.edu"><td>Homepage — University of Louisville</td><td>status.louisville.edu</td><td>1</td><td>99</td><td>81</td><td>77</td><td>66</td></tr>
 <tr data-search="home ozarka college status.ozarka.edu"><td>Home Ozarka College</td><td>status.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="college of osteopathic medicine of the pacific (western university of health sciences) status.westernu.edu"><td>College of Osteopathic Medicine of the Pacific (Western University of Health Sciences)</td><td>status.westernu.edu</td><td>1</td><td>100</td><td>90</td><td>77</td><td>69</td></tr>
@@ -5029,7 +5079,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college student.frederick.edu"><td>Frederick Community College</td><td>student.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="galen college, nursing schools, nursing degrees student.galencollege.edu"><td>Galen College, Nursing Schools, Nursing Degrees</td><td>student.galencollege.edu</td><td>1</td><td>100</td><td>100</td><td>73</td><td>54</td></tr>
 <tr data-search="haskell indian nations university student.haskell.edu"><td>Haskell Indian Nations University</td><td>student.haskell.edu</td><td>1</td><td>100</td><td>74</td><td>69</td><td>90</td></tr>
-<tr data-search="homepage — university of louisville student.louisville.edu"><td>Homepage — University of Louisville</td><td>student.louisville.edu</td><td>1</td><td>96</td><td>94</td><td>77</td><td>100</td></tr>
+<tr data-search="homepage — university of louisville student.louisville.edu"><td>Homepage — University of Louisville</td><td>student.louisville.edu</td><td>2</td><td>89</td><td>97</td><td>77</td><td>100</td></tr>
 <tr data-search="::midwestern career college:: student.mccollege.edu"><td>::Midwestern Career College::</td><td>student.mccollege.edu</td><td>1</td><td>100</td><td>55</td><td>96</td><td>80</td></tr>
 <tr data-search="home ozarka college student.ozarka.edu"><td>Home Ozarka College</td><td>student.ozarka.edu</td><td>1</td><td>98</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="studentaccounts.appstate.edu studentaccounts.appstate.edu"><td>studentaccounts.appstate.edu</td><td>studentaccounts.appstate.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>100</td></tr>
@@ -5139,6 +5189,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="haverford college in pennsylvania support.haverford.edu"><td>Haverford College in Pennsylvania</td><td>support.haverford.edu</td><td>1</td><td>100</td><td>80</td><td>85</td><td>92</td></tr>
 <tr data-search="hillsdale college support.hillsdale.edu"><td>Hillsdale College</td><td>support.hillsdale.edu</td><td>1</td><td>100</td><td>68</td><td>73</td><td>92</td></tr>
 <tr data-search="hinds community college in mississippi support.hindscc.edu"><td>Hinds Community College in Mississippi</td><td>support.hindscc.edu</td><td>1</td><td>100</td><td>52</td><td>85</td><td>83</td></tr>
+<tr data-search="howard payne university support.hputx.edu"><td>Howard Payne University</td><td>support.hputx.edu</td><td>1</td><td>100</td><td>83</td><td>77</td><td>50</td></tr>
 <tr data-search="hebrew union college support.huc.edu"><td>Hebrew Union College</td><td>support.huc.edu</td><td>1</td><td>100</td><td>90</td><td>96</td><td>61</td></tr>
 <tr data-search="[lwc] lindsey wilson college support.lindsey.edu"><td>[LWC] Lindsey Wilson College</td><td>support.lindsey.edu</td><td>1</td><td>100</td><td>79</td><td>100</td><td>100</td></tr>
 <tr data-search="art school, art colleges massachusetts, ma support.montserrat.edu"><td>Art School, Art Colleges Massachusetts, MA</td><td>support.montserrat.edu</td><td>1</td><td>100</td><td>46</td><td>69</td><td>82</td></tr>
@@ -5175,11 +5226,12 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="hamline university sustainability.hamline.edu"><td>Hamline University</td><td>sustainability.hamline.edu</td><td>1</td><td>99</td><td>95</td><td>96</td><td>82</td></tr>
 <tr data-search="hanover college sustainability.hanover.edu"><td>Hanover College</td><td>sustainability.hanover.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="highline community college (hcc), des moines, wa (washington state community colleges) sustainability.highline.edu"><td>Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)</td><td>sustainability.highline.edu</td><td>1</td><td>97</td><td>96</td><td>73</td><td>100</td></tr>
+<tr data-search="howard university sustainability.howard.edu"><td>Howard University</td><td>sustainability.howard.edu</td><td>1</td><td>84</td><td>100</td><td>96</td><td>92</td></tr>
 <tr data-search="home ozarka college sustainability.ozarka.edu"><td>Home Ozarka College</td><td>sustainability.ozarka.edu</td><td>1</td><td>100</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="catholic seminary schools svdp.edu"><td>Catholic Seminary Schools</td><td>svdp.edu</td><td>1</td><td>90</td><td>90</td><td>100</td><td>92</td></tr>
 <tr data-search="sw219310342793674.samanage.com sw219310342793674.samanage.com"><td>sw219310342793674.samanage.com</td><td>sw219310342793674.samanage.com</td><td>1</td><td>100</td><td>100</td><td>54</td><td>54</td></tr>
 <tr data-search="baylor college of dentistry tambcd.edu"><td>Baylor College of Dentistry</td><td>tambcd.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="texas a&amp;m university - college station tamu.edu"><td>Texas A&amp;M University - College Station</td><td>tamu.edu</td><td>1</td><td>89</td><td>100</td><td>73</td><td>100</td></tr>
+<tr data-search="texas a&amp;m university - college station tamu.edu"><td>Texas A&amp;M University - College Station</td><td>tamu.edu</td><td>1</td><td>92</td><td>100</td><td>73</td><td>100</td></tr>
 <tr data-search="home (trinity baptist college) tbc.edu"><td>Home (Trinity Baptist College)</td><td>tbc.edu</td><td>1</td><td>100</td><td>88</td><td>69</td><td>77</td></tr>
 <tr data-search="texas christian university tcu.edu"><td>Texas Christian University</td><td>tcu.edu</td><td>1</td><td>92</td><td>97</td><td>73</td><td>100</td></tr>
 <tr data-search="td.byui.edu td.byui.edu"><td>td.byui.edu</td><td>td.byui.edu</td><td>1</td><td>63</td><td>96</td><td>100</td><td>91</td></tr>
@@ -5205,6 +5257,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="::akkineni nageswara rao college,gudivada:: technology.anrcollege.edu"><td>::AKKINENI NAGESWARA RAO COLLEGE,GUDIVADA::</td><td>technology.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college technology.frederick.edu"><td>Frederick Community College</td><td>technology.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia state university technology.gsu.edu"><td>Georgia State University</td><td>technology.gsu.edu</td><td>1</td><td>83</td><td>80</td><td>58</td><td>85</td></tr>
+<tr data-search="howard university technology.howard.edu"><td>Howard University</td><td>technology.howard.edu</td><td>1</td><td>100</td><td>100</td><td>96</td><td>85</td></tr>
 <tr data-search="home ozarka college technology.ozarka.edu"><td>Home Ozarka College</td><td>technology.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="buddha institute of technology technologyindia.edu"><td>Buddha Institute of Technology</td><td>technologyindia.edu</td><td>1</td><td>84</td><td>69</td><td>65</td><td>83</td></tr>
 <tr data-search="college education for adults at thomas edison state college tesc.edu"><td>College Education for Adults at Thomas Edison State College</td><td>tesc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
@@ -5223,6 +5276,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="frederick community college test.frederick.edu"><td>Frederick Community College</td><td>test.frederick.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="georgia piedmont technical college test.gptc.edu"><td>Georgia Piedmont Technical College</td><td>test.gptc.edu</td><td>1</td><td>100</td><td>91</td><td>100</td><td>100</td></tr>
 <tr data-search="guilford technical community college test.gtcc.edu"><td>Guilford Technical Community College</td><td>test.gtcc.edu</td><td>1</td><td>82</td><td>66</td><td>73</td><td>42</td></tr>
+<tr data-search="hindu university of america test.hua.edu"><td>Hindu University of America</td><td>test.hua.edu</td><td>1</td><td>68</td><td>90</td><td>54</td><td>92</td></tr>
 <tr data-search="bible college in pennsylvania test.lbc.edu"><td>Bible College in Pennsylvania</td><td>test.lbc.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>83</td></tr>
 <tr data-search="[lwc] lindsey wilson college test.lindsey.edu"><td>[LWC] Lindsey Wilson College</td><td>test.lindsey.edu</td><td>1</td><td>80</td><td>84</td><td>100</td><td>50</td></tr>
 <tr data-search="college degrees, nebraska community college, online classes test.northeast.edu"><td>College Degrees, Nebraska Community College, Online Classes</td><td>test.northeast.edu</td><td>1</td><td>90</td><td>97</td><td>73</td><td>58</td></tr>
@@ -5249,43 +5303,43 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="tric-13299.app451.sites.451.io tric-13299.app451.sites.451.io"><td>tric-13299.app451.sites.451.io</td><td>tric-13299.app451.sites.451.io</td><td>1</td><td>83</td><td>96</td><td>73</td><td>66</td></tr>
 <tr data-search="accredited online university degrees, military university, online colleges, bachelor, masters, phd trident.edu"><td>Accredited Online University Degrees, Military University, Online Colleges, Bachelor, Masters, PhD</td><td>trident.edu</td><td>1</td><td>90</td><td>99</td><td>54</td><td>85</td></tr>
 <tr data-search="a top christian university and seminary trincoll.edu"><td>A Top Christian University and Seminary</td><td>trincoll.edu</td><td>1</td><td>86</td><td>87</td><td>73</td><td>92</td></tr>
-<tr data-search="tufts university tufts.edu"><td>Tufts University</td><td>tufts.edu</td><td>1</td><td>95</td><td>95</td><td>73</td><td>85</td></tr>
-<tr data-search="the tulane university of new orleans tulane.edu"><td>The Tulane University of New Orleans</td><td>tulane.edu</td><td>1</td><td>94</td><td>95</td><td>77</td><td>100</td></tr>
+<tr data-search="tufts university tufts.edu"><td>Tufts University</td><td>tufts.edu</td><td>1</td><td>81</td><td>95</td><td>73</td><td>85</td></tr>
+<tr data-search="the tulane university of new orleans tulane.edu"><td>The Tulane University of New Orleans</td><td>tulane.edu</td><td>1</td><td>79</td><td>95</td><td>77</td><td>100</td></tr>
 <tr data-search="university of alabama at tuscaloosa ua.edu"><td>University of Alabama at Tuscaloosa</td><td>ua.edu</td><td>1</td><td>78</td><td>92</td><td>77</td><td>100</td></tr>
 <tr data-search="arkansas at pine bluff, university of uapb.edu"><td>Arkansas at Pine Bluff, University of</td><td>uapb.edu</td><td>1</td><td>97</td><td>97</td><td>100</td><td>85</td></tr>
 <tr data-search="university of arkansas at fayetteville uark.edu"><td>University of Arkansas at Fayetteville</td><td>uark.edu</td><td>1</td><td>89</td><td>86</td><td>77</td><td>92</td></tr>
-<tr data-search="university of california, davis ucdavis.edu"><td>University of California, Davis</td><td>ucdavis.edu</td><td>1</td><td>92</td><td>100</td><td>73</td><td>85</td></tr>
-<tr data-search="the university of chicago uchicago.edu"><td>The University of Chicago</td><td>uchicago.edu</td><td>1</td><td>57</td><td>94</td><td>100</td><td>92</td></tr>
+<tr data-search="university of california, davis ucdavis.edu"><td>University of California, Davis</td><td>ucdavis.edu</td><td>1</td><td>84</td><td>100</td><td>73</td><td>85</td></tr>
+<tr data-search="the university of chicago uchicago.edu"><td>The University of Chicago</td><td>uchicago.edu</td><td>1</td><td>67</td><td>100</td><td>100</td><td>91</td></tr>
 <tr data-search="university of california, irvine uci.edu"><td>University of California, Irvine</td><td>uci.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>91</td></tr>
-<tr data-search="university of california, los angeles ucla.edu"><td>University of California, Los Angeles</td><td>ucla.edu</td><td>1</td><td>95</td><td>90</td><td>88</td><td>92</td></tr>
+<tr data-search="university of california, los angeles ucla.edu"><td>University of California, Los Angeles</td><td>ucla.edu</td><td>1</td><td>100</td><td>90</td><td>88</td><td>92</td></tr>
 <tr data-search="ucm.calpoly.edu ucm.calpoly.edu"><td>ucm.calpoly.edu</td><td>ucm.calpoly.edu</td><td>1</td><td>97</td><td>93</td><td>73</td><td>92</td></tr>
-<tr data-search="university of connecticut uconn.edu"><td>University of Connecticut</td><td>uconn.edu</td><td>1</td><td>93</td><td>96</td><td>96</td><td>100</td></tr>
+<tr data-search="university of connecticut uconn.edu"><td>University of Connecticut</td><td>uconn.edu</td><td>1</td><td>92</td><td>100</td><td>77</td><td>100</td></tr>
 <tr data-search="university of california san diego ucsd.edu"><td>University of California San Diego</td><td>ucsd.edu</td><td>1</td><td>91</td><td>88</td><td>77</td><td>92</td></tr>
 <tr data-search="university of florida uf.edu"><td>University of Florida</td><td>uf.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="university of georgia uga.edu"><td>University of Georgia</td><td>uga.edu</td><td>1</td><td>87</td><td>95</td><td>77</td><td>85</td></tr>
-<tr data-search="university of illinois uillinois.edu"><td>University of Illinois</td><td>uillinois.edu</td><td>1</td><td>81</td><td>95</td><td>50</td><td>83</td></tr>
-<tr data-search="the university of iowa uiowa.edu"><td>The University of Iowa</td><td>uiowa.edu</td><td>1</td><td>95</td><td>100</td><td>73</td><td>100</td></tr>
+<tr data-search="university of georgia uga.edu"><td>University of Georgia</td><td>uga.edu</td><td>1</td><td>80</td><td>95</td><td>77</td><td>85</td></tr>
+<tr data-search="university of illinois uillinois.edu"><td>University of Illinois</td><td>uillinois.edu</td><td>1</td><td>78</td><td>95</td><td>69</td><td>83</td></tr>
+<tr data-search="the university of iowa uiowa.edu"><td>The University of Iowa</td><td>uiowa.edu</td><td>1</td><td>98</td><td>100</td><td>58</td><td>100</td></tr>
 <tr data-search="uis.georgetown.edu uis.georgetown.edu"><td>uis.georgetown.edu</td><td>uis.georgetown.edu</td><td>2</td><td>100</td><td>96</td><td>100</td><td>92</td></tr>
 <tr data-search="university of kentucky uky.edu"><td>University of Kentucky</td><td>uky.edu</td><td>1</td><td>99</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="cardiac and vascular institute of ultrasound ultrasound.edu"><td>Cardiac and Vascular Institute of Ultrasound</td><td>ultrasound.edu</td><td>1</td><td>99</td><td>66</td><td>96</td><td>83</td></tr>
-<tr data-search="university of maryland, college park umd.edu"><td>University of Maryland, College Park</td><td>umd.edu</td><td>1</td><td>73</td><td>100</td><td>100</td><td>92</td></tr>
+<tr data-search="university of maryland, college park umd.edu"><td>University of Maryland, College Park</td><td>umd.edu</td><td>1</td><td>52</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="helena college university of montana umhelena.edu"><td>Helena College University of Montana</td><td>umhelena.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="- the university of montana - helena umhs.edu"><td>- The University of Montana - Helena</td><td>umhs.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr data-search="university of michigan - ann arbor umich.edu"><td>University of Michigan - Ann Arbor</td><td>umich.edu</td><td>1</td><td>100</td><td>93</td><td>92</td><td>50</td></tr>
-<tr data-search="university of minnesota twin cities umn.edu"><td>University of Minnesota Twin Cities</td><td>umn.edu</td><td>1</td><td>74</td><td>96</td><td>58</td><td>100</td></tr>
-<tr data-search="university of north carolina at chapel hill unc.edu"><td>University of North Carolina at Chapel Hill</td><td>unc.edu</td><td>1</td><td>95</td><td>93</td><td>77</td><td>100</td></tr>
+<tr data-search="university of michigan - ann arbor umich.edu"><td>University of Michigan - Ann Arbor</td><td>umich.edu</td><td>1</td><td>100</td><td>87</td><td>77</td><td>91</td></tr>
+<tr data-search="university of minnesota twin cities umn.edu"><td>University of Minnesota Twin Cities</td><td>umn.edu</td><td>1</td><td>78</td><td>96</td><td>58</td><td>100</td></tr>
+<tr data-search="university of north carolina at chapel hill unc.edu"><td>University of North Carolina at Chapel Hill</td><td>unc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="fayetteville state university uncfsu.edu"><td>Fayetteville State University</td><td>uncfsu.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="capstone university university.edu"><td>Capstone University</td><td>university.edu</td><td>1</td><td>100</td><td>73</td><td>96</td><td>90</td></tr>
 <tr data-search="nebraska college of technical agriculture unl.edu"><td>Nebraska College of Technical Agriculture</td><td>unl.edu</td><td>1</td><td>82</td><td>100</td><td>35</td><td>85</td></tr>
 <tr data-search="university of nevada - las vegas unlv.edu"><td>University of Nevada - Las Vegas</td><td>unlv.edu</td><td>1</td><td>82</td><td>100</td><td>73</td><td>100</td></tr>
 <tr data-search="university of oregon uoregon.edu"><td>University of Oregon</td><td>uoregon.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>100</td></tr>
-<tr data-search="university of pennsylvania upenn.edu"><td>University of Pennsylvania</td><td>upenn.edu</td><td>1</td><td>95</td><td>100</td><td>100</td><td>92</td></tr>
+<tr data-search="university of pennsylvania upenn.edu"><td>University of Pennsylvania</td><td>upenn.edu</td><td>1</td><td>100</td><td>100</td><td>100</td><td>92</td></tr>
 <tr data-search="us.api.identity.dp.alm.siemens.com us.api.identity.dp.alm.siemens.com"><td>us.api.identity.dp.alm.siemens.com</td><td>us.api.identity.dp.alm.siemens.com</td><td>4</td><td>100</td><td>92</td><td>96</td><td>54</td></tr>
-<tr data-search="the university of utah utah.edu"><td>The University of Utah</td><td>utah.edu</td><td>1</td><td>47</td><td>100</td><td>77</td><td>92</td></tr>
-<tr data-search="the university of texas at austin utexas.edu"><td>The University of Texas at Austin</td><td>utexas.edu</td><td>1</td><td>98</td><td>97</td><td>73</td><td>100</td></tr>
+<tr data-search="the university of utah utah.edu"><td>The University of Utah</td><td>utah.edu</td><td>1</td><td>73</td><td>100</td><td>77</td><td>92</td></tr>
+<tr data-search="the university of texas at austin utexas.edu"><td>The University of Texas at Austin</td><td>utexas.edu</td><td>1</td><td>80</td><td>97</td><td>73</td><td>100</td></tr>
 <tr data-search="university of tennessee - knoxville utk.edu"><td>University of Tennessee - Knoxville</td><td>utk.edu</td><td>1</td><td>95</td><td>100</td><td>58</td><td>100</td></tr>
 <tr data-search="v1-identity.dudesolutions.io v1-identity.dudesolutions.io"><td>v1-identity.dudesolutions.io</td><td>v1-identity.dudesolutions.io</td><td>4</td><td>100</td><td>92</td><td>100</td><td>54</td></tr>
-<tr data-search="vanderbilt university vanderbilt.edu"><td>Vanderbilt University</td><td>vanderbilt.edu</td><td>1</td><td>79</td><td>97</td><td>50</td><td>83</td></tr>
+<tr data-search="vanderbilt university vanderbilt.edu"><td>Vanderbilt University</td><td>vanderbilt.edu</td><td>1</td><td>78</td><td>97</td><td>73</td><td>83</td></tr>
 <tr data-search="aviation college and engineering degree program vaughn.edu"><td>Aviation College and Engineering Degree Program</td><td>vaughn.edu</td><td>1</td><td>89</td><td>100</td><td>73</td><td>92</td></tr>
 <tr data-search="associate degree, college degrees vc.edu"><td>Associate Degree, College Degrees</td><td>vc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="associate degree, college degrees vcc.edu"><td>Associate Degree, College Degrees</td><td>vcc.edu</td><td>1</td><td>95</td><td>85</td><td>100</td><td>85</td></tr>
@@ -5316,7 +5370,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="vpsa.anrcollege.edu vpsa.anrcollege.edu"><td>vpsa.anrcollege.edu</td><td>vpsa.anrcollege.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="frederick community college vpsa.frederick.edu"><td>Frederick Community College</td><td>vpsa.frederick.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>92</td></tr>
 <tr data-search="home ozarka college vpsa.ozarka.edu"><td>Home Ozarka College</td><td>vpsa.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
-<tr data-search="virginia polytechnic institute and state university (virginia tech) vt.edu"><td>Virginia Polytechnic Institute and State University (Virginia Tech)</td><td>vt.edu</td><td>1</td><td>87</td><td>96</td><td>77</td><td>83</td></tr>
+<tr data-search="virginia polytechnic institute and state university (virginia tech) vt.edu"><td>Virginia Polytechnic Institute and State University (Virginia Tech)</td><td>vt.edu</td><td>1</td><td>80</td><td>96</td><td>73</td><td>83</td></tr>
 <tr data-search="free university (virginia theological university) vtu.edu"><td>Free University (Virginia Theological University)</td><td>vtu.edu</td><td>1</td><td>100</td><td>63</td><td>85</td><td>91</td></tr>
 <tr data-search="wake forest university wakeforest.edu"><td>Wake Forest University</td><td>wakeforest.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="george c wallace state community college-dothan wallace.edu"><td>George C Wallace State Community College-Dothan</td><td>wallace.edu</td><td>1</td><td>58</td><td>99</td><td>69</td><td>85</td></tr>
@@ -5374,8 +5428,10 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="georgia institute of cosmetology webmail.gic.edu"><td>Georgia Institute of Cosmetology</td><td>webmail.gic.edu</td><td>1</td><td>100</td><td>82</td><td>92</td><td>50</td></tr>
 <tr data-search="great lakes christian college &gt; home webmail.glcc.edu"><td>Great Lakes Christian College &gt; Home</td><td>webmail.glcc.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>50</td></tr>
 <tr data-search="george wythe university webmail.gw.edu"><td>George Wythe University</td><td>webmail.gw.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>45</td></tr>
+<tr data-search="humacao community college webmail.hccpr.edu"><td>Humacao Community College</td><td>webmail.hccpr.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>50</td></tr>
 <tr data-search="horizon college and seminary webmail.horizon.edu"><td>Horizon College and Seminary</td><td>webmail.horizon.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>50</td></tr>
 <tr data-search="houghton college webmail.houghton.edu"><td>Houghton College</td><td>webmail.houghton.edu</td><td>1</td><td>100</td><td>80</td><td>92</td><td>91</td></tr>
+<tr data-search="hr college of commerce &amp; economics webmail.hrcollege.edu"><td>HR College of Commerce &amp; Economics</td><td>webmail.hrcollege.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>50</td></tr>
 <tr data-search="::institute of productivity &amp; management, india:: webmail.ipm.edu"><td>::Institute of Productivity &amp; Management, INDIA::</td><td>webmail.ipm.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>82</td></tr>
 <tr data-search="home ozarka college webmail.ozarka.edu"><td>Home Ozarka College</td><td>webmail.ozarka.edu</td><td>1</td><td>99</td><td>87</td><td>96</td><td>92</td></tr>
 <tr data-search="home of southern evangelical seminary webmail.ses.edu"><td>Home of Southern Evangelical Seminary</td><td>webmail.ses.edu</td><td>1</td><td>100</td><td>75</td><td>100</td><td>50</td></tr>
@@ -5393,15 +5449,15 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="college of osteopathic medicine of the pacific (western university of health sciences) westernu.edu"><td>College of Osteopathic Medicine of the Pacific (Western University of Health Sciences)</td><td>westernu.edu</td><td>1</td><td>93</td><td>89</td><td>73</td><td>92</td></tr>
 <tr data-search="white-pond-a0eb.cloudflareaccess.com white-pond-a0eb.cloudflareaccess.com"><td>white-pond-a0eb.cloudflareaccess.com</td><td>white-pond-a0eb.cloudflareaccess.com</td><td>4</td><td>100</td><td>100</td><td>73</td><td>54</td></tr>
 <tr data-search="williamandmary.mydininghub.com williamandmary.mydininghub.com"><td>williamandmary.mydininghub.com</td><td>williamandmary.mydininghub.com</td><td>1</td><td>89</td><td>98</td><td>73</td><td>85</td></tr>
-<tr data-search="university of wisconsin - madison wisc.edu"><td>University of Wisconsin - Madison</td><td>wisc.edu</td><td>1</td><td>99</td><td>100</td><td>77</td><td>100</td></tr>
-<tr data-search="college of william and mary wm.edu"><td>College of William and Mary</td><td>wm.edu</td><td>1</td><td>83</td><td>97</td><td>73</td><td>100</td></tr>
+<tr data-search="university of wisconsin - madison wisc.edu"><td>University of Wisconsin - Madison</td><td>wisc.edu</td><td>1</td><td>100</td><td>100</td><td>77</td><td>100</td></tr>
+<tr data-search="college of william and mary wm.edu"><td>College of William and Mary</td><td>wm.edu</td><td>1</td><td>90</td><td>97</td><td>73</td><td>100</td></tr>
 <tr data-search="career college wrightcc.edu"><td>Career College</td><td>wrightcc.edu</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="www.aaiscloud.com www.aaiscloud.com"><td>www.aaiscloud.com</td><td>www.aaiscloud.com</td><td>2</td><td>96</td><td>90</td><td>77</td><td>72</td></tr>
 <tr data-search="www.abac.edu www.abac.edu"><td>www.abac.edu</td><td>www.abac.edu</td><td>1</td><td>95</td><td>85</td><td>77</td><td>100</td></tr>
 <tr data-search="www.academyart.edu www.academyart.edu"><td>www.academyart.edu</td><td>www.academyart.edu</td><td>1</td><td>99</td><td>95</td><td>73</td><td>92</td></tr>
 <tr data-search="www.acphs.edu www.acphs.edu"><td>www.acphs.edu</td><td>www.acphs.edu</td><td>1</td><td>100</td><td>100</td><td>58</td><td>92</td></tr>
 <tr data-search="www.adams.edu www.adams.edu"><td>www.adams.edu</td><td>www.adams.edu</td><td>2</td><td>95</td><td>83</td><td>66</td><td>88</td></tr>
-<tr data-search="www.adelphi.edu www.adelphi.edu"><td>www.adelphi.edu</td><td>www.adelphi.edu</td><td>41</td><td>86</td><td>91</td><td>73</td><td>99</td></tr>
+<tr data-search="www.adelphi.edu www.adelphi.edu"><td>www.adelphi.edu</td><td>www.adelphi.edu</td><td>41</td><td>85</td><td>91</td><td>72</td><td>99</td></tr>
 <tr data-search="www.admissions.caltech.edu www.admissions.caltech.edu"><td>www.admissions.caltech.edu</td><td>www.admissions.caltech.edu</td><td>1</td><td>100</td><td>91</td><td>92</td><td>100</td></tr>
 <tr data-search="www.adrian.edu www.adrian.edu"><td>www.adrian.edu</td><td>www.adrian.edu</td><td>1</td><td>100</td><td>94</td><td>100</td><td>100</td></tr>
 <tr data-search="www.aiam.edu www.aiam.edu"><td>www.aiam.edu</td><td>www.aiam.edu</td><td>1</td><td>99</td><td>79</td><td>73</td><td>92</td></tr>
@@ -5672,10 +5728,11 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="www.fvsu.edu www.fvsu.edu"><td>www.fvsu.edu</td><td>www.fvsu.edu</td><td>1</td><td>100</td><td>95</td><td>100</td><td>85</td></tr>
 <tr data-search="www.gannon.edu www.gannon.edu"><td>www.gannon.edu</td><td>www.gannon.edu</td><td>2</td><td>97</td><td>93</td><td>73</td><td>92</td></tr>
 <tr data-search="www.gbs.edu www.gbs.edu"><td>www.gbs.edu</td><td>www.gbs.edu</td><td>1</td><td>100</td><td>63</td><td>77</td><td>92</td></tr>
+<tr data-search="www.gcalumni.org www.gcalumni.org"><td>www.gcalumni.org</td><td>www.gcalumni.org</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 <tr data-search="www.gcsu.edu www.gcsu.edu"><td>www.gcsu.edu</td><td>www.gcsu.edu</td><td>8</td><td>96</td><td>96</td><td>77</td><td>97</td></tr>
 <tr data-search="www.genesee.edu www.genesee.edu"><td>www.genesee.edu</td><td>www.genesee.edu</td><td>1</td><td>78</td><td>92</td><td>77</td><td>100</td></tr>
 <tr data-search="www.genesiscareer.edu www.genesiscareer.edu"><td>www.genesiscareer.edu</td><td>www.genesiscareer.edu</td><td>1</td><td>100</td><td>87</td><td>73</td><td>92</td></tr>
-<tr data-search="www.georgefox.edu www.georgefox.edu"><td>www.georgefox.edu</td><td>www.georgefox.edu</td><td>24</td><td>100</td><td>95</td><td>76</td><td>96</td></tr>
+<tr data-search="www.georgefox.edu www.georgefox.edu"><td>www.georgefox.edu</td><td>www.georgefox.edu</td><td>25</td><td>100</td><td>95</td><td>76</td><td>96</td></tr>
 <tr data-search="www.georgetown.edu www.georgetown.edu"><td>www.georgetown.edu</td><td>www.georgetown.edu</td><td>2</td><td>100</td><td>92</td><td>92</td><td>96</td></tr>
 <tr data-search="www.georgetowncollege.edu www.georgetowncollege.edu"><td>www.georgetowncollege.edu</td><td>www.georgetowncollege.edu</td><td>2</td><td>98</td><td>96</td><td>77</td><td>100</td></tr>
 <tr data-search="www.georgiasouthern.edu www.georgiasouthern.edu"><td>www.georgiasouthern.edu</td><td>www.georgiasouthern.edu</td><td>12</td><td>75</td><td>96</td><td>56</td><td>97</td></tr>
@@ -5714,7 +5771,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="www.help.brown.edu www.help.brown.edu"><td>www.help.brown.edu</td><td>www.help.brown.edu</td><td>1</td><td>69</td><td>95</td><td>96</td><td>92</td></tr>
 <tr data-search="www.herkimer.edu www.herkimer.edu"><td>www.herkimer.edu</td><td>www.herkimer.edu</td><td>1</td><td>94</td><td>93</td><td>73</td><td>85</td></tr>
 <tr data-search="www.herzing.edu www.herzing.edu"><td>www.herzing.edu</td><td>www.herzing.edu</td><td>1</td><td>73</td><td>82</td><td>73</td><td>85</td></tr>
-<tr data-search="www.hfcc.edu www.hfcc.edu"><td>www.hfcc.edu</td><td>www.hfcc.edu</td><td>5</td><td>92</td><td>94</td><td>73</td><td>90</td></tr>
+<tr data-search="www.hfcc.edu www.hfcc.edu"><td>www.hfcc.edu</td><td>www.hfcc.edu</td><td>5</td><td>89</td><td>94</td><td>73</td><td>89</td></tr>
 <tr data-search="www.highlands.edu www.highlands.edu"><td>www.highlands.edu</td><td>www.highlands.edu</td><td>5</td><td>79</td><td>95</td><td>69</td><td>91</td></tr>
 <tr data-search="www.highline.edu www.highline.edu"><td>www.highline.edu</td><td>www.highline.edu</td><td>7</td><td>99</td><td>96</td><td>73</td><td>99</td></tr>
 <tr data-search="www.highpoint.edu www.highpoint.edu"><td>www.highpoint.edu</td><td>www.highpoint.edu</td><td>2</td><td>80</td><td>89</td><td>73</td><td>85</td></tr>
@@ -5727,7 +5784,10 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="www.holycross.edu www.holycross.edu"><td>www.holycross.edu</td><td>www.holycross.edu</td><td>1</td><td>97</td><td>100</td><td>73</td><td>92</td></tr>
 <tr data-search="www.hood.edu www.hood.edu"><td>www.hood.edu</td><td>www.hood.edu</td><td>3</td><td>100</td><td>96</td><td>99</td><td>95</td></tr>
 <tr data-search="www.horizon.edu www.horizon.edu"><td>www.horizon.edu</td><td>www.horizon.edu</td><td>1</td><td>94</td><td>95</td><td>77</td><td>100</td></tr>
+<tr data-search="www.hrcollege.edu www.hrcollege.edu"><td>www.hrcollege.edu</td><td>www.hrcollege.edu</td><td>1</td><td>98</td><td>68</td><td>54</td><td>77</td></tr>
 <tr data-search="www.hsc.edu www.hsc.edu"><td>www.hsc.edu</td><td>www.hsc.edu</td><td>1</td><td>98</td><td>93</td><td>77</td><td>92</td></tr>
+<tr data-search="www.humboldt.edu www.humboldt.edu"><td>www.humboldt.edu</td><td>www.humboldt.edu</td><td>11</td><td>77</td><td>90</td><td>77</td><td>99</td></tr>
+<tr data-search="www.hvcc.edu www.hvcc.edu"><td>www.hvcc.edu</td><td>www.hvcc.edu</td><td>2</td><td>61</td><td>87</td><td>73</td><td>92</td></tr>
 <tr data-search="www.hws.edu www.hws.edu"><td>www.hws.edu</td><td>www.hws.edu</td><td>1</td><td>100</td><td>90</td><td>77</td><td>92</td></tr>
 <tr data-search="www.jefferson.edu www.jefferson.edu"><td>www.jefferson.edu</td><td>www.jefferson.edu</td><td>3</td><td>91</td><td>90</td><td>77</td><td>95</td></tr>
 <tr data-search="www.journalism.cuny.edu www.journalism.cuny.edu"><td>www.journalism.cuny.edu</td><td>www.journalism.cuny.edu</td><td>1</td><td>99</td><td>93</td><td>73</td><td>100</td></tr>
@@ -5769,7 +5829,7 @@ _Stats as of 2026-12-01 23:50 UTC — last scan: 2026-12-01_
 <tr data-search="www.zoho.com www.zoho.com"><td>www.zoho.com</td><td>www.zoho.com</td><td>1</td><td>100</td><td>93</td><td>58</td><td>92</td></tr>
 <tr data-search="www2.naz.edu www2.naz.edu"><td>www2.naz.edu</td><td>www2.naz.edu</td><td>3</td><td>90</td><td>95</td><td>73</td><td>92</td></tr>
 <tr data-search="xavier university of louisiana xula.edu"><td>Xavier University of Louisiana</td><td>xula.edu</td><td>1</td><td>94</td><td>86</td><td>50</td><td>82</td></tr>
-<tr data-search="yale university yale.edu"><td>Yale University</td><td>yale.edu</td><td>1</td><td>96</td><td>88</td><td>100</td><td>92</td></tr>
+<tr data-search="yale university yale.edu"><td>Yale University</td><td>yale.edu</td><td>1</td><td>99</td><td>88</td><td>100</td><td>92</td></tr>
 <tr data-search=":: welcome to yeshwantrao chavan college of engineering :: ycce.edu"><td>:: Welcome to Yeshwantrao Chavan College of Engineering ::</td><td>ycce.edu</td><td>1</td><td>56</td><td>80</td><td>96</td><td>92</td></tr>
 </tbody>
 </table>
