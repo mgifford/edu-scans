@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-08-24",
-    "total_available": 20142,
-    "accessibility_count": 12141,
-    "accessibility_pct": 60.3,
-    "social_count": 13544,
-    "social_pct": 67.2,
-    "technology_count": 13544,
-    "technology_pct": 67.2,
-    "third_party_js_count": 3078,
-    "third_party_js_pct": 15.3,
-    "lighthouse_count": 4465,
-    "lighthouse_pct": 22.2
-  },
-  {
     "date": "2026-08-25",
     "total_available": 20142,
     "accessibility_count": 12141,
@@ -1247,6 +1233,20 @@
   },
   {
     "date": "2026-12-04",
+    "total_available": 24094,
+    "accessibility_count": 13403,
+    "accessibility_pct": 55.6,
+    "social_count": 17320,
+    "social_pct": 71.9,
+    "technology_count": 17320,
+    "technology_pct": 71.9,
+    "third_party_js_count": 3330,
+    "third_party_js_pct": 13.8,
+    "lighthouse_count": 7576,
+    "lighthouse_pct": 31.4
+  },
+  {
+    "date": "2026-12-05",
     "total_available": 24094,
     "accessibility_count": 13403,
     "accessibility_pct": 55.6,

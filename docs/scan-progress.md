@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-04 05:56 UTC_
+_Generated: 2026-12-05 14:19 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -28,6 +28,7 @@ Coverage percentage for each scan type, updated daily. When a scan type is far b
 
 | Date | Accessibility | Social Media | Technology | Third-Party JS | Lighthouse |
 |------|--------------|--------------|------------|----------------|------------|
+| 2026-12-05 | 55.6% | 71.9% | 71.9% | 13.8% | 31.4% |
 | 2026-12-04 | 55.6% | 71.9% | 71.9% | 13.8% | 31.4% |
 | 2026-12-03 | 55.1% | 71.9% | 71.9% | 13.8% | 31.4% |
 | 2026-12-01 | 55.0% | 71.9% | 71.9% | 13.8% | 30.8% |
@@ -41,7 +42,6 @@ Coverage percentage for each scan type, updated daily. When a scan type is far b
 | 2026-11-23 | 57.4% | 72.0% | 72.0% | 14.5% | 30.6% |
 | 2026-11-22 | 57.3% | 69.9% | 69.9% | 14.5% | 30.6% |
 | 2026-11-21 | 55.8% | 68.1% | 68.1% | 14.1% | 28.5% |
-| 2026-11-20 | 55.8% | 68.1% | 68.1% | 14.1% | 26.0% |
 
 > Percentages are calculated as *pages scanned* ÷ *total pages available* × 100. Lighthouse scans take longer per URL and may lag other scan types; the auto-prioritisation step compensates by triggering extra runs for the most-lagging scan each day.
 
@@ -119,7 +119,7 @@ Aggregated results across all institutions grouped by parent organization (syste
 
 | Country | Scanned | Available | Reachable | Twitter-only | Modern | Mixed | No Social | Twitter | X | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|-------------|--------|-------|-----------|---------|---|---------|----------|-------------|
-| Usa Edu Master | 3,749 | 3,763 | 2,850 | 1,509 | 7 | 936 | 1,107 | 1,227 | 462 | 59 | 922 | Oct 2026 – Nov 2026 |
+| Usa Edu Master | 3,749 | 3,763 | 2,850 | 1,510 | 7 | 937 | 1,115 | 1,227 | 463 | 59 | 923 | Oct 2026 – Dec 2026 |
 | Usa Edu Master Subdomains | 13,471 | 20,231 | 12,517 | 4,071 | 31 | 1,906 | 7,244 | 3,015 | 1,298 | 121 | 1,896 | Oct 2026 – Nov 2026 |
 | Usa Edu Top100 | 100 | 100 | 90 | 35 | 0 | 46 | 29 | 47 | 27 | 8 | 43 | Oct 2026 – Nov 2026 |
 
@@ -131,7 +131,7 @@ Aggregated results across all institutions grouped by parent organization (syste
 
 | Country | URLs Scanned | Last Scan |
 |---------|-------------|----------|
-| Usa Edu Master | 3,749 | 2026-11-29 |
+| Usa Edu Master | 3,749 | 2026-12-05 |
 | Usa Edu Master Subdomains | 13,471 | 2026-11-30 |
 | Usa Edu Top100 | 100 | 2026-11-28 |
 
@@ -139,8 +139,8 @@ Aggregated results across all institutions grouped by parent organization (syste
 
 | Country | URLs | Perf | A11y | Best Practices | SEO | Last Scan |
 |---------|------|------|------|----------------|-----|----------|
-| Usa Edu Master Subdomains | 7,482 | 92 | 92 | 81 | 83 | 2026-12-03 |
-| Usa Edu Top100 | 94 | 87 | 95 | 77 | 92 | 2026-12-03 |
+| Usa Edu Master Subdomains | 7,482 | 92 | 92 | 81 | 83 | 2026-12-04 |
+| Usa Edu Top100 | 94 | 87 | 95 | 77 | 92 | 2026-12-04 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (multiply source values × 100).
 
@@ -150,8 +150,8 @@ Checks whether each institution's website links to an accessibility statement. E
 
 | Country | Domains | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|--------------|-----------|------------|-------------|
-| Usa Edu Master | 3,780 | 2,856 | 1,552 | 1,276 | 54% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,522 | 8,574 | 3,277 | 2,695 | 38% | Oct 2026 – Dec 2026 |
+| Usa Edu Master | 3,780 | 2,857 | 1,555 | 1,277 | 54% | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 9,522 | 8,574 | 3,278 | 2,696 | 38% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 91 | 76 | 71 | 84% | Oct 2026 – Nov 2026 |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
@@ -160,7 +160,7 @@ Checks whether each institution's website links to an accessibility statement. E
 
 | Country | URLs Scanned | Last Scan |
 |---------|-------------|----------|
-| Usa Edu Master | 3,330 | 2026-12-03 |
+| Usa Edu Master | 3,330 | 2026-12-05 |
 
 ## Countries With Social Scan But No URL Validation
 

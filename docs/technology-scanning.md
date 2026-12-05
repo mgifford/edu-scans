@@ -5,9 +5,9 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-04 05:56 UTC — last scan: 2026-11-30_
+_Stats as of 2026-12-05 14:19 UTC — last scan: 2026-12-05_
 
-**36** scan batches run
+**37** scan batches run
 
 **13,477** of **24,094** available pages scanned (**55.9%** coverage)
 **0** pages with technology detections (**0.0%** of scanned)
@@ -19,7 +19,7 @@ _Stats as of 2026-12-04 05:56 UTC — last scan: 2026-11-30_
 
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
-| Usa Edu Master | 3,749 | 0 | 3,763 | 2026-11-29 |
+| Usa Edu Master | 3,749 | 0 | 3,763 | 2026-12-05 |
 | Usa Edu Master Subdomains | 13,471 | 0 | 20,231 | 2026-11-30 |
 | Usa Edu Top100 | 100 | 0 | 100 | 2026-11-28 |
 
