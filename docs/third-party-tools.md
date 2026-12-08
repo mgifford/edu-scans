@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-07_
+_Stats as of 2026-12-08 16:41 UTC — last scan: 2026-12-08_
 
-**102** scan batches run
+**104** scan batches run
 
 **3,330** of **22,578** available pages scanned (**14.7%** coverage)
 **2,535** of **3,330** scanned pages were reachable (**76.1%**)
-**2,121** reachable pages loaded at least one third-party script (**83.7%** of reachable)
-**3,761** known third-party service loads identified
+**2,123** reachable pages loaded at least one third-party script (**83.7%** of reachable)
+**3,778** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -21,7 +21,7 @@ _Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-07_
 
 | Country | Scanned | Available | Reachable | URLs with 3rd-Party JS | Known Service Loads | Last Scan |
 |---------|---------|-----------|-----------|------------------------|--------------------|----------|
-| Usa Edu Master | 3,330 | 3,763 | 2,535 | 2,121 | 3,761 | 2026-12-07 |
+| Usa Edu Master | 3,330 | 3,763 | 2,535 | 2,123 | 3,778 | 2026-12-08 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -31,22 +31,22 @@ _Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-07_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | cdnjs (Cloudflare CDN) | **666** |
-| 2 | Google Analytics (GA4) | **654** |
-| 3 | jsDelivr CDN | **560** |
-| 4 | Google Tag Manager | **502** |
-| 5 | Font Awesome | **288** |
+| 1 | cdnjs (Cloudflare CDN) | **672** |
+| 2 | Google Analytics (GA4) | **653** |
+| 3 | jsDelivr CDN | **563** |
+| 4 | Google Tag Manager | **505** |
+| 5 | Font Awesome | **290** |
 | 6 | jQuery | **287** |
-| 7 | Google reCAPTCHA | **197** |
+| 7 | Google reCAPTCHA | **198** |
 | 8 | Google Hosted Libraries | **188** |
-| 9 | unpkg CDN | **131** |
-| 10 | Bootstrap | **64** |
+| 9 | unpkg CDN | **133** |
+| 10 | Bootstrap | **66** |
 | 11 | HubSpot | **44** |
 | 12 | OneTrust | **39** |
 | 13 | Sentry | **30** |
 | 14 | Adobe Dynamic Tag Management / Launch | **25** |
 | 15 | Cookiebot | **20** |
-| 16 | Cloudflare Turnstile / Challenge | **20** |
+| 16 | Cloudflare Turnstile / Challenge | **19** |
 | 17 | Facebook Pixel | **19** |
 | 18 | Stripe | **10** |
 | 19 | Zendesk | **5** |
@@ -56,14 +56,14 @@ _Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-07_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **1,545** |
-| 2 | Analytics | **708** |
-| 3 | Tag Manager | **527** |
+| 1 | CDN | **1,556** |
+| 2 | Analytics | **707** |
+| 3 | Tag Manager | **530** |
 | 4 | JavaScript Library | **475** |
-| 5 | Icon Library | **288** |
+| 5 | Icon Library | **290** |
 | 6 | Security | **217** |
-| 7 | CAPTCHA | **197** |
-| 8 | UI Framework | **64** |
+| 7 | CAPTCHA | **198** |
+| 8 | UI Framework | **66** |
 | 9 | Cookie Consent | **61** |
 | 10 | CRM | **44** |
 | 11 | Marketing | **44** |

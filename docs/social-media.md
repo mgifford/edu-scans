@@ -8,45 +8,45 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 17,765 scanned pages. Legacy only: 5,629 (31.7%), Modern only: 38 (0.2%), Mixed: 2,899 (16.3%), No Social: 8,844 (49.8%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 200.617,150.010 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,629 (32.3%)</title></path>
-<path d="M 120,110 L 200.617,150.010 A 90,90 0 0,1 200.061,151.112 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 38 (0.2%)</title></path>
-<path d="M 120,110 L 200.061,151.112 A 90,90 0 0,1 124.513,199.887 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,899 (16.7%)</title></path>
-<path d="M 120,110 L 124.513,199.887 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 8,844 (50.8%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 17,840 scanned pages. Legacy only: 5,632 (31.6%), Modern only: 38 (0.2%), Mixed: 2,903 (16.3%), No Social: 8,930 (50.1%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 201.002,149.225 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,632 (32.2%)</title></path>
+<path d="M 120,110 L 201.002,149.225 A 90,90 0 0,1 200.460,150.326 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 38 (0.2%)</title></path>
+<path d="M 120,110 L 200.460,150.326 A 90,90 0 0,1 125.763,199.815 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,903 (16.6%)</title></path>
+<path d="M 120,110 L 125.763,199.815 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 8,930 (51.0%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
-<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (32.3%)</text>
+<text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (32.2%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
 <text x="40" y="249" font-size="11" font-family="sans-serif" fill="#333">Modern only (0.2%)</text>
 <rect x="20" y="260" width="14" height="14" fill="#7856ff"/>
-<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (16.7%)</text>
+<text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (16.6%)</text>
 <rect x="20" y="282" width="14" height="14" fill="#cccccc"/>
-<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (50.8%)</text>
+<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (51.0%)</text>
 </svg>
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-07 16:57 UTC — last scan: 2026-12-07_
+_Stats as of 2026-12-08 16:41 UTC — last scan: 2026-12-08_
 
-**50** scan batches run
+**51** scan batches run
 
-**13,922** of **22,578** available pages scanned (**61.7%** coverage)
-**12,970** of **13,922** scanned pages were reachable (**93.2%**)
+**13,997** of **22,578** available pages scanned (**62.0%** coverage)
+**13,046** of **13,997** scanned pages were reachable (**93.2%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **3,029** | 21.8% | 23.4% |
-| ✖ X | **1,308** | 9.4% | 10.1% |
-| 👍 Facebook | **5,871** | 42.2% | 45.3% |
-| 💼 LinkedIn | **4,142** | 29.8% | 31.9% |
+| 🐦 Twitter | **3,031** | 21.7% | 23.2% |
+| ✖ X | **1,309** | 9.4% | 10.0% |
+| 👍 Facebook | **5,874** | 42.0% | 45.0% |
+| 💼 LinkedIn | **4,144** | 29.6% | 31.8% |
 
 **Modern / open social media** (decentralised or open platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
 | 🦋 Bluesky | **122** | 0.9% | 0.9% |
-| 🐘 Mastodon / Fediverse | **1,909** | 13.7% | 14.7% |
+| 🐘 Mastodon / Fediverse | **1,911** | 13.7% | 14.6% |
 
 <div style="clear:both;"></div>
 
@@ -60,7 +60,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 
 | Rank | Country | Sovereignty Score | No Social | Modern Only | Legacy Exposure | Tier |
 |------|---------|:-----------------:|:---------:|:-----------:|:---------------:|------|
-| 1 | Usa Edu Master Subdomains | 59.6% | 7,690 | 31 | 46.1% | 🥉 Growing |
+| 1 | Usa Edu Master Subdomains | 59.9% | 7,776 | 31 | 45.9% | 🥉 Growing |
 | 2 | Usa Edu Master | 39.7% | 1,125 | 7 | 85.7% | ⚠️ Legacy-heavy |
 | 3 | Usa Edu Top100 | 32.2% | 29 | 0 | 90.0% | ⚠️ Legacy-heavy |
 
@@ -73,9 +73,9 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Country | Scanned | Available | Reachable | Sov. Score | No Social | Legacy-only | Twitter | X | Facebook | LinkedIn | Modern | Mixed | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|:----------:|-----------|-------------|---------|---|----------|----------|--------|-------|---------|----------|-------------|
 | Usa Edu Master | 3,749 | 3,763 | 2,852 | 39.7% | 1,125 | 1,512 | 1,228 | 468 | 2,434 | 1,698 | 7 | 942 | 59 | 928 | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 13,916 | 18,715 | 12,964 | 59.6% | 7,690 | 4,082 | 3,025 | 1,302 | 5,861 | 4,134 | 31 | 1,911 | 121 | 1,901 | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 13,991 | 18,715 | 13,041 | 59.9% | 7,776 | 4,085 | 3,027 | 1,306 | 5,867 | 4,140 | 31 | 1,915 | 121 | 1,905 | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 100 | 100 | 90 | 32.2% | 29 | 35 | 47 | 27 | 81 | 64 | 0 | 46 | 8 | 43 | Oct 2026 – Dec 2026 |
-| **Total** | **17,765** | **22,578** | **15,906** | **55.8%** | **8,844** | **5,629** | **4,300** | **1,797** | **8,376** | **5,896** | **38** | **2,899** | **188** | **2,872** | — |
+| **Total** | **17,840** | **22,578** | **15,983** | **56.1%** | **8,930** | **5,632** | **4,302** | **1,801** | **8,382** | **5,902** | **38** | **2,903** | **188** | **2,876** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 

@@ -1,5 +1,5 @@
 ﻿rank,parent_institution,urls_scanned,reachable,coverage_pct
-1,Other,4675,4619,98.8
+1,Other,4743,4687,98.8
 2,American International University - Bangladesh,137,137,100.0
 3,Frederick Community College,134,134,100.0
 4,Home Ozarka College,124,123,99.2
@@ -49,7 +49,7 @@
 48,Al-Quds University - The Arab University in Jerusalem,21,21,100.0
 49,Barton County Community College,21,21,100.0
 50,Kenyon College,20,20,100.0
-51,Illinois Institute of Technology,19,19,100.0
+51,Illinois Institute of Technology,20,20,100.0
 52,Hanover College,18,18,100.0
 53,College of William and Mary,18,18,100.0
 54,John Wood Community College,18,18,100.0
@@ -117,24 +117,24 @@
 116,Lane Community College,11,11,100.0
 117,American University in Dubai,11,11,100.0
 118,Elmhurst College,11,11,100.0
-119,Cedarville University,11,11,100.0
-120,[CSI] College of Southern Idaho,11,11,100.0
-121,Bowling Green State University,11,11,100.0
-122,Indiana University/Purdue University at Indianapolis,11,11,100.0
-123,Florida Institute of Technology,11,11,100.0
-124,Columbia College of Missouri,11,11,100.0
-125,Calumet College of St. Joseph,11,11,100.0
-126,Community College System of New Hampshire,11,11,100.0
-127,"College Degrees, Nebraska Community College, Online Classes",11,11,100.0
-128,Abraham Baldwin Agricultural College,10,10,100.0
-129,Denison University,10,10,100.0
-130,Baylor College of Medicine,10,10,100.0
-131,Bowdoin College,10,10,100.0
-132,"Grand Canyon University is a private Christian University in Phoenix, AZ",10,10,100.0
-133,Kean University of New Jersey,10,10,100.0
-134,Central Wyoming College,10,10,100.0
-135,Florida State College at Jacksonville,10,10,100.0
-136,Kilgore College,10,10,100.0
+119,Kilgore College,11,11,100.0
+120,Cedarville University,11,11,100.0
+121,[CSI] College of Southern Idaho,11,11,100.0
+122,Bowling Green State University,11,11,100.0
+123,Indiana University/Purdue University at Indianapolis,11,11,100.0
+124,Florida Institute of Technology,11,11,100.0
+125,Columbia College of Missouri,11,11,100.0
+126,Calumet College of St. Joseph,11,11,100.0
+127,Community College System of New Hampshire,11,11,100.0
+128,"College Degrees, Nebraska Community College, Online Classes",11,11,100.0
+129,Abraham Baldwin Agricultural College,10,10,100.0
+130,Denison University,10,10,100.0
+131,Baylor College of Medicine,10,10,100.0
+132,Bowdoin College,10,10,100.0
+133,"Grand Canyon University is a private Christian University in Phoenix, AZ",10,10,100.0
+134,Kean University of New Jersey,10,10,100.0
+135,Central Wyoming College,10,10,100.0
+136,Florida State College at Jacksonville,10,10,100.0
 137,"Home » Saint Mary\'s College, Notre Dame, IN",10,10,100.0
 138,Claremont Graduate University,10,10,100.0
 139,Arkansas Tech University,10,10,100.0
@@ -147,68 +147,68 @@
 146,College of Osteopathic Medicine of the Pacific (Western University of Health Sciences),10,10,100.0
 147,Georgia College & State University,10,10,100.0
 148,"Huntingdon College, Montgomery, Alabama * Experience the Tradition, Know and Be Known.",10,9,90.0
-149,Home » Stamford International University (Thailand),9,9,100.0
-150,Augsburg College,9,9,100.0
-151,Austin Community College,9,9,100.0
-152,Allen University,9,9,100.0
-153,Brigham Young University - Idaho,9,9,100.0
-154,"A Liberal Arts College in Colorado, Fort Lewis College, Durango, CO",9,9,100.0
-155,Amberton University,9,9,100.0
-156,Guilford Technical Community College,9,9,100.0
-157,Georgia Highlands College,9,9,100.0
-158,College of Saint Benedict & Saint John\'s University,9,9,100.0
-159,IE University,9,9,100.0
-160,Chapman University,9,9,100.0
-161,"Gordon College, one of the top Christian colleges in America & New England",9,9,100.0
-162,Hope College,9,9,100.0
-163,Bentley University,9,9,100.0
-164,Blackfeet Community College,9,8,88.9
-165,Forsyth Technical Community College,9,9,100.0
-166,Jerusalem University College,9,9,100.0
-167,Brevard College,9,9,100.0
-168,California State University System,9,9,100.0
-169,Calvin College,9,9,100.0
-170,Central Methodist College,9,9,100.0
-171,Hillsdale College,9,9,100.0
-172,"Career College in Miami Dade with Computer, Business, Medical, and Art Classes",9,9,100.0
-173,Clark University,9,9,100.0
-174,Champlain College,9,9,100.0
-175,Connecticut College,9,8,88.9
-176,Clover Park Technical College,9,9,100.0
-177,Earlham College,9,9,100.0
-178,Korea University,9,9,100.0
-179,Dakota County Technical College,9,9,100.0
-180,Elon University,9,9,100.0
-181,Florida Gulf Coast University,9,9,100.0
-182,Goshen College,9,9,100.0
-183,Iona College,9,9,100.0
-184,Columbia College Chicago,8,8,100.0
-185,Fitchburg State University,8,8,100.0
-186,James Madison University,8,8,100.0
-187,Carl Albert State College,8,8,100.0
-188,European University,8,8,100.0
-189,God's Bible School and College,8,8,100.0
-190,Elgin Community College (ECC) Homepage,8,8,100.0
-191,Kent State University,8,7,87.5
-192,Harvey Mudd College,8,8,100.0
-193,Augustana College (IL),8,8,100.0
-194,Bluefield State College,8,8,100.0
-195,Carteret Community College,8,8,100.0
-196,Baylor University,8,8,100.0
-197,Eastern Arizona College Homepage,8,8,100.0
-198,College of Arts and Sciences & Conservatory of Music,8,8,100.0
-199,Cleveland State University,8,8,100.0
-200,Foothill-De Anza Community College District,8,8,100.0
-201,California Polytechnic State University,8,8,100.0
-202,DigiPen Institute of Technology,8,8,100.0
-203,Caribbean University,8,8,100.0
-204,Cloud County Community College,8,8,100.0
-205,Coahoma Community College,8,8,100.0
-206,Davidson College Home,8,8,100.0
-207,Fashion Institute of Technology,8,8,100.0
-208,Ivy Tech Community College of Indiana,8,8,100.0
-209,Ithaca College,8,8,100.0
-210,Kirtland Community College,8,7,87.5
+149,Iona College,10,10,100.0
+150,Home » Stamford International University (Thailand),9,9,100.0
+151,Augsburg College,9,9,100.0
+152,Austin Community College,9,9,100.0
+153,Allen University,9,9,100.0
+154,Brigham Young University - Idaho,9,9,100.0
+155,"A Liberal Arts College in Colorado, Fort Lewis College, Durango, CO",9,9,100.0
+156,Amberton University,9,9,100.0
+157,Guilford Technical Community College,9,9,100.0
+158,Georgia Highlands College,9,9,100.0
+159,College of Saint Benedict & Saint John\'s University,9,9,100.0
+160,IE University,9,9,100.0
+161,Chapman University,9,9,100.0
+162,"Gordon College, one of the top Christian colleges in America & New England",9,9,100.0
+163,Hope College,9,9,100.0
+164,Bentley University,9,9,100.0
+165,Blackfeet Community College,9,8,88.9
+166,Forsyth Technical Community College,9,9,100.0
+167,Jerusalem University College,9,9,100.0
+168,Ivy Tech Community College of Indiana,9,9,100.0
+169,Brevard College,9,9,100.0
+170,California State University System,9,9,100.0
+171,Calvin College,9,9,100.0
+172,Central Methodist College,9,9,100.0
+173,Hillsdale College,9,9,100.0
+174,"Career College in Miami Dade with Computer, Business, Medical, and Art Classes",9,9,100.0
+175,Clark University,9,9,100.0
+176,Champlain College,9,9,100.0
+177,Connecticut College,9,8,88.9
+178,Clover Park Technical College,9,9,100.0
+179,Earlham College,9,9,100.0
+180,Korea University,9,9,100.0
+181,Dakota County Technical College,9,9,100.0
+182,Elon University,9,9,100.0
+183,Florida Gulf Coast University,9,9,100.0
+184,Goshen College,9,9,100.0
+185,Kirtland Community College,9,8,88.9
+186,Columbia College Chicago,8,8,100.0
+187,Fitchburg State University,8,8,100.0
+188,James Madison University,8,8,100.0
+189,Carl Albert State College,8,8,100.0
+190,European University,8,8,100.0
+191,God's Bible School and College,8,8,100.0
+192,Elgin Community College (ECC) Homepage,8,8,100.0
+193,Kent State University,8,7,87.5
+194,Harvey Mudd College,8,8,100.0
+195,Augustana College (IL),8,8,100.0
+196,Bluefield State College,8,8,100.0
+197,Carteret Community College,8,8,100.0
+198,Baylor University,8,8,100.0
+199,Eastern Arizona College Homepage,8,8,100.0
+200,College of Arts and Sciences & Conservatory of Music,8,8,100.0
+201,Cleveland State University,8,8,100.0
+202,Foothill-De Anza Community College District,8,8,100.0
+203,California Polytechnic State University,8,8,100.0
+204,DigiPen Institute of Technology,8,8,100.0
+205,Caribbean University,8,8,100.0
+206,Cloud County Community College,8,8,100.0
+207,Coahoma Community College,8,8,100.0
+208,Davidson College Home,8,8,100.0
+209,Fashion Institute of Technology,8,8,100.0
+210,Ithaca College,8,8,100.0
 211,Lamar University,8,8,100.0
 212,Lincoln Memorial University,8,8,100.0
 213,Marquette University,8,8,100.0
@@ -270,72 +270,72 @@
 269,"Ithaca College, Ithaca, NY",6,6,100.0
 270,Janus University California,6,6,100.0
 271,Keene State College,6,6,100.0
-272,American University Washington D.C.,6,6,100.0
-273,[LWC] Lindsey Wilson College,6,5,83.3
-274,Bryant and Stratton College,6,6,100.0
-275,City Colleges of Chicago,6,6,100.0
-276,Colorado Mountain College,6,6,100.0
-277,King University,6,6,100.0
-278,La Salle University,6,6,100.0
-279,"Bridgewater State University, Bridgewater, Massachusetts",6,6,100.0
-280,Assumption College,6,6,100.0
-281,Bethel College St. Paul,6,6,100.0
-282,Hamilton College,6,6,100.0
-283,American University in Cairo,6,6,100.0
-284,Babson College,6,6,100.0
-285,Boston College,6,6,100.0
-286,Benedictine University Benedictine University,6,6,100.0
-287,Berry College,6,6,100.0
-288,Bethlehem University,6,5,83.3
-289,Bryn Mawr College,6,6,100.0
-290,Gardner Webb University,6,6,100.0
-291,Harford Community College,6,6,100.0
-292,California Institute of the Arts,6,6,100.0
-293,Eastern Mennonite University,6,6,100.0
-294,Brescia University,6,6,100.0
-295,Butler University,6,6,100.0
-296,Baldwin Wallace University,6,6,100.0
-297,California Baptist University (CBU),6,6,100.0
-298,Central Christian College of the Bible,6,6,100.0
-299,John Cabot University,6,6,100.0
-300,Eastern Michigan University,6,6,100.0
-301,Catawba College,6,6,100.0
-302,College of Biblical Studies,6,6,100.0
-303,Colorado Community College System,6,6,100.0
-304,Kankakee Community College Home,6,6,100.0
-305,Concordia University,6,4,66.7
-306,Crafton Hills College,6,6,100.0
-307,Gettysburg College,6,6,100.0
-308,Islamic University of Technology,6,6,100.0
-309,College of Saint Catherine,6,6,100.0
-310,Dunwoody College of Technology,6,6,100.0
-311,Eastern Oregon State College,6,6,100.0
-312,Henry Ford Community College,6,6,100.0
-313,Louisiana State University at Alexandria,5,5,100.0
-314,Brigham Young University Hawaii,5,5,100.0
-315,Hartford Seminary,5,5,100.0
-316,Haverford College in Pennsylvania,5,5,100.0
-317,Aga Khan University,5,5,100.0
-318,Anderson University,5,5,100.0
-319,Bradley University,5,5,100.0
-320,Community College of Vermont,5,5,100.0
-321,Chowan College,5,5,100.0
-322,Keystone College,5,5,100.0
-323,Laurus College,5,5,100.0
-324,Midwestern Career College,5,5,100.0
-325,Africa University,5,5,100.0
-326,Alaska Pacific University â Discover Active Learning,5,5,100.0
-327,College of the Albemarle,5,5,100.0
-328,State University of New York,5,4,80.0
-329,Alma College,5,5,100.0
-330,Abraham Lincoln University,5,5,100.0
-331,Bakersfield College,5,5,100.0
-332,Golden Gate University,5,5,100.0
-333,Gwynedd-Mercy College,5,5,100.0
-334,Hobe Sound Bible College,5,5,100.0
-335,"Indiana Wesleyan University, Marion",5,5,100.0
-336,Indiana University/Purdue University at Columbus,5,5,100.0
-337,Laguna College of Art and Design,5,5,100.0
+272,Laguna College of Art and Design,6,6,100.0
+273,American University Washington D.C.,6,6,100.0
+274,[LWC] Lindsey Wilson College,6,5,83.3
+275,Bryant and Stratton College,6,6,100.0
+276,City Colleges of Chicago,6,6,100.0
+277,Colorado Mountain College,6,6,100.0
+278,King University,6,6,100.0
+279,La Salle University,6,6,100.0
+280,"Bridgewater State University, Bridgewater, Massachusetts",6,6,100.0
+281,Assumption College,6,6,100.0
+282,Bethel College St. Paul,6,6,100.0
+283,Hamilton College,6,6,100.0
+284,American University in Cairo,6,6,100.0
+285,Babson College,6,6,100.0
+286,Boston College,6,6,100.0
+287,Benedictine University Benedictine University,6,6,100.0
+288,Berry College,6,6,100.0
+289,Bethlehem University,6,5,83.3
+290,Bryn Mawr College,6,6,100.0
+291,Gardner Webb University,6,6,100.0
+292,Harford Community College,6,6,100.0
+293,California Institute of the Arts,6,6,100.0
+294,Eastern Mennonite University,6,6,100.0
+295,Brescia University,6,6,100.0
+296,Butler University,6,6,100.0
+297,Baldwin Wallace University,6,6,100.0
+298,California Baptist University (CBU),6,6,100.0
+299,Central Christian College of the Bible,6,6,100.0
+300,John Cabot University,6,6,100.0
+301,Eastern Michigan University,6,6,100.0
+302,Catawba College,6,6,100.0
+303,College of Biblical Studies,6,6,100.0
+304,Colorado Community College System,6,6,100.0
+305,Kankakee Community College Home,6,6,100.0
+306,Concordia University,6,4,66.7
+307,Crafton Hills College,6,6,100.0
+308,Gettysburg College,6,6,100.0
+309,Islamic University of Technology,6,6,100.0
+310,College of Saint Catherine,6,6,100.0
+311,Dunwoody College of Technology,6,6,100.0
+312,Eastern Oregon State College,6,6,100.0
+313,Henry Ford Community College,6,6,100.0
+314,Louisiana State University at Alexandria,5,5,100.0
+315,Brigham Young University Hawaii,5,5,100.0
+316,Hartford Seminary,5,5,100.0
+317,Haverford College in Pennsylvania,5,5,100.0
+318,Aga Khan University,5,5,100.0
+319,Anderson University,5,5,100.0
+320,Bradley University,5,5,100.0
+321,Community College of Vermont,5,5,100.0
+322,Chowan College,5,5,100.0
+323,Keystone College,5,5,100.0
+324,Laurus College,5,5,100.0
+325,Midwestern Career College,5,5,100.0
+326,Africa University,5,5,100.0
+327,Alaska Pacific University â Discover Active Learning,5,5,100.0
+328,College of the Albemarle,5,5,100.0
+329,State University of New York,5,4,80.0
+330,Alma College,5,5,100.0
+331,Abraham Lincoln University,5,5,100.0
+332,Bakersfield College,5,5,100.0
+333,Golden Gate University,5,5,100.0
+334,Gwynedd-Mercy College,5,5,100.0
+335,Hobe Sound Bible College,5,5,100.0
+336,"Indiana Wesleyan University, Marion",5,5,100.0
+337,Indiana University/Purdue University at Columbus,5,5,100.0
 338,Amherst College,5,5,100.0
 339,Andrews University,5,5,100.0
 340,California Community Colleges Chancellor\'s Office,5,5,100.0
@@ -427,148 +427,148 @@
 426,Idaho State University,5,5,100.0
 427,Kalamazoo Valley Community College,5,5,100.0
 428,Lakeland Community College,5,5,100.0
-429,Marymount College Rancho Palos Verdes,5,4,80.0
-430,Chaminade University of Honolulu,4,4,100.0
-431,Community College of Philadelphia,4,4,100.0
-432,Hebrew Union College,4,4,100.0
-433,Drew University,4,4,100.0
-434,Connecticut State University System,4,4,100.0
-435,Faulkner University,4,4,100.0
-436,"HACC, Central Pennsylvania's Community College Home Page",4,4,100.0
-437,Indiana University of Pennsylvania,4,4,100.0
-438,Clinton Community College,4,4,100.0
-439,Welcome to Yeshwantrao Chavan College of Engineering,4,4,100.0
-440,Ashland University,4,4,100.0
-441,Carlos Albizu University,4,4,100.0
-442,Alfred University,4,4,100.0
-443,Buena Vista University,4,4,100.0
-444,"Central Methodist University in Fayette, Missouri",4,4,100.0
-445,Clarendon College,4,4,100.0
-446,College of Idaho,4,4,100.0
-447,Hamline University,4,4,100.0
-448,Hampton University,4,4,100.0
-449,Colleges in Texas Tech Training Schools,4,4,100.0
-450,"California State University, San Jose",4,4,100.0
-451,Alvin Community College,4,4,100.0
-452,Angelo State University,4,4,100.0
-453,Delaware Valley University,4,4,100.0
-454,Johns Hopkins University,4,3,75.0
-455,Arizona Christian University,4,4,100.0
-456,"Arkansas State University, Newport",4,4,100.0
-457,Bay Atlantic University,4,4,100.0
-458,Bluefield College,4,4,100.0
-459,Cayuga County Community College,4,4,100.0
-460,Central Arizona College,4,4,100.0
-461,Central Georgia Technical College,4,3,75.0
-462,"Chattanooga College Medical, Dental, & Technical Careers, Chattanooga State of Tennessee, Chattanooga College is the source for that career you have always dreamed of.",4,4,100.0
-463,Colby-Sawyer College,4,4,100.0
-464,Denver College of Nursing,4,4,100.0
-465,ECPI University,4,4,100.0
-466,Full Sail University,4,4,100.0
-467,Hillsborough Community College Home,4,4,100.0
-468,Herkimer County Community College,4,4,100.0
-469,Illinois College,4,4,100.0
-470,Langston University,4,4,100.0
-471,Bible Based Christian College,4,4,100.0
-472,College of the Mainland,4,4,100.0
-473,El Paso Community College,4,3,75.0
-474,Gemological Institute of America,4,4,100.0
-475,Georgia Southwestern State University,4,4,100.0
-476,Aquinas College,4,4,100.0
-477,Cecil College,4,4,100.0
-478,Covenant College,4,4,100.0
-479,Elmira College,4,4,100.0
-480,Florida Metropolitan University (FMU) is now Everest University,4,4,100.0
-481,Austin College,4,4,100.0
-482,Avila College,4,4,100.0
-483,Bates College,4,4,100.0
-484,Butler County Community College,4,4,100.0
-485,Benedictine College,4,4,100.0
-486,Bismarck State College,4,4,100.0
-487,Blue Ridge Community and Technical College,4,3,75.0
-488,Community College of Beaver County,4,4,100.0
-489,Concordia University Nebraska,4,4,100.0
-490,East Central University,4,4,100.0
-491,Francis Marion University,4,4,100.0
-492,Bay Mills Community College,4,4,100.0
-493,Davidson-Davie Community College,4,4,100.0
-494,Flagler College,4,4,100.0
-495,Best Liberal Arts Colleges Small and Private,4,4,100.0
-496,Brookline College,4,4,100.0
-497,Bevill State Community College,4,4,100.0
-498,Delaware State University,4,4,100.0
-499,Butte College,4,4,100.0
-500,Cabrillo College Home Page,4,4,100.0
-501,Clarkson University,4,4,100.0
-502,Columbia State Community College,4,4,100.0
-503,Emporia State University,4,4,100.0
-504,Greenville Technical College,4,4,100.0
-505,Find Your Calling at Campbellsville University,4,4,100.0
-506,Elizabeth City State University,4,4,100.0
-507,Concorde Career Colleges,4,4,100.0
-508,"California State University, Bakersfield",4,4,100.0
-509,"California State University, Sacramento",4,4,100.0
-510,Carroll University,4,4,100.0
-511,Community College of Allegheny County,4,4,100.0
-512,"Centre for Commercial Law Studies (CCLS), Queen Mary, University of London",4,3,75.0
-513,Federico Beauty Institute,4,4,100.0
-514,Imperial Valley College,4,4,100.0
-515,Chamberlain College of Nursing,4,4,100.0
-516,Le Cordon Bleu College of Culinary Arts-Chicago,4,0,0.0
-517,Cleveland Institute of Art,4,4,100.0
-518,Colorado Institute of Massage Therapy,4,4,100.0
-519,City University of Seattle,4,4,100.0
-520,Columbia International University,4,4,100.0
-521,Clackamas Community College,4,4,100.0
-522,Clarke University,4,4,100.0
-523,Cleveland Chiropractic College,4,4,100.0
-524,Carson-Newman College,4,4,100.0
-525,Colby College,4,3,75.0
-526,Daemen College,4,4,100.0
-527,Fulton-Montgomery Community College,4,4,100.0
-528,Chadron State College,4,4,100.0
-529,Columbus State Community College,4,4,100.0
-530,College of Southern Nevada,4,4,100.0
-531,Curry College,4,4,100.0
-532,Chippewa Valley Technical College,4,4,100.0
-533,Gwinnett College,4,4,100.0
-534,"Chatham University, Pittsburgh, PA",4,4,100.0
-535,Del Mar College,4,4,100.0
-536,Denver Seminary,4,3,75.0
-537,Florida Education Institute,4,4,100.0
-538,Goodwin College Home,4,4,100.0
-539,Greenville University,4,4,100.0
-540,George Wythe University,4,4,100.0
-541,"Discover Judson University, a Four Year Christian College in Elgin near Chicago",4,4,100.0
-542,Eastern Florida State College,4,4,100.0
-543,Elms College,4,4,100.0
-544,Erikson Institute,4,4,100.0
-545,"Futures Inspired l Holyoke Community College, Holyoke, MA",4,4,100.0
-546,Holmes Community College,4,4,100.0
-547,Flint Hills Technical College,4,4,100.0
-548,Colorado State University - Global Campus,4,4,100.0
-549,Haskell Indian Nations University,4,4,100.0
-550,Florence-Darlington Technical College,4,4,100.0
-551,Grand Canyon University is a private Christian University in Phoenix,4,4,100.0
-552,Georgetown College,4,4,100.0
-553,Great Falls College Montana State University,4,4,100.0
-554,Georgia Gwinnett College,4,4,100.0
-555,Georgia Institute of Cosmetology,4,4,100.0
-556,Grayson College,4,4,100.0
-557,Holy Cross College,4,4,100.0
-558,John Brown University,4,3,75.0
-559,Adirondack Community College,4,4,100.0
-560,Lake Land College,4,4,100.0
-561,James A Rhodes State College,4,4,100.0
-562,Home of Southern Evangelical Seminary,4,4,100.0
-563,George C Wallace State Community College-Hanceville,4,4,100.0
-564,Hollins University,4,4,100.0
-565,FAU Honors College,4,3,75.0
-566,HR College of Commerce & Economics,4,4,100.0
-567,Immaculata University,4,3,75.0
-568,KENTUCKY WESLEYAN COLLEGE,4,4,100.0
-569,Thomas Jefferson University   Jefferson Medical College   Jefferson College of Graduate Studies   Jefferson,4,4,100.0
-570,Lander University,4,4,100.0
+429,Lander University,5,5,100.0
+430,Marymount College Rancho Palos Verdes,5,4,80.0
+431,Chaminade University of Honolulu,4,4,100.0
+432,Community College of Philadelphia,4,4,100.0
+433,Hebrew Union College,4,4,100.0
+434,Drew University,4,4,100.0
+435,Connecticut State University System,4,4,100.0
+436,Faulkner University,4,4,100.0
+437,"HACC, Central Pennsylvania's Community College Home Page",4,4,100.0
+438,Indiana University of Pennsylvania,4,4,100.0
+439,Clinton Community College,4,4,100.0
+440,Welcome to Yeshwantrao Chavan College of Engineering,4,4,100.0
+441,Ashland University,4,4,100.0
+442,Carlos Albizu University,4,4,100.0
+443,Alfred University,4,4,100.0
+444,Buena Vista University,4,4,100.0
+445,"Central Methodist University in Fayette, Missouri",4,4,100.0
+446,Clarendon College,4,4,100.0
+447,College of Idaho,4,4,100.0
+448,Hamline University,4,4,100.0
+449,Hampton University,4,4,100.0
+450,Colleges in Texas Tech Training Schools,4,4,100.0
+451,"California State University, San Jose",4,4,100.0
+452,Alvin Community College,4,4,100.0
+453,Angelo State University,4,4,100.0
+454,Delaware Valley University,4,4,100.0
+455,Johns Hopkins University,4,3,75.0
+456,Arizona Christian University,4,4,100.0
+457,"Arkansas State University, Newport",4,4,100.0
+458,Bay Atlantic University,4,4,100.0
+459,Bluefield College,4,4,100.0
+460,Cayuga County Community College,4,4,100.0
+461,Central Arizona College,4,4,100.0
+462,Central Georgia Technical College,4,3,75.0
+463,"Chattanooga College Medical, Dental, & Technical Careers, Chattanooga State of Tennessee, Chattanooga College is the source for that career you have always dreamed of.",4,4,100.0
+464,Colby-Sawyer College,4,4,100.0
+465,Denver College of Nursing,4,4,100.0
+466,ECPI University,4,4,100.0
+467,Full Sail University,4,4,100.0
+468,Hillsborough Community College Home,4,4,100.0
+469,Herkimer County Community College,4,4,100.0
+470,Illinois College,4,4,100.0
+471,Langston University,4,4,100.0
+472,Bible Based Christian College,4,4,100.0
+473,College of the Mainland,4,4,100.0
+474,El Paso Community College,4,3,75.0
+475,Gemological Institute of America,4,4,100.0
+476,Georgia Southwestern State University,4,4,100.0
+477,Aquinas College,4,4,100.0
+478,Cecil College,4,4,100.0
+479,Covenant College,4,4,100.0
+480,Elmira College,4,4,100.0
+481,Florida Metropolitan University (FMU) is now Everest University,4,4,100.0
+482,Austin College,4,4,100.0
+483,Avila College,4,4,100.0
+484,Bates College,4,4,100.0
+485,Butler County Community College,4,4,100.0
+486,Benedictine College,4,4,100.0
+487,Bismarck State College,4,4,100.0
+488,Blue Ridge Community and Technical College,4,3,75.0
+489,Community College of Beaver County,4,4,100.0
+490,Concordia University Nebraska,4,4,100.0
+491,East Central University,4,4,100.0
+492,Francis Marion University,4,4,100.0
+493,Bay Mills Community College,4,4,100.0
+494,Davidson-Davie Community College,4,4,100.0
+495,Flagler College,4,4,100.0
+496,Best Liberal Arts Colleges Small and Private,4,4,100.0
+497,Brookline College,4,4,100.0
+498,Bevill State Community College,4,4,100.0
+499,Delaware State University,4,4,100.0
+500,Butte College,4,4,100.0
+501,Cabrillo College Home Page,4,4,100.0
+502,Clarkson University,4,4,100.0
+503,Columbia State Community College,4,4,100.0
+504,Emporia State University,4,4,100.0
+505,Greenville Technical College,4,4,100.0
+506,Find Your Calling at Campbellsville University,4,4,100.0
+507,Elizabeth City State University,4,4,100.0
+508,Concorde Career Colleges,4,4,100.0
+509,"California State University, Bakersfield",4,4,100.0
+510,"California State University, Sacramento",4,4,100.0
+511,Carroll University,4,4,100.0
+512,Community College of Allegheny County,4,4,100.0
+513,"Centre for Commercial Law Studies (CCLS), Queen Mary, University of London",4,3,75.0
+514,Federico Beauty Institute,4,4,100.0
+515,Imperial Valley College,4,4,100.0
+516,Chamberlain College of Nursing,4,4,100.0
+517,Le Cordon Bleu College of Culinary Arts-Chicago,4,0,0.0
+518,Cleveland Institute of Art,4,4,100.0
+519,Colorado Institute of Massage Therapy,4,4,100.0
+520,City University of Seattle,4,4,100.0
+521,Columbia International University,4,4,100.0
+522,Clackamas Community College,4,4,100.0
+523,Clarke University,4,4,100.0
+524,Cleveland Chiropractic College,4,4,100.0
+525,Carson-Newman College,4,4,100.0
+526,Colby College,4,3,75.0
+527,Daemen College,4,4,100.0
+528,Fulton-Montgomery Community College,4,4,100.0
+529,Chadron State College,4,4,100.0
+530,Columbus State Community College,4,4,100.0
+531,College of Southern Nevada,4,4,100.0
+532,Curry College,4,4,100.0
+533,Chippewa Valley Technical College,4,4,100.0
+534,Gwinnett College,4,4,100.0
+535,"Chatham University, Pittsburgh, PA",4,4,100.0
+536,Del Mar College,4,4,100.0
+537,Denver Seminary,4,3,75.0
+538,Florida Education Institute,4,4,100.0
+539,Goodwin College Home,4,4,100.0
+540,Greenville University,4,4,100.0
+541,George Wythe University,4,4,100.0
+542,"Discover Judson University, a Four Year Christian College in Elgin near Chicago",4,4,100.0
+543,Eastern Florida State College,4,4,100.0
+544,Elms College,4,4,100.0
+545,Erikson Institute,4,4,100.0
+546,"Futures Inspired l Holyoke Community College, Holyoke, MA",4,4,100.0
+547,Holmes Community College,4,4,100.0
+548,Flint Hills Technical College,4,4,100.0
+549,Colorado State University - Global Campus,4,4,100.0
+550,Haskell Indian Nations University,4,4,100.0
+551,Florence-Darlington Technical College,4,4,100.0
+552,Grand Canyon University is a private Christian University in Phoenix,4,4,100.0
+553,Georgetown College,4,4,100.0
+554,Great Falls College Montana State University,4,4,100.0
+555,Georgia Gwinnett College,4,4,100.0
+556,Georgia Institute of Cosmetology,4,4,100.0
+557,Grayson College,4,4,100.0
+558,Holy Cross College,4,4,100.0
+559,John Brown University,4,3,75.0
+560,Adirondack Community College,4,4,100.0
+561,Lake Land College,4,4,100.0
+562,James A Rhodes State College,4,4,100.0
+563,Home of Southern Evangelical Seminary,4,4,100.0
+564,George C Wallace State Community College-Hanceville,4,4,100.0
+565,Hollins University,4,4,100.0
+566,FAU Honors College,4,3,75.0
+567,HR College of Commerce & Economics,4,4,100.0
+568,Immaculata University,4,3,75.0
+569,KENTUCKY WESLEYAN COLLEGE,4,4,100.0
+570,Thomas Jefferson University   Jefferson Medical College   Jefferson College of Graduate Studies   Jefferson,4,4,100.0
 571,Law NUJS Kolkata WB National University of Juridical Sciences India West Bengal,4,4,100.0
 572,Loma Linda University,4,4,100.0
 573,Loyola University New Orleans,4,4,100.0
@@ -1781,7 +1781,7 @@
 1780,John Tyler Community College,1,0,0.0
 1781,The Jewish Theological Seminary,1,1,100.0
 1782,Jacksonville University,1,0,0.0
-1783,Kaplan University,1,0,0.0
+1783,Kaplan University,1,1,100.0
 1784,Online University Degree Programs,1,0,0.0
 1785,Kendall College of Art and Design,1,1,100.0
 1786,Kansas City College and Bible School,1,0,0.0
