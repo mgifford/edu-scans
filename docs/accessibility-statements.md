@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-09 18:56 UTC — last scan: 2026-12-09_
+_Stats as of 2026-12-10 20:51 UTC — last scan: 2026-12-10_
 
-**113** scan batches run
+**116** scan batches run
 
 **9,553** of **22,578** available domains scanned (**42.3%** coverage)
-**8,607** of **9,553** scanned domains were reachable (**90.1%**)
-**3,295** of **8,607** reachable domains have an accessibility statement (**38.3%**)
-**2,708** domains have the statement link in the footer (**82.2%** of domains with a statement)
+**8,608** of **9,553** scanned domains were reachable (**90.1%**)
+**3,298** of **8,608** reachable domains have an accessibility statement (**38.3%**)
+**2,711** domains have the statement link in the footer (**82.2%** of domains with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -26,10 +26,10 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 
 | Country | Domains | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
-| Usa Edu Master | 3,780 | 3,763 | 2,858 | 1,556 | 1,278 | 54.4% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,547 | 18,715 | 8,600 | 3,287 | 2,701 | 38.2% | Oct 2026 – Dec 2026 |
+| Usa Edu Master | 3,780 | 3,763 | 2,859 | 1,558 | 1,280 | 54.5% | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 9,547 | 18,715 | 8,600 | 3,288 | 2,702 | 38.2% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 100 | 91 | 76 | 71 | 83.5% | Oct 2026 – Dec 2026 |
-| **Total** | **13,428** | **22,578** | **11,549** | **4,919** | **4,050** | **42.6%** | — |
+| **Total** | **13,428** | **22,578** | **11,550** | **4,922** | **4,053** | **42.6%** | — |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
 
