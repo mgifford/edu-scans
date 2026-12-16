@@ -8,11 +8,11 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 18,398 scanned pages. Legacy only: 5,662 (30.8%), Modern only: 38 (0.2%), Mixed: 2,949 (16.0%), No Social: 9,477 (51.5%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 203.177,144.373 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,662 (31.2%)</title></path>
-<path d="M 120,110 L 203.177,144.373 A 90,90 0 0,1 202.718,145.466 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 38 (0.2%)</title></path>
-<path d="M 120,110 L 202.718,145.466 A 90,90 0 0,1 132.871,199.075 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,949 (16.3%)</title></path>
-<path d="M 120,110 L 132.871,199.075 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 9,477 (52.3%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 18,398 scanned pages. Legacy only: 5,669 (30.8%), Modern only: 38 (0.2%), Mixed: 2,952 (16.0%), No Social: 9,487 (51.6%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 203.169,144.395 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,669 (31.2%)</title></path>
+<path d="M 120,110 L 203.169,144.395 A 90,90 0 0,1 202.709,145.486 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 38 (0.2%)</title></path>
+<path d="M 120,110 L 202.709,145.486 A 90,90 0 0,1 132.857,199.077 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 2,952 (16.3%)</title></path>
+<path d="M 120,110 L 132.857,199.077 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 9,487 (52.3%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
 <text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (31.2%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
@@ -25,28 +25,28 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-14 22:34 UTC — last scan: 2026-12-14_
+_Stats as of 2026-12-16 01:08 UTC — last scan: 2026-12-15_
 
-**56** scan batches run
+**58** scan batches run
 
 **14,555** of **24,552** available pages scanned (**59.3%** coverage)
-**13,633** of **14,555** scanned pages were reachable (**93.7%**)
+**13,634** of **14,555** scanned pages were reachable (**93.7%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **3,073** | 21.1% | 22.5% |
-| ✖ X | **1,320** | 9.1% | 9.7% |
-| 👍 Facebook | **5,933** | 40.8% | 43.5% |
-| 💼 LinkedIn | **4,193** | 28.8% | 30.8% |
+| 🐦 Twitter | **3,074** | 21.1% | 22.5% |
+| ✖ X | **1,321** | 9.1% | 9.7% |
+| 👍 Facebook | **5,934** | 40.8% | 43.5% |
+| 💼 LinkedIn | **4,199** | 28.8% | 30.8% |
 
 **Modern / open social media** (decentralised or open platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
 | 🦋 Bluesky | **123** | 0.8% | 0.9% |
-| 🐘 Mastodon / Fediverse | **1,946** | 13.4% | 14.3% |
+| 🐘 Mastodon / Fediverse | **1,948** | 13.4% | 14.3% |
 
 <div style="clear:both;"></div>
 
@@ -60,8 +60,8 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 
 | Rank | Country | Sovereignty Score | No Social | Modern Only | Legacy Exposure | Tier |
 |------|---------|:-----------------:|:---------:|:-----------:|:---------------:|------|
-| 1 | Usa Edu Master Subdomains | 61.3% | 8,315 | 31 | 44.4% | 🥉 Growing |
-| 2 | Usa Edu Master | 39.9% | 1,132 | 7 | 85.8% | ⚠️ Legacy-heavy |
+| 1 | Usa Edu Master Subdomains | 61.3% | 8,321 | 31 | 44.4% | 🥉 Growing |
+| 2 | Usa Edu Master | 40.0% | 1,136 | 7 | 85.8% | 🥉 Growing |
 | 3 | Usa Edu Top100 | 33.0% | 30 | 0 | 90.1% | ⚠️ Legacy-heavy |
 
 ---
@@ -72,10 +72,10 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 
 | Country | Scanned | Available | Reachable | Sov. Score | No Social | Legacy-only | Twitter | X | Facebook | LinkedIn | Modern | Mixed | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|:----------:|-----------|-------------|---------|---|----------|----------|--------|-------|---------|----------|-------------|
-| Usa Edu Master | 3,749 | 3,763 | 2,856 | 39.9% | 1,132 | 1,516 | 1,231 | 472 | 2,441 | 1,702 | 7 | 951 | 60 | 936 | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 14,549 | 20,689 | 13,626 | 61.3% | 8,315 | 4,111 | 3,068 | 1,316 | 5,925 | 4,190 | 31 | 1,950 | 122 | 1,939 | Oct 2026 – Dec 2026 |
+| Usa Edu Master | 3,749 | 3,763 | 2,857 | 40.0% | 1,136 | 1,517 | 1,231 | 472 | 2,442 | 1,703 | 7 | 951 | 60 | 936 | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 14,549 | 20,689 | 13,628 | 61.3% | 8,321 | 4,117 | 3,069 | 1,319 | 5,926 | 4,195 | 31 | 1,953 | 122 | 1,942 | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 100 | 100 | 91 | 33.0% | 30 | 35 | 48 | 28 | 82 | 65 | 0 | 48 | 9 | 44 | Oct 2026 – Dec 2026 |
-| **Total** | **18,398** | **24,552** | **16,573** | **57.4%** | **9,477** | **5,662** | **4,347** | **1,816** | **8,448** | **5,957** | **38** | **2,949** | **191** | **2,919** | — |
+| **Total** | **18,398** | **24,552** | **16,576** | **57.5%** | **9,487** | **5,669** | **4,348** | **1,819** | **8,450** | **5,963** | **38** | **2,952** | **191** | **2,922** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
