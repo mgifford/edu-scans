@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-19 10:45 UTC — last scan: 2026-12-19_
+_Stats as of 2026-12-20 10:49 UTC — last scan: 2026-12-20_
 
-**134** scan batches run
+**139** scan batches run
 
-**9,784** of **24,552** available domains scanned (**39.9%** coverage)
+**9,784** of **23,980** available domains scanned (**40.8%** coverage)
 **8,851** of **9,784** scanned domains were reachable (**90.5%**)
-**3,412** of **8,851** reachable domains have an accessibility statement (**38.5%**)
-**2,813** domains have the statement link in the footer (**82.4%** of domains with a statement)
+**3,415** of **8,851** reachable domains have an accessibility statement (**38.6%**)
+**2,815** domains have the statement link in the footer (**82.4%** of domains with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -27,9 +27,9 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Country | Domains | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
 | Usa Edu Master | 3,780 | 3,763 | 2,868 | 1,573 | 1,293 | 54.8% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,778 | 20,689 | 8,844 | 3,400 | 2,805 | 38.4% | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 9,778 | 20,117 | 8,844 | 3,406 | 2,807 | 38.5% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 100 | 92 | 77 | 72 | 83.7% | Oct 2026 – Dec 2026 |
-| **Total** | **13,659** | **24,552** | **11,804** | **5,050** | **4,170** | **42.8%** | — |
+| **Total** | **13,659** | **23,980** | **11,804** | **5,056** | **4,172** | **42.8%** | — |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
 
