@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-20 10:49 UTC — last scan: 2026-12-20_
+_Stats as of 2026-12-21 12:57 UTC — last scan: 2026-12-21_
 
-**139** scan batches run
+**144** scan batches run
 
-**9,784** of **23,980** available domains scanned (**40.8%** coverage)
-**8,851** of **9,784** scanned domains were reachable (**90.5%**)
-**3,415** of **8,851** reachable domains have an accessibility statement (**38.6%**)
-**2,815** domains have the statement link in the footer (**82.4%** of domains with a statement)
+**9,965** of **23,980** available domains scanned (**41.6%** coverage)
+**9,032** of **9,965** scanned domains were reachable (**90.6%**)
+**3,420** of **9,032** reachable domains have an accessibility statement (**37.9%**)
+**2,820** domains have the statement link in the footer (**82.5%** of domains with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -26,10 +26,10 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 
 | Country | Domains | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
-| Usa Edu Master | 3,780 | 3,763 | 2,868 | 1,573 | 1,293 | 54.8% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,778 | 20,117 | 8,844 | 3,406 | 2,807 | 38.5% | Oct 2026 – Dec 2026 |
+| Usa Edu Master | 3,780 | 3,763 | 2,870 | 1,574 | 1,293 | 54.8% | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 9,959 | 20,117 | 9,025 | 3,412 | 2,813 | 37.8% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 100 | 92 | 77 | 72 | 83.7% | Oct 2026 – Dec 2026 |
-| **Total** | **13,659** | **23,980** | **11,804** | **5,056** | **4,172** | **42.8%** | — |
+| **Total** | **13,840** | **23,980** | **11,987** | **5,063** | **4,178** | **42.2%** | — |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
 
