@@ -5,9 +5,9 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-22 12:40 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-23 12:17 UTC — last scan: 2026-12-22_
 
-**62** scan batches run
+**63** scan batches run
 
 **15,547** of **23,980** available pages scanned (**64.8%** coverage)
 **0** pages with technology detections (**0.0%** of scanned)

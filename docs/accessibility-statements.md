@@ -5,9 +5,9 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-22 12:40 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-23 12:17 UTC — last scan: 2026-12-23_
 
-**145** scan batches run
+**147** scan batches run
 
 **9,965** of **23,980** available domains scanned (**41.6%** coverage)
 **9,032** of **9,965** scanned domains were reachable (**90.6%**)
