@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
-    "@cucumber/cucumber": "^12.9.0",
+    "@cucumber/cucumber": "^13.3.0",
     "playwright": "^1.54.2"
   }
 }
