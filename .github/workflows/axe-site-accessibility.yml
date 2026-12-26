@@ -3,6 +3,14 @@ name: Axe Site Accessibility
 on:
   push:
     branches: [main]
+  # Check changes to the site or to the check itself before they are merged.
+  pull_request:
+    paths:
+      - docs/**
+      - scripts/run-axe-site-check.mjs
+      - package.json
+      - package-lock.json
+      - .github/workflows/axe-site-accessibility.yml
   workflow_dispatch:
 
 permissions:
@@ -26,7 +34,7 @@ jobs:
         run: |
           if [ "$EVENT_NAME" != "push" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
-            echo "reason=manual trigger" >> "$GITHUB_OUTPUT"
+            echo "reason=$EVENT_NAME trigger" >> "$GITHUB_OUTPUT"
           elif [ $((RUN_NUMBER % 4)) -eq 0 ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
             echo "reason=every fourth push" >> "$GITHUB_OUTPUT"

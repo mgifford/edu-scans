@@ -35,7 +35,7 @@ This file tracks the project software bill of materials (SBOM) at the direct-dep
 |---|---:|---|---|
 | @axe-core/playwright | ^4.10.2 | Accessibility smoke tests | Pending verification |
 | @cucumber/cucumber | ^12.9.0 | BDD test execution | Pending verification |
-| playwright | ^1.54.2 | Browser automation tests | Pending verification |
+| playwright | ^1.66.1 | Browser automation tests | Pending verification |
 
 ## Toolchain / Platform Components
 
