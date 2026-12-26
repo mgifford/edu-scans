@@ -45,3 +45,12 @@ Then("every workflow that uses {string} should include {string}", function (used
     assert.ok(text.includes(expectedText), `Expected ${name} to include: ${expectedText}`);
   }
 });
+
+Then("the workflow should run on pull requests that change {string}", function (changedPath) {
+  const trigger = this.currentFileContents.match(/^ {2}pull_request:\n(?: {4}.*\n)+/m);
+  assert.ok(trigger, `Expected a pull_request trigger in ${this.currentFilePath}`);
+  assert.ok(
+    trigger[0].includes(`- ${changedPath}\n`),
+    `Expected the pull_request trigger to include: ${changedPath}`,
+  );
+});

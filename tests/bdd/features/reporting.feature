@@ -9,3 +9,8 @@ Feature: Reporting capability contract
       | Social Media         |
       | Accessibility Statements |
       | Technology Scanning  |
+
+  @rep_002 @workflow
+  Scenario: [REP-002] Site changes are checked for accessibility before merging
+    Given the documentation file ".github/workflows/axe-site-accessibility.yml"
+    Then the workflow should run on pull requests that change "docs/**"

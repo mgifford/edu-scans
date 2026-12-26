@@ -70,6 +70,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 
 ### REP — Reporting
 - **REP-US-001:** As a reader, I need scan progress and domain/report pages published clearly.
+- **REP-US-002:** As a maintainer, I need changes to the published site checked for accessibility problems before they are merged.
 
 ## Traceability Matrix
 
@@ -85,7 +86,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 | TECH | TECH-US-001 | `tests/bdd/features/technology-scan.feature` | TECH-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | TPJS | TPJS-US-001, TPJS-US-002 | `tests/bdd/features/third-party-js-scan.feature` | TPJS-001, TPJS-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | SUB | SUB-US-001 | `tests/bdd/features/subdomains-scan.feature` | SUB-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
-| REP | REP-US-001 | `tests/bdd/features/reporting.feature` | REP-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| REP | REP-US-001, REP-US-002 | `tests/bdd/features/reporting.feature` | REP-001, REP-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 
 ## Governance
 
