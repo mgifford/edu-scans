@@ -97,14 +97,14 @@ and `--throttling-method provided`, each URL takes ~20–30 s.  A 110-minute run
 ~750–1,000 URLs.  Running daily with `--skip-recently-scanned-days 30` ensures every URL
 is refreshed at least once per month while focusing each run on previously uncovered URLs.
 
-Lighthouse now has **its own concurrency group** (`lighthouse-scan`) so it is never
-cancelled by higher-frequency scans like social-media (every 2 hours) or tech (every 4 hours).
+All scans share one concurrency group (`metadata-db`) and have separate daily time slots, so
+they never overwrite each other's results. See [Scan database](scan-database.md).
 
 ### Artifacts uploaded after each run
 
 | Artifact | Contents |
 |---|---|
-| `lighthouse-scan-<run_number>` | `data/metadata.db`, scan output log, annotated `*_lighthouse.toon` files |
+| `lighthouse-scan-<run_number>` | Scan output log, annotated `*_lighthouse.toon` files |
 | `validation-metadata` | `data/metadata.db` (shared with URL validation, social media, and tech scans) |
 
 ---

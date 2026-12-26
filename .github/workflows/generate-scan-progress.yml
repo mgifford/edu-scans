@@ -1,9 +1,9 @@
 name: Generate Scan Progress Report
 
 on:
-  # Re-generate progress once per day.
+  # Once per day, after the scans have finished.
   schedule:
-    - cron: "15 5 * * *"
+    - cron: '20 22 * * *'
 
   # Allow manual trigger at any time.
   workflow_dispatch:
@@ -43,29 +43,10 @@ jobs:
         run: |
           uv pip install --system -r requirements.txt
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — reports will show empty stats"
-          fi
-
-      - name: Download latest metadata DB (if exists)
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v4
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Pull latest main before generating reports
@@ -76,6 +57,7 @@ jobs:
 
       - name: Generate scan progress report
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_scan_progress \
             --output docs/scan-progress.md \
             --data docs/scan-progress-data.json \
@@ -88,6 +70,7 @@ jobs:
 
       - name: Generate social media stats page
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_social_media_report \
             --page docs/social-media.md \
             --data docs/social-media-data.json \
@@ -96,12 +79,14 @@ jobs:
 
       - name: Generate domains report
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_domains_report \
             --output docs/domains.md \
             2>&1 | tee domains-report-output.txt
 
       - name: Generate technology stats page
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_technology_report \
             --page docs/technology-scanning.md \
             --data docs/technology-data.json \
@@ -112,6 +97,7 @@ jobs:
 
       - name: Generate third-party JavaScript stats page
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_third_party_js_report \
             --page docs/third-party-tools.md \
             --data docs/third-party-tools-data.json \
@@ -120,6 +106,7 @@ jobs:
 
       - name: Generate accessibility statement stats page
         run: |
+          set -o pipefail
           python3 -m src.cli.generate_accessibility_report \
             --page docs/accessibility-statements.md \
             --data docs/accessibility-data.json \

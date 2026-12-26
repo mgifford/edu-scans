@@ -6,9 +6,9 @@ import json
 import sqlite3
 import time
 from dataclasses import asdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Set
 from uuid import uuid4
 
 from src.lib.country_utils import country_filename_to_code
@@ -108,12 +108,48 @@ class ThirdPartyJsScannerJob:
 
         return toon_data
 
+    def _get_recently_scanned_urls(
+        self, country_code: str, within_days: int
+    ) -> Set[str]:
+        """Return URLs already scanned for third-party JS within the last N days.
+
+        Only successful scans (no error_message) count as "recently scanned"
+        so that failed URLs are always retried.
+
+        Args:
+            country_code: Country to look up.
+            within_days: Consider results from the last N days.
+
+        Returns:
+            Set of URL strings that do not need re-scanning.
+        """
+        cutoff = (
+            datetime.now(timezone.utc) - timedelta(days=within_days)
+        ).isoformat()
+
+        conn = sqlite3.connect(self.db_path)
+        try:
+            cursor = conn.execute(
+                """
+                SELECT DISTINCT url
+                FROM url_third_party_js_results
+                WHERE country_code = ?
+                  AND error_message IS NULL
+                  AND scanned_at >= ?
+                """,
+                (country_code, cutoff),
+            )
+            return {row[0] for row in cursor.fetchall()}
+        finally:
+            conn.close()
+
     async def scan_country(
         self,
         country_code: str,
         toon_path: Path,
         rate_limit_per_second: float = 2.0,
         max_runtime_seconds: Optional[float] = None,
+        skip_recently_scanned_days: int = 0,
         start_time: Optional[float] = None,
     ) -> Dict[str, Any]:
         """
@@ -127,6 +163,8 @@ class ThirdPartyJsScannerJob:
             country_code: Country code (e.g. FRANCE).
             toon_path: Path to the TOON seed file.
             rate_limit_per_second: Maximum HTTP requests per second.
+            skip_recently_scanned_days: Skip URLs scanned successfully within
+                this many days (0 = scan all).
             max_runtime_seconds: Shared runtime budget in seconds measured
                 from *start_time*.  When the remaining budget drops below
                 60 seconds scanning stops gracefully.  ``None`` = no limit.
@@ -146,9 +184,23 @@ class ThirdPartyJsScannerJob:
         print(f"Loading TOON file: {toon_path}")
 
         toon_data = self._load_toon_file(toon_path)
-        urls = self._extract_urls_from_toon(toon_data)
+        all_urls = self._extract_urls_from_toon(toon_data)
 
-        print(f"Found {len(urls)} URLs to scan")
+        recently_scanned: Set[str] = set()
+        if skip_recently_scanned_days > 0:
+            recently_scanned = self._get_recently_scanned_urls(
+                country_code, within_days=skip_recently_scanned_days
+            )
+            if recently_scanned:
+                print(
+                    f"Skipping {len(recently_scanned)} URLs already scanned "
+                    f"within the last {skip_recently_scanned_days} day(s)"
+                )
+
+        urls = [u for u in all_urls if u not in recently_scanned]
+
+        skip_note = f" ({len(recently_scanned)} skipped)" if recently_scanned else ""
+        print(f"Found {len(all_urls)} URLs to scan{skip_note}")
 
         _start = start_time if start_time is not None else time.monotonic()
 
@@ -200,7 +252,8 @@ class ThirdPartyJsScannerJob:
         stats = {
             "scan_id": scan_id,
             "country_code": country_code,
-            "total_urls": len(urls),
+            "total_urls": len(all_urls),
+            "urls_skipped_recently_scanned": len(recently_scanned),
             "urls_scanned": scanned_count,
             "is_complete": is_complete,
             "reachable_count": reachable_count,
@@ -231,6 +284,7 @@ class ThirdPartyJsScannerJob:
         toon_seeds_dir: Path,
         rate_limit_per_second: float = 2.0,
         max_runtime_seconds: Optional[float] = None,
+        skip_recently_scanned_days: int = 0,
     ) -> List[Dict[str, Any]]:
         """
         Scan all TOON files in a directory for third-party JavaScript.
@@ -241,6 +295,8 @@ class ThirdPartyJsScannerJob:
         Args:
             toon_seeds_dir: Directory containing TOON seed files.
             rate_limit_per_second: Maximum requests per second per country.
+            skip_recently_scanned_days: Skip URLs scanned successfully within
+                this many days (0 = scan all).
             max_runtime_seconds: Shared runtime budget in seconds.  The job
                 will not *start* a new country when fewer than 5 minutes remain,
                 and will pass the remaining budget into each country scan so
@@ -280,6 +336,7 @@ class ThirdPartyJsScannerJob:
                     rate_limit_per_second,
                     max_runtime_seconds=max_runtime_seconds,
                     start_time=start_time,
+                    skip_recently_scanned_days=skip_recently_scanned_days,
                 )
                 all_stats.append(stats)
             except Exception as exc:

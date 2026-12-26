@@ -1,0 +1,34 @@
+name: Save scan database
+description: >
+  Check the scan database and upload it as the validation-metadata artifact.
+  Nothing is uploaded if it is damaged or has not changed since it was restored.
+
+runs:
+  using: composite
+  steps:
+    - name: Check the scan database
+      id: check
+      shell: bash
+      run: |
+        # The check also completes any write that was interrupted by a timeout.
+        if ! python3 scripts/metadata_db.py check data/metadata.db; then
+          echo "::error::The scan database is damaged, so it was not saved. The previous copy is still in use."
+          exit 1
+        fi
+        if [ -f "$RUNNER_TEMP/metadata.sha256" ] \
+            && sha256sum --check --status "$RUNNER_TEMP/metadata.sha256"; then
+          echo "Nothing new to save."
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+        else
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        fi
+
+    - name: Upload the scan database
+      if: steps.check.outputs.changed == 'true'
+      uses: actions/upload-artifact@v4
+      with:
+        name: validation-metadata
+        path: data/metadata.db
+        retention-days: 90
+        overwrite: true
+        if-no-files-found: error

@@ -1,9 +1,9 @@
 name: Reopen Validation Cycle
 
 on:
-  # Run quarterly (1st day of Jan, Apr, Jul, Oct at midnight)
+  # Quarterly, on the 1st of January, April, July and October.
   schedule:
-    - cron: '0 0 1 1,4,7,10 *'
+    - cron: '20 21 1 1,4,7,10 *'
   
   # Allow manual trigger
   workflow_dispatch:
@@ -11,12 +11,19 @@ on:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
+concurrency:
+  group: metadata-db
+  cancel-in-progress: false
+
 jobs:
   reopen-cycle:
     runs-on: ubuntu-latest
     permissions:
       contents: read
       issues: write
+      actions: read
     
     steps:
       - name: Checkout repository
@@ -37,17 +44,17 @@ jobs:
         run: |
           uv pip install --system -r requirements.txt
       
-      - name: Download previous metadata DB (if exists)
-        continue-on-error: true
-        uses: actions/download-artifact@v4
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-      
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Start new validation cycle
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -o pipefail
           python3 -m src.cli.validate_urls_batch \
             --batch-mode \
             --batch-size 5 \
@@ -55,16 +62,10 @@ jobs:
             --create-issue \
             2>&1 | tee cycle-start-output.txt
       
-      - name: Upload metadata
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-      
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
+
       - name: Display summary
         if: always()
         run: |
@@ -73,4 +74,4 @@ jobs:
           echo "A new quarterly validation cycle has been initiated." >> $GITHUB_STEP_SUMMARY
           echo "Check the created GitHub issue for progress tracking." >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
-          echo "The batch validation workflow will continue processing seed groups every 2 hours." >> $GITHUB_STEP_SUMMARY
+          echo "The batch validation workflow will continue processing seed groups once a day." >> $GITHUB_STEP_SUMMARY

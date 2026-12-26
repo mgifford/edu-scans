@@ -14,3 +14,8 @@ Feature: Issue-triggered validation behavior contracts
   Scenario: [ISSUE-002] Validation workflows are serialized for shared artifacts
     Given the documentation file "docs/issue-triggered-validation.md"
     Then it should include "Only one validation workflow runs at a time"
+
+  @issue_003 @workflow
+  Scenario: [ISSUE-003] Opening a trigger issue starts a scan
+    Given the documentation file "docs/issue-triggered-validation.md"
+    Then it should include "The workflow starts when you open the issue"

@@ -51,7 +51,7 @@ As a best-practice baseline, public-facing institutions should:
 
 The scanner detects these links using multilingual term matching.
 
-Scans run **automatically every 4 hours** via GitHub Actions so coverage grows
+Scans run **automatically once a day** via GitHub Actions so coverage grows
 progressively without overloading institutional servers.
 
 ---
@@ -198,7 +198,7 @@ seed set.
 
 ```mermaid
 flowchart TD
-    A["scan-accessibility.yml\n(GitHub Actions — every 4 hours)"]
+    A["scan-accessibility.yml\n(GitHub Actions — once a day)"]
     A --> B["scan_accessibility.py (CLI)"]
     B --> C["AccessibilityScannerJob.scan_country()"]
     C --> D["AccessibilityScanner.scan_urls_batch()"]

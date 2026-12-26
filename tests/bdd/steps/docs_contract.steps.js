@@ -33,3 +33,15 @@ Then("the repository file {string} should exist", function (relativePath) {
   const absolutePath = path.resolve(process.cwd(), relativePath);
   assert.ok(fs.existsSync(absolutePath), `Expected file to exist: ${absolutePath}`);
 });
+
+Then("every workflow that uses {string} should include {string}", function (used, expectedText) {
+  const directory = path.resolve(process.cwd(), ".github/workflows");
+  const workflows = fs
+    .readdirSync(directory)
+    .map((name) => ({ name, text: fs.readFileSync(path.join(directory, name), "utf-8") }))
+    .filter(({ text }) => text.includes(used));
+  assert.ok(workflows.length > 0, `Expected at least one workflow to use: ${used}`);
+  for (const { name, text } of workflows) {
+    assert.ok(text.includes(expectedText), `Expected ${name} to include: ${expectedText}`);
+  }
+});
