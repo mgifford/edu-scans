@@ -104,9 +104,10 @@ python3 -m src.cli.generate_validation_report --output validation-report.md
 
 ### GitHub Actions
 
-- Batch validation workflow: `.github/workflows/validate-urls-batch.yml` (runs every 2 hours)
+- Batch validation workflow: `.github/workflows/validate-urls-batch.yml` (runs once a day)
 - Workflow timeout: 110 minutes; CLI `max_runtime_seconds` = 50 × 60 (with a 10-minute buffer)
 - Default batch size: **2 seed files per batch**
+- Every workflow that uses the scan database must use the `restore-metadata` and `save-metadata` actions and the `metadata-db` concurrency group; see `docs/scan-database.md`
 - Artifacts (SQLite DB, validated TOON files) are **stored as workflow artifacts**, not committed
 
 ### Security and Supply-Chain Hygiene

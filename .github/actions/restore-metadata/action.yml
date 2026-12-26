@@ -1,0 +1,59 @@
+name: Restore scan database
+description: >
+  Download the newest validation-metadata artifact and check it. The job stops
+  if the artifact cannot be found or is damaged, because a scan that starts
+  from an empty database would replace the whole scan history when it is saved.
+  The calling job needs the "actions: read" permission.
+
+inputs:
+  github-token:
+    description: Token used to list and download artifacts
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Find the newest scan database
+      id: find
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+      run: |
+        # A failed API call must never look like "there is no database yet".
+        for attempt in 1 2 3; do
+          if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=validation-metadata&per_page=100" \
+              > "$RUNNER_TEMP/metadata-artifacts.json"; then
+            break
+          fi
+          if [ "$attempt" -eq 3 ]; then
+            echo "::error::Could not list artifacts. Stopping so the scan history is not replaced."
+            exit 1
+          fi
+          sleep $((attempt * 20))
+        done
+        RUN_ID=$(python3 scripts/metadata_db.py latest --branch "$BRANCH" \
+          < "$RUNNER_TEMP/metadata-artifacts.json")
+        if [ -z "$RUN_ID" ]; then
+          echo "::error::No scan database found. Run the Restore Metadata workflow; see docs/scan-database.md."
+          exit 1
+        fi
+        echo "Using the database saved by run $RUN_ID"
+        echo "run_id=$RUN_ID" >> "$GITHUB_OUTPUT"
+
+    - name: Download the scan database
+      uses: actions/download-artifact@v4
+      with:
+        name: validation-metadata
+        path: data/
+        run-id: ${{ steps.find.outputs.run_id }}
+        github-token: ${{ inputs.github-token }}
+
+    - name: Check the scan database
+      shell: bash
+      run: |
+        if ! python3 scripts/metadata_db.py check data/metadata.db; then
+          echo "::error::The scan database is damaged. Run the Restore Metadata workflow; see docs/scan-database.md."
+          exit 1
+        fi
+        sha256sum data/metadata.db > "$RUNNER_TEMP/metadata.sha256"

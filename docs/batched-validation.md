@@ -15,7 +15,7 @@ The batched validation system breaks the work into small chunks that can be:
 - Executed within the 2-hour timeout
 - Tracked across multiple workflow runs
 - Monitored via GitHub Issues
-- Automatically resumed every 2 hours via cron
+- Automatically resumed once a day via cron
 
 ## Architecture
 
@@ -37,7 +37,7 @@ The batched validation system breaks the work into small chunks that can be:
    - Integrates with coordinator and issue manager
 
 4. **Workflow Files**
-   - `.github/workflows/validate-urls-batch.yml` - Runs every 2 hours
+   - `.github/workflows/validate-urls-batch.yml` - Runs once a day
    - `.github/workflows/reopen-validation-cycle.yml` - Starts new cycles quarterly
 
 ### Database Schema
@@ -93,7 +93,7 @@ python3 -m src.cli.validate_urls_batch \
 ### Automatic Batch Processing
 
 The system automatically:
-1. **Every 2 hours**: Processes next batch via cron workflow
+1. **Once a day**: Processes next batch via cron workflow
 2. **Quarterly**: Starts new validation cycles (Jan 1, Apr 1, Jul 1, Oct 1)
 
 ## Workflow
@@ -107,7 +107,7 @@ When a new cycle starts:
 
 ### 2. Batch Processing
 
-Every 2 hours:
+Once a day:
 - Workflow runs via cron trigger
 - Downloads previous metadata DB from artifacts
 - Gets next N seed files (default: 5) with `status = 'pending'`
@@ -191,7 +191,7 @@ Find open issues: https://github.com/mgifford/edu-scans/issues?q=is%3Aissue+is%3
 The system is fully resumable:
 
 - **State persists** in database artifact
-- **Workflow restarts** automatically every 2 hours
+- **Workflow restarts** automatically once a day
 - **Progress tracked** in GitHub issue
 - **Failed seed files** can be retried in next cycle
 

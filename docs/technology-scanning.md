@@ -68,7 +68,7 @@ technologies (CMS, web server, JavaScript frameworks, analytics, etc.) and
 their versions are stored in the metadata database and written back into an
 annotated `*_tech.toon` TOON file.
 
-Scans run **automatically every 6 hours** via GitHub Actions so that the full
+Scans run **automatically once a day** via GitHub Actions so that the full
 set of URLs across all seed files can be covered gradually without overloading
 government servers.
 
@@ -109,7 +109,7 @@ python3 -m src.cli.scan_technology --all --max-runtime 110 --rate-limit 2.0
 ## GitHub Actions
 
 The **Scan Technology Stack** workflow (`.github/workflows/scan-technology.yml`)
-runs automatically every 6 hours and can also be triggered manually from the
+runs automatically once a day and can also be triggered manually from the
 Actions tab:
 
 1. Go to **Actions → Scan Technology Stack → Run workflow**
@@ -120,7 +120,7 @@ Artifacts uploaded after each run:
 
 | Artifact | Contents |
 |---|---|
-| `tech-scan-<run_number>` | `data/metadata.db`, scan output log, annotated `*_tech.toon` files |
+| `tech-scan-<run_number>` | Scan output log, annotated `*_tech.toon` files |
 | `validation-metadata` | `data/metadata.db` (shared with URL validation and social media scans) |
 
 ---
@@ -179,7 +179,7 @@ ORDER BY scanned_at DESC;
 
 ```mermaid
 flowchart TD
-    A["scan-technology.yml\n(GitHub Actions — every 6 hours)"]
+    A["scan-technology.yml\n(GitHub Actions — once a day)"]
     A --> B["scan_technology.py (CLI)"]
     B --> C["TechScanner.scan_country()"]
     C --> D["TechDetector.detect_urls_batch()"]

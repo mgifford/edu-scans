@@ -21,6 +21,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 | VAL | URL validation | Active | Validation maintainers | `src/services/url_validator.py`, `src/cli/validate_urls.py` |
 | BATCH | Batch validation | Active | Validation maintainers | `src/services/batch_coordinator.py`, `src/cli/validate_urls_batch.py` |
 | ISSUE | Issue-triggered validation | Active | Validation maintainers | `src/services/issue_trigger_handler.py`, `src/cli/issue_triggered_validation.py` |
+| DATA | Scan database | Active | Validation maintainers | `scripts/metadata_db.py`, `.github/actions/restore-metadata/`, `.github/actions/save-metadata/` |
 | ACC | Accessibility scan | Active | Scanner maintainers | `src/services/accessibility_scanner.py`, `src/cli/scan_accessibility.py` |
 | LH | Lighthouse scan | Active | Scanner maintainers | `src/services/lighthouse_scanner.py`, `src/cli/scan_lighthouse.py` |
 | SOC | Social media scan | Active | Scanner maintainers | `src/services/social_media_scanner.py`, `src/cli/scan_social_media.py` |
@@ -42,6 +43,11 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 ### ISSUE — Issue-triggered validation
 - **ISSUE-US-001:** As a maintainer, I need title-prefix schedules so issue titles can control scan cadence.
 - **ISSUE-US-002:** As an operator, I need validation workflows serialized to protect shared artifacts.
+- **ISSUE-US-003:** As a maintainer, I need a request to start when I open the issue, without a workflow checking every hour.
+
+### DATA — Scan database
+- **DATA-US-001:** As an operator, I need scans to stop when the database is missing or damaged so the scan history is never replaced by an empty one.
+- **DATA-US-002:** As an operator, I need to restore or repair the scan database from an earlier run.
 
 ### ACC — Accessibility scanning
 - **ACC-US-001:** As a stakeholder, I need accessibility statement scanning represented in published project behavior.
@@ -57,6 +63,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 
 ### TPJS — Third-party JavaScript scanning
 - **TPJS-US-001:** As a stakeholder, I need third-party JavaScript scanning represented in published project behavior.
+- **TPJS-US-002:** As an operator, I need recently scanned URLs skipped so each run makes progress through the remaining URLs.
 
 ### SUB — Subdomain scanning
 - **SUB-US-001:** As a maintainer, I need subdomain scanning represented in project behavior and workflows.
@@ -70,12 +77,13 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 |---|---|---|---|---|---|
 | VAL | VAL-US-001, VAL-US-002 | `tests/bdd/features/url-validation.feature` | VAL-001, VAL-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | BATCH | BATCH-US-001, BATCH-US-002 | `tests/bdd/features/batch-validation.feature` | BATCH-001, BATCH-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
-| ISSUE | ISSUE-US-001, ISSUE-US-002 | `tests/bdd/features/issue-triggered-validation.feature` | ISSUE-001, ISSUE-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| ISSUE | ISSUE-US-001, ISSUE-US-002, ISSUE-US-003 | `tests/bdd/features/issue-triggered-validation.feature` | ISSUE-001, ISSUE-002, ISSUE-003 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| DATA | DATA-US-001, DATA-US-002 | `tests/bdd/features/scan-database.feature` | DATA-001, DATA-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | ACC | ACC-US-001 | `tests/bdd/features/accessibility-scan.feature` | ACC-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | LH | LH-US-001 | `tests/bdd/features/lighthouse-scan.feature` | LH-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | SOC | SOC-US-001 | `tests/bdd/features/social-media-scan.feature` | SOC-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | TECH | TECH-US-001 | `tests/bdd/features/technology-scan.feature` | TECH-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
-| TPJS | TPJS-US-001 | `tests/bdd/features/third-party-js-scan.feature` | TPJS-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| TPJS | TPJS-US-001, TPJS-US-002 | `tests/bdd/features/third-party-js-scan.feature` | TPJS-001, TPJS-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | SUB | SUB-US-001 | `tests/bdd/features/subdomains-scan.feature` | SUB-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | REP | REP-US-001 | `tests/bdd/features/reporting.feature` | REP-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 

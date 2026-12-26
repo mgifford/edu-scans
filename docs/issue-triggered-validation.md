@@ -8,10 +8,10 @@ The repository includes an automated system that monitors GitHub issues and trig
 
 ## How It Works
 
-1. **Issue Detection**: Every hour, a GitHub Actions workflow checks for open issues with specific title prefixes
+1. **Issue Detection**: A GitHub Actions workflow starts when an issue with one of the title prefixes is opened, reopened or renamed. It also checks all open issues once a day
 2. **Schedule Check**: Before running, the system checks whether the issue is due based on its prefix schedule and when it last ran. Issues that are not yet due are skipped without error.
 3. **Scan Execution**: When a trigger issue is found and is due, the system runs a URL validation scan across all seed files
-4. **Time Budget**: Each run has a 50-minute budget. When approaching the limit, scanning stops early and a partial report is posted. The next hourly run will continue where it left off.
+4. **Time Budget**: Each run has a 50-minute budget. When approaching the limit, scanning stops early and a partial report is posted. The next daily run will continue where it left off.
 5. **Report Generation**: After validation completes, a detailed report is posted as a comment to the issue
 6. **Issue Management**: 
    - One-time scans (`SCAN:` prefix) close the issue automatically after a full run
@@ -19,16 +19,11 @@ The repository includes an automated system that monitors GitHub issues and trig
 
 ## Concurrency
 
-The issue-triggered workflow and the batch-validation workflow share a single
-`validation-runs` concurrency group in GitHub Actions. This means:
-
-- **Only one validation workflow runs at a time** — they queue rather than
-  run simultaneously.
-- If a batch-validation run is in progress when the hourly issue check fires,
-  the issue check waits until the batch run finishes (or the batch run queues
-  behind the issue check, depending on which started first).
-- This prevents the two workflows from competing for the shared
-  `validation-metadata` artifact.
+Every workflow that writes to the scan database shares one `metadata-db`
+concurrency group. **Only one validation workflow runs at a time**, and no other
+scan runs alongside it. If a scan is already running, a new request waits for it to finish. If the waiting request is
+replaced by another run, the next daily check picks it up. See
+[Scan database](scan-database.md).
 
 ## Supported Trigger Prefixes
 
@@ -57,7 +52,7 @@ These prefixes trigger validation on a schedule and keep the issue open:
 | `SATURDAYS:` | 23 hours | Saturdays only |
 | `SUNDAYS:` | 23 hours | Sundays only |
 
-The workflow checks issues every hour. When a trigger issue is found, the
+The workflow checks open issues once a day, and when a trigger issue is opened. When a trigger issue is found, the
 system compares the current time against the issue's last completed run to
 decide whether to proceed or skip. Day-of-week prefixes (e.g. `MONDAYS:`) will
 only fire on the matching day of the week.
@@ -84,7 +79,7 @@ MONDAYS: Start-of-week validation
 
 ### Step 2: Wait for Execution
 
-- The workflow runs every hour on the hour
+- The workflow starts when you open the issue, or when the current scan finishes
 - Check the **Actions** tab to see the workflow run
 - Results will be posted as a comment to your issue
 
@@ -150,7 +145,7 @@ To trigger another one-time scan:
 
 **Workflow File:** `.github/workflows/issue-triggered-validation.yml`
 
-**Schedule:** Runs every hour (`0 * * * *` cron)
+**Schedule:** Runs when a trigger issue is opened, reopened or renamed, and once a day (`20 20 * * *` cron, UTC)
 
 **Permissions Required:**
 - `contents: write` - Download/upload artifacts
@@ -159,7 +154,7 @@ To trigger another one-time scan:
 **Timeout:** 60 minutes (workflow). The CLI uses a 50-minute budget, leaving a
 10-minute safety buffer. Each issue scan gets a share of that budget; if time
 runs low the scan stops early and the remaining seed files are processed in the
-next hourly run.
+next daily run.
 
 **Artifacts:**
 - Validation metadata database is automatically saved
@@ -185,7 +180,7 @@ next hourly run.
 **Issue not triggering validation:**
 - Ensure the title starts with an exact prefix (case-insensitive, but must match exactly)
 - Check that the issue is open (closed issues are skipped)
-- Wait for the next hourly workflow run
+- Wait for the next daily workflow run
 - Check the Actions tab for errors
 
 **Validation timing out:**

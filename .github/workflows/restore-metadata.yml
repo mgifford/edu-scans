@@ -1,82 +1,77 @@
-name: Restore Metadata (one-off recovery)
+name: Restore Metadata
 
-# This workflow recovers the shared validation-metadata artifact from a
-# specific past workflow run.  Run it whenever the artifact has been
-# accidentally overwritten with an empty database (e.g. after a scan
-# workflow starts with no prior download).
-#
-# How to use:
-#   1. Find the run ID of the last good scan in GitHub Actions (the number
-#      at the end of the URL: /actions/runs/<RUN_ID>).
-#   2. Note the artifact name on that run's Summary page (e.g. social-scan-47).
-#   3. Trigger this workflow via Actions → "Restore Metadata" → Run workflow,
-#      filling in source_run_id and source_artifact_name.
-#   4. Once it completes the shared validation-metadata artifact is restored
-#      and all subsequent scan runs will pick it up automatically.
+# Recovers the shared scan database (the validation-metadata artifact).
+# Use it when a scan stops because the database is damaged or missing, or to go
+# back to an earlier copy.  A damaged copy is repaired before it is published.
+# See docs/scan-database.md.
 
 on:
   workflow_dispatch:
     inputs:
       source_run_id:
-        description: 'Run ID of the last good scan (e.g. 24994171153)'
+        description: 'Run ID to restore from: the number at the end of /actions/runs/<RUN_ID>'
         required: true
         type: string
       source_artifact_name:
-        description: 'Artifact name on that run (e.g. social-scan-47 or lighthouse-scan-11)'
-        required: true
+        description: 'Artifact name on that run'
+        required: false
+        default: 'validation-metadata'
         type: string
 
-# Serialise with the other metadata-producing workflows so this restore
-# cannot race with an active scan that is about to overwrite the artifact.
+# Only one workflow at a time may use the shared scan database.
 concurrency:
-  group: metadata-scans
+  group: metadata-db
   cancel-in-progress: false
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
   restore-metadata:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     permissions:
       contents: read
-      actions: write
+      actions: read
 
     steps:
-      - name: Download metadata DB from source run
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Download database from source run
         uses: actions/download-artifact@v4
         with:
-          name: ${{ github.event.inputs.source_artifact_name }}
-          run-id: ${{ github.event.inputs.source_run_id }}
-          path: data/
-          github-token: ${{ secrets.GH_TOKEN }}
+          name: ${{ inputs.source_artifact_name }}
+          run-id: ${{ inputs.source_run_id }}
+          path: restore/
+          github-token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Verify database was downloaded
+      - name: Check the database, and repair it if needed
+        shell: bash
+        env:
+          SOURCE_RUN_ID: ${{ inputs.source_run_id }}
         run: |
-          if [ ! -f data/metadata.db ]; then
-            echo "ERROR: metadata.db was not found in the downloaded artifact."
-            echo "Check that source_run_id (${{ github.event.inputs.source_run_id }}) and"
-            echo "source_artifact_name (${{ github.event.inputs.source_artifact_name }}) are correct."
+          SOURCE=$(find restore -name metadata.db -print -quit)
+          if [ -z "$SOURCE" ]; then
+            echo "::error::No metadata.db in that artifact. Check the run ID and artifact name."
             exit 1
           fi
-          echo "metadata.db found ($(du -h data/metadata.db | cut -f1))."
+          {
+            echo "## Scan database restored"
+            echo ""
+            echo "Source: run ${SOURCE_RUN_ID}"
+            echo ""
+          } >> "$GITHUB_STEP_SUMMARY"
+          if python3 scripts/metadata_db.py check "$SOURCE"; then
+            mv "$SOURCE" data/metadata.db
+            echo "The database was healthy and was restored as is." >> "$GITHUB_STEP_SUMMARY"
+          else
+            python3 scripts/metadata_db.py repair "$SOURCE" data/metadata.db | tee repair.txt
+            {
+              echo "The database was damaged and was repaired:"
+              echo ""
+              echo '```'
+              cat repair.txt
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
 
-      - name: Re-publish as shared validation-metadata artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: validation-metadata
-          path: data/metadata.db
-          retention-days: 90
-          overwrite: true
-
-      - name: Summary
-        run: |
-          echo "## Metadata Restored" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "- Source run: [\#${{ github.event.inputs.source_run_id }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.event.inputs.source_run_id }})" >> $GITHUB_STEP_SUMMARY
-          echo "- Source artifact: \`${{ github.event.inputs.source_artifact_name }}\`" >> $GITHUB_STEP_SUMMARY
-          echo "- DB size: $(du -h data/metadata.db | cut -f1)" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "The \`validation-metadata\` artifact has been overwritten with the restored database." >> $GITHUB_STEP_SUMMARY
-          echo "All subsequent scan workflows will download this database automatically." >> $GITHUB_STEP_SUMMARY
+      - name: Save scan database
+        uses: ./.github/actions/save-metadata

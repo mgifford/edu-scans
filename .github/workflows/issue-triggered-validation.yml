@@ -1,9 +1,15 @@
 name: Issue-Triggered Validation
 
 on:
-  # Check for trigger issues every hour
+  # Start straight away when an issue with a trigger title is opened, reopened
+  # or renamed.
+  issues:
+    types: [opened, reopened, edited]
+
+  # Once a day, for recurring triggers (WEEKLY:, MONDAYS: and so on) and for any
+  # request that did not finish.
   schedule:
-    - cron: '0 * * * *'
+    - cron: '20 20 * * *'
   
   # Allow manual trigger
   workflow_dispatch:
@@ -14,19 +20,34 @@ on:
         default: 'false'
         type: boolean
 
-# Use a dedicated concurrency group for issue-triggered runs so that
-# this hourly workflow does not compete with — or cancel — the longer-running
-# scan workflows (scan-social-media, scan-technology) that share
-# the validation-runs group.
-concurrency:
-  group: issue-check-runs
-  cancel-in-progress: false
-
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
   check-and-process-issues:
+    # Ignore issues without a trigger title, and edits that leave the title alone.
+    # Keep these prefixes in step with TRIGGER_CONFIGS in
+    # src/services/issue_trigger_handler.py.
+    if: >-
+      github.event_name != 'issues' ||
+      ((github.event.action != 'edited' || github.event.changes.title) &&
+      (startsWith(github.event.issue.title, 'SCAN:') ||
+      startsWith(github.event.issue.title, 'QUARTERLY:') ||
+      startsWith(github.event.issue.title, 'MONTHLY:') ||
+      startsWith(github.event.issue.title, 'WEEKLY:') ||
+      startsWith(github.event.issue.title, 'MONDAYS:') ||
+      startsWith(github.event.issue.title, 'TUESDAYS:') ||
+      startsWith(github.event.issue.title, 'WEDNESDAYS:') ||
+      startsWith(github.event.issue.title, 'THURSDAYS:') ||
+      startsWith(github.event.issue.title, 'FRIDAYS:') ||
+      startsWith(github.event.issue.title, 'SATURDAYS:') ||
+      startsWith(github.event.issue.title, 'SUNDAYS:')))
+    # Only one workflow at a time may use the shared scan database, because each
+    # run replaces the whole file when it saves.  See docs/scan-database.md.
+    # This is set on the job so that issues without a trigger title never queue.
+    concurrency:
+      group: metadata-db
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -53,30 +74,10 @@ jobs:
         run: |
           uv pip install --system -r requirements.txt
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — will start with fresh database"
-          fi
-
-      - name: Download previous metadata DB (if exists)
-        id: download-metadata
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v4
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check for consecutive failures (circuit breaker)
@@ -115,6 +116,9 @@ jobs:
             case "$line" in
               failure|timed_out)
                 STREAK=$((STREAK + 1))
+                ;;
+              skipped)
+                # An issue without a trigger title; it says nothing about health.
                 ;;
               *)
                 break
@@ -156,12 +160,7 @@ jobs:
           echo "The circuit breaker resets automatically after one successful run." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Circuit breaker active — ${{ steps.circuit-breaker.outputs.streak }} consecutive failures. Validation skipped. Use the bypass_circuit_breaker input on a manual dispatch to reset."
 
-      - name: Upload metadata
-        if: always() && steps.download-metadata.outcome != 'failure'
-        uses: actions/upload-artifact@v4
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
+

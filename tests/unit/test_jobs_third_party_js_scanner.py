@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import sqlite3
 from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import AsyncMock, MagicMock, patch
 
@@ -395,3 +396,34 @@ async def test_scan_all_countries_empty_dir(temp_settings, tmp_path):
     job = _make_job(temp_settings)
     all_stats = await job.scan_all_countries(tmp_path)
     assert all_stats == []
+
+
+@pytest.mark.asyncio
+async def test_scan_country_skips_recently_scanned_urls(temp_settings, sample_toon):
+    """URLs scanned within the window are skipped; failed and old ones are not."""
+    job = _make_job(temp_settings)
+    urls = job._extract_urls_from_toon(job._load_toon_file(sample_toon))
+    recent = _make_result(urls[0])
+    recent.scanned_at = datetime.now(timezone.utc).isoformat()
+    old = _make_result(urls[1])
+    old.scanned_at = (datetime.now(timezone.utc) - timedelta(days=8)).isoformat()
+    job._save_results([recent, old], "TEST", "earlier-scan")
+    job.scanner.scan_urls_batch = AsyncMock(return_value={})
+
+    stats = await job.scan_country("TEST", sample_toon, skip_recently_scanned_days=7)
+    assert job.scanner.scan_urls_batch.call_args.args[0] == urls[1:]
+    assert stats["urls_skipped_recently_scanned"] == 1
+
+    await job.scan_country("TEST", sample_toon)
+    assert job.scanner.scan_urls_batch.call_args.args[0] == urls
+
+
+@pytest.mark.asyncio
+async def test_scan_all_countries_passes_skip_window(temp_settings, toon_seeds_dir):
+    """The skip window reaches every seed."""
+    job = _make_job(temp_settings)
+    job.scan_country = AsyncMock(return_value={"country_code": "TEST"})
+    await job.scan_all_countries(toon_seeds_dir, skip_recently_scanned_days=7)
+    assert job.scan_country.await_count > 0
+    for call in job.scan_country.await_args_list:
+        assert call.kwargs["skip_recently_scanned_days"] == 7

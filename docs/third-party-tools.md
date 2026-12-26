@@ -148,14 +148,14 @@ python3 -m src.cli.scan_third_party_js --all --max-runtime 110 --rate-limit 1.0
 ## GitHub Actions
 
 The **Scan Third-Party JavaScript** workflow
-(`.github/workflows/scan-third-party-js.yml`) runs automatically every 6 hours
+(`.github/workflows/scan-third-party-js.yml`) runs automatically once a day
 and can also be triggered manually from the Actions tab.
 
 Artifacts uploaded after each run:
 
 | Artifact | Contents |
 |---|---|
-| `3pjs-scan-<run_number>` | `data/metadata.db`, scan output log, annotated `*_3pjs.toon` files |
+| `3pjs-scan-<run_number>` | Scan output log, annotated `*_3pjs.toon` files |
 | `validation-metadata` | `data/metadata.db` shared with the other scanners |
 
 ---

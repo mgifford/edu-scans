@@ -1,14 +1,11 @@
 name: URL Validation - Batched
 
 on:
-  # Run every 12 hours — URL validation is the LOWEST-priority background task.
-  # Social media scans (every 2 hours) simultaneously confirm reachability AND
-  # collect social-link data, making a separate URL-only pass unnecessary for
-  # recently-scanned pages.  Scheduled at 01:00 and 13:00 UTC to sit between
-  # social media scan runs (0/2/4/…/22 hour marks), reducing queueing in the
-  # shared concurrency group.
+  # Once a day.  This is the lowest-priority task: URLs that another scan has
+  # confirmed reachable in the last 30 days are skipped.
+  # All schedules are listed in docs/scan-database.md.
   schedule:
-    - cron: '0 1,13 * * *'
+    - cron: '20 18 * * *'
   
   # Allow manual trigger
   workflow_dispatch:
@@ -39,12 +36,10 @@ on:
         default: '30'
         type: string
 
-# Validation is the lowest-priority background task. Keep validation workflows
-# serialized with each other, but do not let them block the richer scan
-# workflows that also refresh reachability data and power GitHub Pages reports.
-# A queued run will replace any pending one, keeping at most one waiting.
+# Only one workflow at a time may use the shared scan database, because each
+# run replaces the whole file when it saves.  See docs/scan-database.md.
 concurrency:
-  group: validation-background
+  group: metadata-db
   cancel-in-progress: false
 
 env:
@@ -80,35 +75,17 @@ jobs:
         run: |
           uv pip install --system -r requirements.txt
 
-      - name: Find latest metadata artifact run ID
-        id: find-metadata
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          RUN_ID=$(gh api --paginate "/repos/${{ github.repository }}/actions/artifacts?per_page=100&name=validation-metadata" \
-            --jq '.artifacts[] | select(.expired == false) | "\(.created_at) \(.workflow_run.id)"' \
-            2>/dev/null | sort -rk1 | head -1 | awk '{print $2}' || echo "")
-          echo "run_id=${RUN_ID}" >> $GITHUB_OUTPUT
-          if [ -n "$RUN_ID" ]; then
-            echo "Found validation-metadata artifact from run $RUN_ID"
-          else
-            echo "No validation-metadata artifact found — will start with fresh database"
-          fi
-
-      - name: Download previous metadata DB (if exists)
-        if: steps.find-metadata.outputs.run_id != ''
-        continue-on-error: true
-        uses: actions/download-artifact@v4
+      - name: Restore scan database
+        id: metadata
+        uses: ./.github/actions/restore-metadata
         with:
-          name: validation-metadata
-          path: data/
-          run-id: ${{ steps.find-metadata.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
-      
+
       - name: Run batch validation
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -o pipefail
           # Set default values for scheduled runs
           BATCH_SIZE="${{ github.event.inputs.batch_size || '4' }}"
           RATE_LIMIT="${{ github.event.inputs.rate_limit || '2.0' }}"
@@ -142,16 +119,10 @@ jobs:
           python3 -m src.cli.generate_validation_report \
             --output validation-report.md
       
-      - name: Upload artifacts
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: validation-metadata
-          path: |
-            data/metadata.db
-          retention-days: 90
-          overwrite: true
-      
+      - name: Save scan database
+        if: always() && steps.metadata.outcome == 'success'
+        uses: ./.github/actions/save-metadata
+
       - name: Upload batch report
         if: always()
         uses: actions/upload-artifact@v4
