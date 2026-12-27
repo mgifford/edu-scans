@@ -15,7 +15,6 @@ This file tracks the project software bill of materials (SBOM) at the direct-dep
 | Package | Version spec | Purpose | License review status |
 |---|---:|---|---|
 | PyYAML | >=6.0.1 | YAML parsing | Pending verification |
-| fastapi | 0.115.6 | API framework | Pending verification |
 | httpx | 0.28.1 | Async HTTP client for URL validation | Pending verification |
 | pydantic | 2.10.5 | Data validation/models | Pending verification |
 | pydantic-settings | 2.7.1 | Settings management | Pending verification |
@@ -53,6 +52,7 @@ Use this log whenever dependency versions, dependency sets, or license decisions
 
 | Date (UTC) | Changed files | Version changes summary | License review summary | Reviewer |
 |---|---|---|---|---|
+| 2026-12-27 | `requirements.txt`, `AGENTS.md`, `SBOM.md` | Removed unused `fastapi==0.115.6`, which pulled in `starlette` 0.41.3 with known advisories | Not applicable (removal) | Pending human review |
 | 2026-05-30 | `requirements.txt`, `src/services/tech_detector.py`, `SBOM.md` | Replaced `python-Wappalyzer==0.3.1` (stale, 2020) + `setuptools` workaround with `webtech==1.3.4`; fingerprints now sourced from enthec/webappanalyzer (active, 7500+ techs) | MIT (webtech); fingerprint data MIT (enthec) | Copilot Task Agent |
 | 2026-05-23 | `requirements.txt`, `package.json`, `AGENTS.md`, `SBOM.md` | Initial SBOM baseline captured from manifests | Initial status set to Pending verification | Copilot Task Agent |
 

@@ -27,7 +27,7 @@ data/
   toon-seeds/           TOON seed files for educational institutions (*.toon JSON)
 docs/                   User-facing documentation (markdown)
 src/
-  api/                  FastAPI application (if/when served)
+  api/                  Placeholder for a future API (no code or framework yet)
   cli/                  Command-line entry points
   jobs/                 Background job logic (URL validation scanner)
   lib/                  Shared utilities (settings, filename/domain helpers, …)
@@ -46,7 +46,6 @@ requirements.txt        Python dependencies
 ## Technology Stack
 
 - **Python 3.12** — primary language
-- **FastAPI** — API layer (optional serving)
 - **HTTPX** — async HTTP client for URL validation
 - **Pydantic** — data validation and settings management
 - **APScheduler** — background job scheduling
