@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import sqlite3
+import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -127,3 +129,43 @@ def test_repair_never_overwrites_a_file(tmp_path: Path) -> None:
     database = _database(tmp_path / "metadata.db", rows=1)
     with pytest.raises(FileExistsError):
         metadata_db.repair(database, database)
+
+
+def test_snapshot_is_healthy_while_a_scan_is_still_writing(tmp_path: Path) -> None:
+    """A cancelled scan can keep writing while the database is being saved."""
+    database = _database(tmp_path / "metadata.db")
+    script = (
+        "import itertools, sqlite3, sys\n"
+        "conn = sqlite3.connect(sys.argv[1], timeout=30)\n"
+        "for i in itertools.count():\n"
+        f"    conn.execute('INSERT INTO {TABLE} (url, country_code, scan_id, scanned_at)'\n"
+        "                 ' VALUES (?, ?, ?, ?)', (f'https://new.example/{i}', 'X', 's', 't'))\n"
+        "    conn.commit()\n"
+        "    if i == 0:\n"
+        "        print('writing', flush=True)\n"
+    )
+    with subprocess.Popen(
+        [sys.executable, "-c", script, str(database)], stdout=subprocess.PIPE
+    ) as writer:
+        try:
+            assert writer.stdout.readline()
+            for number in range(5):
+                copy = tmp_path / f"copy{number}" / "metadata.db"
+                metadata_db.snapshot(database, copy)
+                assert metadata_db.find_problems(copy) == []
+            assert writer.poll() is None
+        finally:
+            writer.kill()
+
+    conn = sqlite3.connect(copy)
+    assert conn.execute(f"SELECT count(*) FROM {TABLE}").fetchone()[0] > 3000
+    conn.close()
+
+
+def test_snapshot_fails_clearly(tmp_path: Path) -> None:
+    """A missing or unreadable database must stop the save."""
+    copy = tmp_path / "copy.db"
+    assert metadata_db.main(["snapshot", str(tmp_path / "missing.db"), str(copy)]) == 1
+    assert not copy.exists()
+    (tmp_path / "text.db").write_text("not a database" * 100)
+    assert metadata_db.main(["snapshot", str(tmp_path / "text.db"), str(copy)]) == 1

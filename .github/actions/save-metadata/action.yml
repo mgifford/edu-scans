@@ -1,6 +1,6 @@
 name: Save scan database
 description: >
-  Check the scan database and upload it as the validation-metadata artifact.
+  Check a copy of the scan database and upload it as the validation-metadata artifact.
   Nothing is uploaded if it is damaged or has not changed since it was restored.
 
 runs:
@@ -10,8 +10,12 @@ runs:
       id: check
       shell: bash
       run: |
-        # The check also completes any write that was interrupted by a timeout.
-        if ! python3 scripts/metadata_db.py check data/metadata.db; then
+        # A cancelled scan can still be writing to the database.  Check and upload
+        # a separate copy, so that it cannot change between the two steps.
+        COPY="$RUNNER_TEMP/metadata-copy/metadata.db"
+        rm -rf "$RUNNER_TEMP/metadata-copy"
+        if ! python3 scripts/metadata_db.py snapshot data/metadata.db "$COPY" \
+            || ! python3 scripts/metadata_db.py check "$COPY"; then
           echo "::error::The scan database is damaged, so it was not saved. The previous copy is still in use."
           exit 1
         fi
@@ -28,7 +32,7 @@ runs:
       uses: actions/upload-artifact@v4
       with:
         name: validation-metadata
-        path: data/metadata.db
+        path: ${{ runner.temp }}/metadata-copy/metadata.db
         retention-days: 90
         overwrite: true
         if-no-files-found: error

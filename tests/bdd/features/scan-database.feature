@@ -12,3 +12,9 @@ Feature: Scan database safety contracts
     Given the documentation file "docs/scan-database.md"
     Then it should include "Restoring or repairing the database"
     And the repository file ".github/workflows/restore-metadata.yml" should exist
+
+  @data_003 @workflow
+  Scenario: [DATA-003] The database is saved from a separate, checked copy
+    Given the documentation file "docs/scan-database.md"
+    Then it should include "uploads a separate, checked copy"
+    And the repository file ".github/actions/save-metadata/action.yml" should include "metadata_db.py snapshot"

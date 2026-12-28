@@ -34,6 +34,11 @@ Then("the repository file {string} should exist", function (relativePath) {
   assert.ok(fs.existsSync(absolutePath), `Expected file to exist: ${absolutePath}`);
 });
 
+Then("the repository file {string} should include {string}", function (relativePath, expectedText) {
+  const contents = fs.readFileSync(path.resolve(process.cwd(), relativePath), "utf-8");
+  assert.ok(contents.includes(expectedText), `Expected ${relativePath} to include: ${expectedText}`);
+});
+
 Then("every workflow that uses {string} should include {string}", function (used, expectedText) {
   const directory = path.resolve(process.cwd(), ".github/workflows");
   const workflows = fs
