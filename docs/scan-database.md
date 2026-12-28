@@ -16,8 +16,9 @@ Every workflow that uses the database must:
 1. use the `metadata-db` concurrency group, so only one of them runs at a time
 2. use `.github/actions/restore-metadata`, which stops the run if the database
    cannot be found or is damaged, and never starts from an empty one
-3. use `.github/actions/save-metadata`, which does not upload a damaged or
-   unchanged database
+3. use `.github/actions/save-metadata`, which uploads a separate, checked copy,
+   so a cancelled scan that is still writing cannot damage it, and does not
+   upload a damaged or unchanged database
 
 The report workflow only reads the database, so it needs only the second rule.
 

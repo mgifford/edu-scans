@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import subprocess
+import sys
+import time as time_mod
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -209,13 +212,12 @@ async def test_scan_urls_batch_on_result_callback():
 @pytest.mark.asyncio
 async def test_scan_urls_batch_stops_early_when_budget_exhausted():
     """Scanning should stop when the time budget is nearly used up."""
-    import time as time_mod
-
     scanner = LighthouseScanner()
     urls = ["https://gov1.example/", "https://gov2.example/", "https://gov3.example/"]
     raw = _make_lighthouse_json()
 
-    # Simulate budget almost exhausted (30 s left of 10000 s, safety buffer = 60 s)
+    # Simulate budget almost exhausted: 9970 s elapsed of 10000 s budget.
+    # safety_buffer=60 s → threshold=9940 s, already exceeded → no tasks run.
     elapsed_start = time_mod.monotonic() - 9970
 
     with patch.object(scanner, "_run_lighthouse", return_value=raw):
@@ -227,6 +229,44 @@ async def test_scan_urls_batch_stops_early_when_budget_exhausted():
         )
 
     assert len(results) == 0
+
+
+@pytest.mark.asyncio
+async def test_scan_urls_batch_queued_tasks_bail_when_budget_expires():
+    """Tasks queued behind the semaphore should not scan after budget expires.
+
+    With high submission rates and low concurrency, many tasks can be queued
+    waiting for the semaphore long after the budget has expired.  The fix adds
+    a pre-semaphore budget check so those tasks drain immediately instead of
+    waiting for a semaphore slot and then running Lighthouse.
+    """
+    scanner = LighthouseScanner()
+    # Use concurrency=1 so URLs 2-5 queue while URL 1 holds the semaphore.
+    urls = [f"https://gov{i}.example/" for i in range(5)]
+
+    scanned_urls: list[str] = []
+    # 9970 s already elapsed of a 10000 s budget; safety_buffer=60 s means the
+    # threshold (9940 s) is already exceeded — all tasks should bail out.
+    budget_seconds = 10_000.0
+    elapsed_start = time_mod.monotonic() - (budget_seconds - 30)
+
+    async def _mock_scan_url(url: str) -> LighthouseScanResult:
+        scanned_urls.append(url)
+        await asyncio.sleep(0)  # yield so queued tasks can check budget
+        return LighthouseScanResult(url=url, scanned_at="2026-01-01T00:00:00+00:00")
+
+    with patch.object(scanner, "scan_url", side_effect=_mock_scan_url):
+        results = await scanner.scan_urls_batch(
+            urls,
+            rate_limit_per_second=0,
+            max_runtime_seconds=budget_seconds,
+            start_time=elapsed_start,
+            concurrency=1,
+        )
+
+    # Budget is exhausted before tasks can acquire the semaphore; nothing runs.
+    assert len(results) == 0
+    assert scanned_urls == []
 
 
 @pytest.mark.asyncio
@@ -249,8 +289,6 @@ async def test_scan_urls_batch_no_max_runtime_scans_all():
 @pytest.mark.asyncio
 async def test_scan_urls_batch_cancels_pending_tasks_on_timeout():
     """Tasks submitted before a time-budget break are cancelled, not left running."""
-    import time as time_mod
-
     scanner = LighthouseScanner()
     urls = [f"https://gov{i}.example/" for i in range(10)]
     raw = _make_lighthouse_json()
@@ -278,27 +316,89 @@ async def test_scan_urls_batch_cancels_pending_tasks_on_timeout():
 def test_build_command_includes_url():
     """The built command must include the target URL."""
     scanner = LighthouseScanner()
-    cmd = scanner._build_command("https://example.gov/")
+    cmd = scanner._build_command("https://example.gov/", "/tmp/out.json")
     assert any(arg == "https://example.gov/" for arg in cmd)
 
 
 def test_build_command_json_output():
-    """The built command must request JSON output to stdout."""
+    """The built command must request JSON output to a file path."""
     scanner = LighthouseScanner()
-    cmd = scanner._build_command("https://example.gov/")
+    cmd = scanner._build_command("https://example.gov/", "/tmp/out.json")
     assert "--output=json" in cmd
-    assert "--output-path=stdout" in cmd
+    assert "--output-path=/tmp/out.json" in cmd
+    # stdout is no longer used — output goes to a temp file to avoid the
+    # 64 KB Linux pipe-buffer limit that caused JSON truncation errors.
+    assert "--output-path=stdout" not in cmd
 
 
 def test_build_command_extra_args():
     """Extra args passed to the constructor should appear in the command."""
     scanner = LighthouseScanner(extra_args=["--only-categories=accessibility"])
-    cmd = scanner._build_command("https://example.gov/")
+    cmd = scanner._build_command("https://example.gov/", "/tmp/out.json")
     assert "--only-categories=accessibility" in cmd
 
 
 def test_build_command_custom_chrome_flags():
     """Custom chrome-flags should be forwarded to the command."""
     scanner = LighthouseScanner(chrome_flags="--headless --disable-gpu")
-    cmd = scanner._build_command("https://example.gov/")
+    cmd = scanner._build_command("https://example.gov/", "/tmp/out.json")
     assert any("--headless --disable-gpu" in arg for arg in cmd)
+
+
+# ---------------------------------------------------------------------------
+# LighthouseScanner._run_command
+# ---------------------------------------------------------------------------
+
+def test_run_command_lets_a_timed_out_process_clean_up(tmp_path):
+    """A timeout must send SIGTERM, so that Lighthouse can close Chrome."""
+    marker = tmp_path / "cleaned-up"
+    script = (
+        "import pathlib, signal, sys, time\n"
+        "def stop(*_):\n"
+        f"    pathlib.Path({str(marker)!r}).touch()\n"
+        "    sys.exit(143)\n"
+        "signal.signal(signal.SIGTERM, stop)\n"
+        "time.sleep(60)\n"
+    )
+    scanner = LighthouseScanner(timeout_seconds=2)
+
+    with pytest.raises(subprocess.TimeoutExpired):
+        scanner._run_command([sys.executable, "-c", script])
+
+    assert marker.exists()
+
+
+def test_run_command_kills_a_process_that_ignores_the_request():
+    """A process that ignores SIGTERM must not block the scan."""
+    script = (
+        "import signal, time\n"
+        "signal.signal(signal.SIGTERM, signal.SIG_IGN)\n"
+        "time.sleep(60)\n"
+    )
+    scanner = LighthouseScanner(timeout_seconds=2)
+    started = time_mod.monotonic()
+
+    with patch("src.services.lighthouse_scanner.STOP_GRACE_SECONDS", 1):
+        with pytest.raises(subprocess.TimeoutExpired):
+            scanner._run_command([sys.executable, "-c", script])
+
+    assert time_mod.monotonic() - started < 30
+
+
+@pytest.mark.asyncio
+async def test_scan_urls_batch_stops_queued_urls_during_the_run():
+    """URLs still queued when the time budget runs out must not be scanned."""
+    scanner = LighthouseScanner()
+    urls = [f"https://site{i}.example/" for i in range(50)]
+
+    async def _mock_scan_url(url: str) -> LighthouseScanResult:
+        await asyncio.sleep(0.2)
+        return LighthouseScanResult(url=url, scanned_at="2026-01-01T00:00:00+00:00")
+
+    # The scanner keeps a 60 s safety buffer, so this leaves about 1 s to scan.
+    with patch.object(scanner, "scan_url", side_effect=_mock_scan_url):
+        results = await scanner.scan_urls_batch(
+            urls, rate_limit_per_second=0, max_runtime_seconds=61, concurrency=1
+        )
+
+    assert 0 < len(results) < 20

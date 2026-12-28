@@ -10,6 +10,7 @@ Usage::
     gh api "repos/OWNER/REPO/actions/artifacts?name=validation-metadata&per_page=100" \\
         | python3 scripts/metadata_db.py latest --branch main
     python3 scripts/metadata_db.py check data/metadata.db
+    python3 scripts/metadata_db.py snapshot data/metadata.db copy/metadata.db
     python3 scripts/metadata_db.py repair damaged.db data/metadata.db
 """
 
@@ -74,6 +75,26 @@ def find_problems(db_path: Path) -> list[str]:
     if not tables:
         problems.append(f"{db_path} contains no tables")
     return problems
+
+
+def snapshot(source_path: Path, target_path: Path) -> None:
+    """Copy a database that another process may still be writing to.
+
+    A cancelled scan can keep running for a while.  SQLite's backup copies the
+    database as it was at one moment, which a plain file copy or upload does not.
+    """
+    if not source_path.is_file():
+        raise FileNotFoundError(f"{source_path} does not exist")
+    if target_path.exists():
+        raise FileExistsError(f"{target_path} already exists")
+    target_path.parent.mkdir(parents=True, exist_ok=True)
+    source = sqlite3.connect(source_path)
+    target = sqlite3.connect(target_path)
+    try:
+        source.backup(target)
+    finally:
+        target.close()
+        source.close()
 
 
 class _TableCopy:
@@ -211,6 +232,9 @@ def main(argv: list[str] | None = None) -> int:
     latest.add_argument("--branch", required=True)
     check = commands.add_parser("check", help="fail if the database is damaged")
     check.add_argument("database", type=Path)
+    copy = commands.add_parser("snapshot", help="copy a database that may be in use")
+    copy.add_argument("source", type=Path)
+    copy.add_argument("target", type=Path)
     fix = commands.add_parser("repair", help="rebuild a damaged database")
     fix.add_argument("source", type=Path)
     fix.add_argument("target", type=Path)
@@ -220,6 +244,14 @@ def main(argv: list[str] | None = None) -> int:
         run_id = latest_run_id(json.load(sys.stdin), args.branch)
         if run_id is not None:
             print(run_id)
+        return 0
+
+    if args.command == "snapshot":
+        try:
+            snapshot(args.source, args.target)
+        except (OSError, sqlite3.DatabaseError) as exc:
+            print(f"Database problem: {exc}", file=sys.stderr)
+            return 1
         return 0
 
     if args.command == "check":
