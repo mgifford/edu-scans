@@ -52,6 +52,7 @@ Use this log whenever dependency versions, dependency sets, or license decisions
 
 | Date (UTC) | Changed files | Version changes summary | License review summary | Reviewer |
 |---|---|---|---|---|
+| 2026-12-28 | `.github/workflows/bdd-quality.yml`, `SBOM.md` | BDD check moved from Node.js 20 to 24 and `actions/setup-node` v4 to v6, matching the other workflows; needed by `@cucumber/cucumber` 13 | Not applicable (CI runtime) | Pending human review |
 | 2026-12-27 | `requirements.txt`, `AGENTS.md`, `SBOM.md` | Removed unused `fastapi==0.115.6`, which pulled in `starlette` 0.41.3 with known advisories | Not applicable (removal) | Pending human review |
 | 2026-05-30 | `requirements.txt`, `src/services/tech_detector.py`, `SBOM.md` | Replaced `python-Wappalyzer==0.3.1` (stale, 2020) + `setuptools` workaround with `webtech==1.3.4`; fingerprints now sourced from enthec/webappanalyzer (active, 7500+ techs) | MIT (webtech); fingerprint data MIT (enthec) | Copilot Task Agent |
 | 2026-05-23 | `requirements.txt`, `package.json`, `AGENTS.md`, `SBOM.md` | Initial SBOM baseline captured from manifests | Initial status set to Pending verification | Copilot Task Agent |
