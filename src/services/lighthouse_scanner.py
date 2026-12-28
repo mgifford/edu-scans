@@ -15,11 +15,16 @@ from __future__ import annotations
 import asyncio
 import json
 import subprocess
+import tempfile
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Dict, List, Optional, Sequence
+
+# How long a timed-out Lighthouse process gets to close Chrome before it is killed.
+STOP_GRACE_SECONDS = 10
 
 
 @dataclass(slots=True)
@@ -143,40 +148,89 @@ class LighthouseScanner:
     # Internal helpers
     # ------------------------------------------------------------------
 
-    def _build_command(self, url: str) -> List[str]:
-        """Return the subprocess command list for scanning *url*."""
+    def _build_command(self, url: str, output_path: str) -> List[str]:
+        """Return the subprocess command list for scanning *url*.
+
+        Args:
+            url: The URL to audit.
+            output_path: Filesystem path where Lighthouse should write its
+                JSON report.  Using a file rather than ``stdout`` avoids
+                Linux pipe-buffer overflow (64 KB) that truncates large
+                Lighthouse reports and causes spurious JSON-parse errors.
+        """
         cmd = [
             self.lighthouse_path,
             url,
             "--output=json",
-            "--output-path=stdout",
+            f"--output-path={output_path}",
             "--quiet",
             f"--chrome-flags={self.chrome_flags}",
         ]
         cmd.extend(self.extra_args)
         return cmd
 
+    def _run_command(self, cmd: List[str]) -> "subprocess.CompletedProcess[str]":
+        """Run a command, and ask it to stop if it exceeds *timeout_seconds*.
+
+        Lighthouse starts Chrome in its own process group and closes it when it
+        receives SIGTERM.  ``subprocess.run`` sends SIGKILL instead, which leaves
+        Chrome running, so every audit that timed out used up more memory.
+
+        Raises:
+            subprocess.TimeoutExpired: When the process exceeds *timeout_seconds*.
+        """
+        with subprocess.Popen(
+            cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True
+        ) as process:
+            try:
+                stdout, stderr = process.communicate(timeout=self.timeout_seconds)
+            except subprocess.TimeoutExpired:
+                process.terminate()
+                try:
+                    process.communicate(timeout=STOP_GRACE_SECONDS)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                raise
+        return subprocess.CompletedProcess(cmd, process.returncode, stdout, stderr)
+
     def _run_lighthouse(self, url: str) -> str:
-        """Run Lighthouse synchronously and return stdout.
+        """Run Lighthouse synchronously and return the JSON report as a string.
+
+        Lighthouse output is written to a temporary file to avoid the 64 KB
+        Linux pipe-buffer limit that truncates large JSON reports when
+        ``--output-path=stdout`` is used.
 
         Raises:
             subprocess.TimeoutExpired: When the process exceeds *timeout_seconds*.
             subprocess.CalledProcessError: When Lighthouse exits non-zero.
             FileNotFoundError: When the ``lighthouse`` binary is not found.
         """
-        cmd = self._build_command(url)
-        result = subprocess.run(
-            cmd,
-            capture_output=True,
-            text=True,
-            timeout=self.timeout_seconds,
-            check=False,
-        )
-        if result.returncode != 0 and not result.stdout.strip():
-            raise subprocess.CalledProcessError(
-                result.returncode, cmd, result.stdout, result.stderr
-            )
-        return result.stdout
+        with tempfile.NamedTemporaryFile(
+            suffix=".json", delete=False
+        ) as tmp_file:
+            tmp_path = tmp_file.name
+
+        try:
+            cmd = self._build_command(url, tmp_path)
+            result = self._run_command(cmd)
+            output_file = Path(tmp_path)
+            if result.returncode != 0 and (
+                not output_file.exists() or output_file.stat().st_size == 0
+            ):
+                raise subprocess.CalledProcessError(
+                    result.returncode, cmd, result.stdout, result.stderr
+                )
+            if not output_file.exists() or output_file.stat().st_size == 0:
+                raise subprocess.CalledProcessError(
+                    result.returncode, cmd, result.stdout,
+                    "Lighthouse exited successfully but produced no output file",
+                )
+            return output_file.read_text(encoding="utf-8")
+        finally:
+            try:
+                Path(tmp_path).unlink(missing_ok=True)
+            except OSError:
+                pass
 
     # ------------------------------------------------------------------
     # Public API
@@ -298,7 +352,21 @@ class LighthouseScanner:
 
         async def _scan_one_url(idx: int, url: str) -> None:
             """Scan a single URL, respecting the concurrency semaphore."""
+            # Fast bail-out if the budget is already exhausted before we even
+            # reach the semaphore.  This drains the task queue quickly when
+            # tasks are submitted faster than they can be consumed (common when
+            # rate_limit >> concurrency / avg_task_duration).
+            if max_runtime_seconds is not None:
+                if time.monotonic() - _start >= max_runtime_seconds - _safety_buffer:
+                    return
+
             async with semaphore:
+                # Re-check after acquiring the semaphore; we may have waited
+                # long enough for the budget to expire.
+                if max_runtime_seconds is not None:
+                    if time.monotonic() - _start >= max_runtime_seconds - _safety_buffer:
+                        return
+
                 print(f"  [{idx}/{total}] Scanning: {url}")
                 result = await self.scan_url(url)
                 results[url] = result
@@ -322,7 +390,6 @@ class LighthouseScanner:
                     print(f"      ✓ perf={perf} a11y={a11y}")
 
         tasks: List[asyncio.Task] = []
-        stopped_early = False
         for idx, url in enumerate(urls, 1):
             if max_runtime_seconds is not None:
                 elapsed = time.monotonic() - _start
@@ -334,7 +401,6 @@ class LighthouseScanner:
                         f"{remaining / 60:.1f}m remaining) "
                         f"— stopping after submitting {len(tasks)}/{total} URLs"
                     )
-                    stopped_early = True
                     break
 
             tasks.append(asyncio.create_task(_scan_one_url(idx, url)))
@@ -343,29 +409,9 @@ class LighthouseScanner:
                 await asyncio.sleep(delay)
 
         if tasks:
-            if stopped_early and max_runtime_seconds is not None:
-                # Give in-flight tasks the remainder of the budget, then cancel
-                # any that are still waiting for the semaphore (not yet scanning).
-                elapsed = time.monotonic() - _start
-                wait_budget = max(0.0, max_runtime_seconds - elapsed - _safety_buffer)
-                done, pending = await asyncio.wait(tasks, timeout=wait_budget)
-                for task in pending:
-                    task.cancel()
-                    try:
-                        await task
-                    except asyncio.CancelledError:
-                        pass
-                    except Exception as exc:  # noqa: BLE001
-                        print(f"      ✗ Unexpected error in cancelled task: {exc}")
-                # Surface any unexpected exceptions from completed tasks.
-                for task in done:
-                    exc = task.exception()
-                    if exc is not None:
-                        print(f"      ✗ Unexpected task error: {exc}")
-            else:
-                task_results = await asyncio.gather(*tasks, return_exceptions=True)
-                for task_result in task_results:
-                    if isinstance(task_result, BaseException):
-                        print(f"      ✗ Unexpected task error: {task_result}")
+            task_results = await asyncio.gather(*tasks, return_exceptions=True)
+            for task_result in task_results:
+                if isinstance(task_result, BaseException):
+                    print(f"      ✗ Unexpected task error: {task_result}")
 
         return results

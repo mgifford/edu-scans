@@ -90,3 +90,11 @@ def test_issue_trigger_covers_every_prefix() -> None:
     for config in TRIGGER_CONFIGS:
         assert f"startsWith(github.event.issue.title, '{config.prefix}')" in condition
     assert condition.count("startsWith(") == len(TRIGGER_CONFIGS)
+
+
+def test_save_uploads_the_checked_copy() -> None:
+    """The live file must not be uploaded, because a cancelled scan may be using it."""
+    steps = _load(Path(SAVE) / "action.yml")["runs"]["steps"]
+    assert 'snapshot data/metadata.db "$COPY"' in steps[0]["run"]
+    assert 'check "$COPY"' in steps[0]["run"]
+    assert steps[1]["with"]["path"] == "${{ runner.temp }}/metadata-copy/metadata.db"
