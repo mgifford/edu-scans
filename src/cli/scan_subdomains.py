@@ -5,6 +5,10 @@ prefixes loaded from a YAML patterns file, validates the candidates, and
 writes an updated TOON file (suffixed ``_subdomains.toon``) that contains
 newly-discovered page entries without any duplicates.
 
+If the output file already exists, its subdomains are kept until their apex
+domain is probed again, and the domains probed longest ago go first.  A run with
+a time limit therefore continues where the last one stopped.
+
 Usage examples::
 
     # Scan all apex domains in usa-edu-master.toon
@@ -132,6 +136,17 @@ def _build_parser() -> argparse.ArgumentParser:
         ),
     )
     parser.add_argument(
+        "--max-runtime",
+        type=int,
+        default=0,
+        metavar="MINUTES",
+        dest="max_runtime",
+        help=(
+            "Stop after this many minutes and save (default: 0, no limit).  "
+            "The next run continues with the domains probed longest ago."
+        ),
+    )
+    parser.add_argument(
         "--timeout",
         type=int,
         default=15,
@@ -172,6 +187,7 @@ async def _run(args: argparse.Namespace) -> int:
     # ------------------------------------------------------------------ #
     try:
         toon_data = load_toon(toon_path)
+        previous = load_toon(output_path) if output_path.exists() else None
     except FileNotFoundError as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
@@ -228,6 +244,8 @@ async def _run(args: argparse.Namespace) -> int:
         start_offset=args.offset,
         concurrency_limit=args.concurrency,
         on_progress=_on_progress,
+        previous=previous,
+        max_runtime_seconds=args.max_runtime * 60 if args.max_runtime else None,
     )
 
     # ------------------------------------------------------------------ #
@@ -243,16 +261,18 @@ async def _run(args: argparse.Namespace) -> int:
     print("=" * 70)
     w = 22
     print(f"{'Apex domains scanned':<{w}}: {stats.domains_scanned}")
+    print(f"{'Left for the next run':<{w}}: {stats.domains_remaining}")
     print(f"{'Candidates probed':<{w}}: {stats.candidates_probed}")
     print(f"{'Valid subdomains found':<{w}}: {stats.valid_found}")
+    print(f"{'  not known before':<{w}}: {len(stats.new_urls)}")
     print(f"{'  of which redirected':<{w}}: {stats.redirected}")
     print(f"{'Output written to':<{w}}: {output_path}")
 
-    if stats.valid_found:
+
+    if stats.new_urls:
         print("\nDiscovered subdomains:")
-        for result in stats.results:
-            redirect_note = f" → {result.redirected_to}" if result.redirected_to else ""
-            print(f"  {result.url}{redirect_note}")
+        for url in stats.new_urls:
+            print(f"  {url}")
 
     return 0
 

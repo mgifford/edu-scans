@@ -70,6 +70,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 
 ### SUB — Subdomain scanning
 - **SUB-US-001:** As a maintainer, I need subdomain scanning represented in project behavior and workflows.
+- **SUB-US-002:** As a maintainer, I need each subdomain scan to stop in time and continue where the last one stopped, so every institution is covered and earlier finds are kept.
 
 ### REP — Reporting
 - **REP-US-001:** As a reader, I need scan progress and domain/report pages published clearly.
@@ -88,7 +89,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 | SOC | SOC-US-001 | `tests/bdd/features/social-media-scan.feature` | SOC-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | TECH | TECH-US-001, TECH-US-002 | `tests/bdd/features/technology-scan.feature` | TECH-001, TECH-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | TPJS | TPJS-US-001, TPJS-US-002 | `tests/bdd/features/third-party-js-scan.feature` | TPJS-001, TPJS-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
-| SUB | SUB-US-001 | `tests/bdd/features/subdomains-scan.feature` | SUB-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| SUB | SUB-US-001, SUB-US-002 | `tests/bdd/features/subdomains-scan.feature` | SUB-001, SUB-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | REP | REP-US-001, REP-US-002 | `tests/bdd/features/reporting.feature` | REP-001, REP-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 
 ## Governance

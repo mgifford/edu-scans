@@ -5,6 +5,9 @@ name: Scan Common Subdomains
 # are added to the output TOON file; redirects are tracked; duplicates are
 # skipped automatically.
 #
+# Each run stops after 105 minutes and the next one continues with the domains
+# probed longest ago, so all institutions are covered over a few runs.
+#
 # Runs weekly (Sunday 03:00 UTC) so the subdomain inventory stays fresh
 # without hammering institution servers too frequently.
 
@@ -98,11 +101,13 @@ jobs:
 
       - name: Run subdomain scan
         run: |
+          set -o pipefail
           CMD="python3 -m src.cli.scan_subdomains \
             --toon '${{ steps.inputs.outputs.toon }}' \
             --rate-limit '${{ steps.inputs.outputs.rate }}' \
             --timeout '${{ steps.inputs.outputs.timeout }}' \
             --concurrency '${{ steps.inputs.outputs.concurrency }}' \
+            --max-runtime 105 \
             --offset '${{ steps.inputs.outputs.offset }}'"
 
           if [ -n "${{ steps.inputs.outputs.max_domains }}" ]; then
@@ -130,6 +135,8 @@ jobs:
           if git status --short data/toon-seeds/*_subdomains.toon 2>/dev/null | grep -q .; then
             git add data/toon-seeds/*_subdomains.toon
             git commit -m "chore(subdomains): update subdomain TOON files [skip ci]"
+            # Other workflows can push to the branch while this scan runs.
+            git pull --rebase origin ${{ github.ref_name }}
             git push origin HEAD:${{ github.ref_name }}
             echo "Committed updated subdomain TOON files."
           else
@@ -167,7 +174,8 @@ jobs:
               echo "" >> "$GITHUB_STEP_SUMMARY"
               echo "| Subdomain URL |" >> "$GITHUB_STEP_SUMMARY"
               echo "|---------------|" >> "$GITHUB_STEP_SUMMARY"
-              echo "$DISCOVERED" | sed 's/^  //' | while IFS= read -r line; do
+              # GitHub rejects summaries over 1 MB.  The artifact has the full list.
+              echo "$DISCOVERED" | head -n 500 | sed 's/^  //' | while IFS= read -r line; do
                 echo "| \`$line\` |" >> "$GITHUB_STEP_SUMMARY"
               done
             else
