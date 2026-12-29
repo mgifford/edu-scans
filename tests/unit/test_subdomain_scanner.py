@@ -720,7 +720,7 @@ async def test_scan_toon_keeps_earlier_results_when_time_is_up() -> None:
     scanner = SubdomainScanner()
 
     async def _validate(urls: list[str], **_: object) -> dict[str, ValidationResult]:
-        await asyncio.sleep(0 if "c.edu" in urls[0] else 60)
+        await asyncio.sleep(0 if urlparse(urls[0]).hostname == "library.c.edu" else 60)
         return {}
 
     with patch.object(scanner._validator, "validate_urls_batch", new=_validate):
