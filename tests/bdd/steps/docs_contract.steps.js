@@ -18,6 +18,16 @@ Then("it should include {string}", function (expectedText) {
   );
 });
 
+Then("it should include {string} before {string}", function (first, second) {
+  const contents = this.currentFileContents ?? "";
+  const position = contents.indexOf(first);
+  assert.ok(position >= 0, `Expected file ${this.currentFilePath} to include: ${first}`);
+  assert.ok(
+    contents.indexOf(second) > position,
+    `Expected ${first} to come before ${second} in ${this.currentFilePath}`,
+  );
+});
+
 Then("it should include each of:", function (dataTable) {
   assert.ok(this.currentFileContents, "No file content is loaded in this scenario.");
   const values = dataTable.raw().flat().map((value) => value.trim()).filter(Boolean);

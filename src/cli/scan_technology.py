@@ -83,6 +83,7 @@ def main():
     max_runtime_seconds = args.max_runtime * 60 if args.max_runtime > 0 else None
 
     try:
+        scanner.detector.check_ready()
         if args.all:
             if max_runtime_seconds is not None:
                 print(
