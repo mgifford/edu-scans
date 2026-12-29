@@ -339,6 +339,25 @@ def test_tech_get_recently_scanned_excludes_old_results(temp_settings):
     assert "https://example.test/old" not in result
 
 
+def test_tech_failed_analysis_is_tried_again(temp_settings):
+    """Our own failures must not count as scanned; a site's errors still do."""
+    scanner = TechScanner(temp_settings)
+    now = datetime.now(timezone.utc).isoformat()
+    scanner._save_tech_results(
+        [
+            TechDetectionResult("https://example.test/ours", {}, "Analysis error: x", now),
+            TechDetectionResult("https://example.test/theirs", {}, "Timeout: x", now),
+            TechDetectionResult("https://example.test/fine", {}, None, now),
+        ],
+        "TESTLAND",
+        "t-001",
+    )
+
+    result = scanner._get_recently_scanned_urls("TESTLAND", within_days=7)
+
+    assert result == {"https://example.test/theirs", "https://example.test/fine"}
+
+
 @pytest.mark.asyncio
 async def test_tech_scan_country_skips_recently_scanned_urls(
     temp_settings, sample_toon_file

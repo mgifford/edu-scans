@@ -12,7 +12,11 @@ from uuid import uuid4
 
 from src.lib.country_utils import country_filename_to_code
 from src.lib.settings import Settings
-from src.services.tech_detector import TechDetectionResult, TechDetector
+from src.services.tech_detector import (
+    ANALYSIS_ERROR_PREFIX,
+    TechDetectionResult,
+    TechDetector,
+)
 from src.storage.schema import initialize_schema
 
 
@@ -84,7 +88,8 @@ class TechScanner:
 
         This is used to skip URLs that were recently scanned so each run can
         focus on stale or previously-unscanned pages rather than repeating
-        work done in an earlier run.
+        work done in an earlier run.  URLs are not skipped if our own analysis
+        failed, because that says nothing about the site.
 
         Args:
             country_code: Country to look up.
@@ -105,8 +110,9 @@ class TechScanner:
                 FROM url_tech_results
                 WHERE country_code = ?
                   AND scanned_at >= ?
+                  AND COALESCE(error_message, '') NOT LIKE ?
                 """,
-                (country_code, cutoff),
+                (country_code, cutoff, f"{ANALYSIS_ERROR_PREFIX}%"),
             )
             return {row[0] for row in cursor.fetchall()}
         finally:

@@ -62,6 +62,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 
 ### TECH — Technology scanning
 - **TECH-US-001:** As a stakeholder, I need technology scanning represented in published project behavior.
+- **TECH-US-002:** As an operator, I need a technology scan to stop before it starts if detection is not working, and to retry URLs whose analysis failed, so errors are not mistaken for results.
 
 ### TPJS — Third-party JavaScript scanning
 - **TPJS-US-001:** As a stakeholder, I need third-party JavaScript scanning represented in published project behavior.
@@ -85,7 +86,7 @@ Pull requests that change scanner/workflow behavior are expected to update this 
 | ACC | ACC-US-001 | `tests/bdd/features/accessibility-scan.feature` | ACC-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | LH | LH-US-001, LH-US-002 | `tests/bdd/features/lighthouse-scan.feature` | LH-001, LH-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | SOC | SOC-US-001 | `tests/bdd/features/social-media-scan.feature` | SOC-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
-| TECH | TECH-US-001 | `tests/bdd/features/technology-scan.feature` | TECH-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
+| TECH | TECH-US-001, TECH-US-002 | `tests/bdd/features/technology-scan.feature` | TECH-001, TECH-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | TPJS | TPJS-US-001, TPJS-US-002 | `tests/bdd/features/third-party-js-scan.feature` | TPJS-001, TPJS-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | SUB | SUB-US-001 | `tests/bdd/features/subdomains-scan.feature` | SUB-001 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |
 | REP | REP-US-001, REP-US-002 | `tests/bdd/features/reporting.feature` | REP-001, REP-002 | `tests/bdd/steps/docs_contract.steps.js` | Automated (Cucumber docs-contract) |

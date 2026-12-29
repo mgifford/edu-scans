@@ -3,13 +3,19 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Dict, List, Optional
 
 import httpx
+
+# Start of the error message when fingerprinting itself failed.  That is a
+# problem on our side, so the scanner tries these URLs again.
+ANALYSIS_ERROR_PREFIX = "Analysis error: "
 
 
 @dataclass(slots=True)
@@ -19,6 +25,16 @@ class TechDetectionResult:
     technologies: Dict[str, Dict]  # {tech_name: {versions: [...], categories: [...]}}
     error_message: str | None = None
     scanned_at: str | None = None
+
+
+def _create_data_home() -> None:
+    """Create the folder that webtech stores its fingerprint database in.
+
+    webtech creates only its own subfolder, when it is imported.  The parent
+    folder does not exist on GitHub's runners, so the import failed there.
+    """
+    default = Path.home() / ".local" / "share"
+    Path(os.environ.get("XDG_DATA_HOME", default)).mkdir(parents=True, exist_ok=True)
 
 
 class TechDetector:
@@ -71,6 +87,7 @@ class TechDetector:
         Returns:
             Technologies dict ``{tech_name: {versions: [...], categories: []}}``.
         """
+        _create_data_home()  # before the first webtech import
         from webtech.target import Target
         from webtech.utils import Format
 
@@ -113,6 +130,21 @@ class TechDetector:
             }
         return technologies
 
+    def check_ready(self) -> None:
+        """Raise RuntimeError if a known technology cannot be detected.
+
+        Call this before a scan.  Otherwise a missing or incomplete fingerprint
+        database would only show up as errors, or as sites without technologies.
+        """
+        result = self.detect_html(
+            "https://example.org/",
+            '<html><head><meta name="generator" content="WordPress 6.4"></head></html>',
+            {},
+        )
+        if "WordPress" not in result.technologies:
+            reason = result.error_message or "the fingerprint database is incomplete"
+            raise RuntimeError(f"Technology detection is not working: {reason}")
+
     def detect_html(
         self,
         url: str,
@@ -146,7 +178,7 @@ class TechDetector:
             return TechDetectionResult(
                 url=url,
                 technologies={},
-                error_message=f"Analysis error: {exc}",
+                error_message=f"{ANALYSIS_ERROR_PREFIX}{exc}",
                 scanned_at=scanned_at,
             )
 
