@@ -49,6 +49,16 @@ Then("the repository file {string} should include {string}", function (relativeP
   assert.ok(contents.includes(expectedText), `Expected ${relativePath} to include: ${expectedText}`);
 });
 
+Then(
+  "the workflow file {string} should stop its scan at least {int} minutes before the job limit",
+  function (relativePath, margin) {
+    const contents = fs.readFileSync(path.resolve(process.cwd(), relativePath), "utf-8");
+    const limit = Number(contents.match(/timeout-minutes: (\d+)/)?.[1]);
+    const runtime = Number(contents.match(/--max-runtime (\d+)/)?.[1]);
+    assert.ok(limit - runtime >= margin, `Expected ${runtime} to be ${margin} below ${limit}`);
+  },
+);
+
 Then("every workflow that uses {string} should include {string}", function (used, expectedText) {
   const directory = path.resolve(process.cwd(), ".github/workflows");
   const workflows = fs

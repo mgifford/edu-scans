@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 from pathlib import Path
 from unittest.mock import AsyncMock, patch
 from urllib.parse import urlparse
@@ -11,6 +12,7 @@ import yaml
 
 from src.services.subdomain_scanner import (
     SubdomainScanner,
+    SubdomainScanStats,
     _extract_apex_domains_from_toon,
     _existing_urls_for_domain,
     _make_candidate_url,
@@ -588,6 +590,153 @@ async def test_scan_toon_stats_counts_redirects() -> None:
 
     assert stats.redirected == 1
     assert stats.valid_found == 1
+
+
+@pytest.mark.asyncio
+async def test_scan_toon_records_own_url_for_redirects_with_a_query() -> None:
+    """Sign-in redirects carry one-time tokens, so they would differ every run."""
+    toon = _make_toon([_make_domain_entry("mit.edu")])
+    scanner = SubdomainScanner()
+    url = "https://portal.mit.edu/"
+    result = ValidationResult(
+        url=url,
+        is_valid=True,
+        status_code=200,
+        redirected_to="https://login.example.com/authorize?nonce=abc123",
+        validated_at="2026-01-01T00:00:00+00:00",
+    )
+
+    with patch.object(
+        scanner._validator,
+        "validate_urls_batch",
+        new=_mock_validator_results({url: result}),
+    ):
+        await scanner.scan_toon(toon, prefixes=["portal"])
+
+    assert [page["url"] for page in toon["domains"][0]["pages"]] == [url]
+    assert toon["domains"][1]["pages"][0]["url"] == url
+
+
+# ---------------------------------------------------------------------------
+# Continuing from an earlier run
+# ---------------------------------------------------------------------------
+
+
+def _found(subdomain: str, apex: str, validated_at: str) -> tuple[dict, dict]:
+    """Return the page and the domain entry stored for a discovered subdomain."""
+    page = {
+        "url": f"https://{subdomain}/",
+        "discovered_via": "subdomain-scan",
+        "validated_at": validated_at,
+    }
+    return page, {
+        "canonical_domain": subdomain,
+        "is_subdomain": True,
+        "parent_domain": apex,
+        "pages": [page],
+    }
+
+
+def _seed() -> dict:
+    return _make_toon(
+        [
+            _make_domain_entry(name, pages=[{"url": f"https://{name}/"}])
+            for name in ("a.edu", "b.edu", "c.edu")
+        ]
+    )
+
+
+def _earlier_output() -> dict:
+    """Output in which a.edu and b.edu were probed, and b.edu longest ago."""
+    toon = _seed()
+    for index, date in enumerate(("2026-01-02", "2026-01-01")):
+        apex = toon["domains"][index]["canonical_domain"]
+        page, entry = _found(f"library.{apex}", apex, f"{date}T00:00:00+00:00")
+        toon["domains"][index]["pages"].append(page)
+        toon["domains"].append(entry)
+    return toon
+
+
+def _hosts(toon: dict) -> set[str]:
+    return {entry["canonical_domain"] for entry in toon["domains"]}
+
+
+async def _scan(toon: dict, valid: set[str], **options) -> tuple[list[str], SubdomainScanStats]:
+    """Scan with only *valid* URLs responding; return the probed URLs and stats."""
+    scanner = SubdomainScanner()
+    probed: list[str] = []
+
+    async def _validate(urls: list[str], **_: object) -> dict[str, ValidationResult]:
+        probed.extend(urls)
+        return {
+            url: ValidationResult(url=url, is_valid=url in valid, status_code=200)
+            for url in urls
+        }
+
+    with patch.object(scanner._validator, "validate_urls_batch", new=_validate):
+        stats = await scanner.scan_toon(toon, prefixes=["library"], **options)
+    return probed, stats
+
+
+@pytest.mark.asyncio
+async def test_scan_toon_continues_with_domains_probed_longest_ago() -> None:
+    """Never-probed domains go first, then the oldest; the rest are kept."""
+    toon = _seed()
+
+    probed, stats = await _scan(
+        toon,
+        {"https://library.b.edu/", "https://library.c.edu/"},
+        previous=_earlier_output(),
+        max_domains=2,
+    )
+
+    assert probed == ["https://library.c.edu/", "https://library.b.edu/"]
+    assert {"library.a.edu", "library.b.edu", "library.c.edu"} <= _hosts(toon)
+    assert len(toon["domains"]) == 6
+    assert [len(entry["pages"]) for entry in toon["domains"][:3]] == [2, 2, 2]
+    assert stats.new_urls == ["https://library.c.edu/"]
+
+    # A third run continues with the one domain that was left out.
+    third = _seed()
+    probed, _ = await _scan(third, set(), previous=toon, max_domains=1)
+    assert probed == ["https://library.a.edu/"]
+
+
+@pytest.mark.asyncio
+async def test_scan_toon_removes_subdomains_that_stopped_responding() -> None:
+    """Probing a domain again replaces what was found there before."""
+    toon = _seed()
+
+    await _scan(toon, set(), previous=_earlier_output())
+
+    assert _hosts(toon) == {"a.edu", "b.edu", "c.edu"}
+    assert all(len(entry["pages"]) == 1 for entry in toon["domains"])
+
+
+@pytest.mark.asyncio
+async def test_scan_toon_keeps_earlier_results_when_time_is_up() -> None:
+    """Unfinished domains keep their results and are not marked as probed."""
+    toon = _seed()
+    scanner = SubdomainScanner()
+
+    async def _validate(urls: list[str], **_: object) -> dict[str, ValidationResult]:
+        await asyncio.sleep(0 if "c.edu" in urls[0] else 60)
+        return {}
+
+    with patch.object(scanner._validator, "validate_urls_batch", new=_validate):
+        stats = await scanner.scan_toon(
+            toon,
+            prefixes=["library"],
+            concurrency_limit=3,
+            previous=_earlier_output(),
+            max_runtime_seconds=0.5,
+        )
+
+    assert (stats.domains_scanned, stats.domains_remaining) == (1, 2)
+    assert {"library.a.edu", "library.b.edu"} <= _hosts(toon)
+    scanned_at = {e["canonical_domain"]: e.get("subdomains_scanned_at") for e in toon["domains"]}
+    assert scanned_at["a.edu"] == "2026-01-02T00:00:00+00:00"
+    assert scanned_at["c.edu"] > "2026-01-02"
 
 
 # ---------------------------------------------------------------------------

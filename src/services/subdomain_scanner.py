@@ -10,10 +10,14 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
+import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 import yaml
 
@@ -22,6 +26,12 @@ from src.services.url_validator import UrlValidator, ValidationResult
 
 # Default location for the subdomain-patterns YAML file.
 DEFAULT_PATTERNS_FILE = Path("data/common-subdomains.yml")
+
+# Value of ``discovered_via`` on every page this scanner adds.
+DISCOVERED_VIA = "subdomain-scan"
+
+# Field on an apex domain entry that records when its prefixes were last probed.
+SCANNED_AT = "subdomains_scanned_at"
 
 
 @dataclass(slots=True)
@@ -54,6 +64,10 @@ class SubdomainScanStats:
     valid_found: int = 0
     redirected: int = 0
     duplicates_skipped: int = 0
+    domains_remaining: int = 0
+    """Domains left for the next run by the time or domain limit."""
+    new_urls: list[str] = field(default_factory=list)
+    """Subdomain URLs that the previous results did not have."""
     results: list[SubdomainResult] = field(default_factory=list)
 
 
@@ -152,6 +166,48 @@ def _make_candidate_url(prefix: str, apex_domain: str) -> tuple[str, str]:
     subdomain = f"{prefix}.{apex_domain}"
     url = f"https://{subdomain}/"
     return subdomain, url
+
+
+def _recorded_url(result: SubdomainResult) -> str:
+    """Return the URL to store for a discovered subdomain.
+
+    This is the redirect target, unless that has a query string.  Those are
+    mostly sign-in pages with one-time tokens, so every run would store a
+    different URL for the same site and other scans would treat it as new.
+    """
+    if result.redirected_to and not urlsplit(result.redirected_to).query:
+        return result.redirected_to
+    return result.url
+
+
+@dataclass
+class _EarlierFinds:
+    """What an earlier run found for one apex domain."""
+
+    scanned_at: str = ""
+    pages: list[dict[str, Any]] = field(default_factory=list)
+    entries: list[dict[str, Any]] = field(default_factory=list)
+
+
+def _earlier_finds(previous: dict[str, Any]) -> dict[str, _EarlierFinds]:
+    """Collect the subdomains in an earlier output file by apex domain."""
+    finds: dict[str, _EarlierFinds] = {}
+    for entry in previous.get("domains", []):
+        parent = entry.get("parent_domain")
+        if parent:
+            finds.setdefault(parent, _EarlierFinds()).entries.append(entry)
+            continue
+        earlier = finds.setdefault(entry.get("canonical_domain", ""), _EarlierFinds())
+        earlier.pages = [
+            page
+            for page in entry.get("pages", [])
+            if page.get("discovered_via") == DISCOVERED_VIA
+        ]
+        # Files written before SCANNED_AT existed still have page timestamps.
+        earlier.scanned_at = entry.get(SCANNED_AT) or max(
+            (page.get("validated_at") or "" for page in earlier.pages), default=""
+        )
+    return finds
 
 
 class SubdomainScanner:
@@ -264,6 +320,8 @@ class SubdomainScanner:
         start_offset: int = 0,
         concurrency_limit: int = 1,
         on_progress: Callable[[int, int], None] | None = None,
+        previous: dict[str, Any] | None = None,
+        max_runtime_seconds: float | None = None,
     ) -> SubdomainScanStats:
         """Scan all apex domains in a TOON file for active subdomains.
 
@@ -304,11 +362,22 @@ class SubdomainScanner:
                 Receives ``(domains_completed, total_domains)`` as positional
                 integers.  Use this to save incremental progress so partial
                 results survive a timeout.
+            previous: Output of an earlier run.  Its subdomains are kept until
+                their apex domain is probed again, and the apex domains that
+                were probed longest ago (or never) go first.
+            max_runtime_seconds: Stop after this many seconds.  Domains that
+                are not finished by then keep their earlier results and go
+                first in the next run.  ``None`` means no limit.
 
         Returns:
             ``SubdomainScanStats`` with counts and the full result list.
         """
         stats = SubdomainScanStats()
+        deadline = (
+            None
+            if max_runtime_seconds is None
+            else time.monotonic() + max_runtime_seconds
+        )
 
         # Build a quick lookup from canonical_domain → entry dict so we can
         # update pages in-place and detect duplicates efficiently.
@@ -321,10 +390,32 @@ class SubdomainScanner:
         apex_domains = _extract_apex_domains_from_toon(toon_data)
         if start_offset:
             apex_domains = apex_domains[start_offset:]
+
+        # URLs from the seed file itself.  Earlier finds are not included, so
+        # that they are probed again.
+        seed_urls = {
+            domain: _existing_urls_for_domain(domain_entries[domain])
+            for domain in apex_domains
+        }
+        finds = _earlier_finds(previous or {})
+        for domain, earlier in finds.items():
+            entry = domain_entries.get(domain)
+            if entry is None:
+                continue  # No longer in the seed file.
+            if earlier.scanned_at:
+                entry[SCANNED_AT] = earlier.scanned_at
+            entry.setdefault("pages", []).extend(earlier.pages)
+            for found_entry in earlier.entries:
+                if found_entry["canonical_domain"] not in domain_entries:
+                    toon_data["domains"].append(found_entry)
+                    domain_entries[found_entry["canonical_domain"]] = found_entry
+        # The sort is stable, so domains that were never probed keep their order.
+        apex_domains.sort(key=lambda domain: domain_entries[domain].get(SCANNED_AT, ""))
+
+        all_apex_domains = len(apex_domains)
         if max_domains is not None:
             apex_domains = apex_domains[:max_domains]
 
-        stats.domains_scanned = len(apex_domains)
         total_domains = len(apex_domains)
 
         semaphore = asyncio.Semaphore(concurrency_limit)
@@ -333,15 +424,11 @@ class SubdomainScanner:
             apex_domain: str,
         ) -> tuple[str, list[SubdomainResult], int]:
             """Probe one apex domain under the shared concurrency semaphore."""
-            entry = domain_entries.get(apex_domain)
-            if entry is None:
-                return apex_domain, [], 0
-            existing_urls = _existing_urls_for_domain(entry)
             async with semaphore:
                 found, probed = await self.scan_domain(
                     apex_domain,
                     prefixes,
-                    existing_urls,
+                    seed_urls[apex_domain],
                     rate_limit_per_second=rate_limit_per_second,
                 )
             return apex_domain, found, probed
@@ -352,27 +439,49 @@ class SubdomainScanner:
         tasks = [asyncio.create_task(_scan_one(d)) for d in apex_domains]
         completed = 0
 
-        for coro in asyncio.as_completed(tasks):
-            apex_domain, found, probed_count = await coro
+        for coro in asyncio.as_completed(
+            tasks,
+            timeout=None if deadline is None else max(0.0, deadline - time.monotonic()),
+        ):
+            try:
+                apex_domain, found, probed_count = await coro
+            except TimeoutError:
+                break
             completed += 1
 
             stats.candidates_probed += probed_count
 
             entry = domain_entries.get(apex_domain)
             if entry is not None:
+                earlier = finds.get(apex_domain, _EarlierFinds())
+                known_hosts = {item["canonical_domain"] for item in earlier.entries}
+                if earlier.pages:
+                    entry["pages"] = [
+                        page
+                        for page in entry["pages"]
+                        if page.get("discovered_via") != DISCOVERED_VIA
+                    ]
+                if known_hosts:
+                    toon_data["domains"] = [
+                        item
+                        for item in toon_data["domains"]
+                        if item.get("parent_domain") != apex_domain
+                    ]
+                    for host in known_hosts:
+                        domain_entries.pop(host, None)
+                entry[SCANNED_AT] = datetime.now(timezone.utc).isoformat()
+
                 for result in found:
-                    # Use the redirect target as the recorded URL when the
-                    # subdomain root redirected to a different URL.
-                    recorded_url = (
-                        result.redirected_to if result.redirected_to else result.url
-                    )
+                    if result.subdomain not in known_hosts:
+                        stats.new_urls.append(result.url)
+                    recorded_url = _recorded_url(result)
 
                     page_record: dict[str, Any] = {
                         "url": recorded_url,
                         "is_root_page": False,
                         "subdomain": result.subdomain,
                         "subdomain_prefix": result.prefix,
-                        "discovered_via": "subdomain-scan",
+                        "discovered_via": DISCOVERED_VIA,
                         "validation_status": "valid",
                         "status_code": result.status_code,
                         "validated_at": result.validated_at,
@@ -395,7 +504,7 @@ class SubdomainScanner:
                                 {
                                     "url": recorded_url,
                                     "is_root_page": True,
-                                    "discovered_via": "subdomain-scan",
+                                    "discovered_via": DISCOVERED_VIA,
                                     "validation_status": "valid",
                                     "status_code": result.status_code,
                                     "validated_at": result.validated_at,
@@ -413,6 +522,12 @@ class SubdomainScanner:
 
             if on_progress is not None:
                 on_progress(completed, total_domains)
+
+        stats.domains_scanned = completed
+        stats.domains_remaining = all_apex_domains - completed
+        for task in tasks:
+            task.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
 
         return stats
 
@@ -450,6 +565,9 @@ def save_toon(toon_data: dict[str, Any], output_path: Path) -> None:
     toon_data["page_count"] = sum(
         len(d.get("pages", [])) for d in toon_data.get("domains", [])
     )
-    with output_path.open("w", encoding="utf-8") as fh:
+    # Replace the file in one step, so a cancelled run cannot leave half a file.
+    temporary = output_path.with_name(f"{output_path.name}.tmp")
+    with temporary.open("w", encoding="utf-8") as fh:
         json.dump(toon_data, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
+    os.replace(temporary, output_path)
