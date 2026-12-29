@@ -11,17 +11,17 @@ and use modern web technologies and third-party JavaScript.
 
 <!-- SCAN_PROGRESS_START -->
 
-_Progress as of 2026-12-27 01:41 UTC_
+_Progress as of 2026-12-29 04:16 UTC_
 
 | Scan Type | Pages Scanned | Coverage |
 |-----------|--------------|----------|
-| **Combined Reachability** | **17,583 confirmed reachable** | **<span role="img" aria-label="73.3% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:88px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">73.3%</span></span>** |
-| Social Media | 19,390 scanned (17,583 reachable) | <span role="img" aria-label="80.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:97px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">80.9%</span></span> |
-| Technology | 19,390 scanned | <span role="img" aria-label="80.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:97px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">80.9%</span></span> |
-| Lighthouse | 7,820 scanned | <span role="img" aria-label="32.6% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:39px;height:100%;background:#b91c1c;"></span></span><span style="font-size:0.85em;color:#374151;">32.6%</span></span> |
-| Accessibility Statements | 13,840 domains | <span role="img" aria-label="57.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:69px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">57.7%</span></span> |
+| **Combined Reachability** | **17,586 confirmed reachable** | **<span role="img" aria-label="74.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:90px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">74.7%</span></span>** |
+| Social Media | 19,390 scanned (17,586 reachable) | <span role="img" aria-label="82.3% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:99px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">82.3%</span></span> |
+| Technology | 19,940 scanned | <span role="img" aria-label="84.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:102px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">84.7%</span></span> |
+| Lighthouse | 8,479 scanned | <span role="img" aria-label="36.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:43px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">36.0%</span></span> |
+| Accessibility Statements | 13,840 domains | <span role="img" aria-label="58.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:71px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">58.8%</span></span> |
 
-Scan data **17,583** of **23,980** available pages confirmed reachable. See the [Scan Progress Report](scan-progress.md) for full details.
+Scan data **17,586** of **23,552** available pages confirmed reachable. See the [Scan Progress Report](scan-progress.md) for full details.
 
 <!-- SCAN_PROGRESS_END -->
 

@@ -5,11 +5,11 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-27 01:41 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-29 04:16 UTC — last scan: 2026-12-28_
 
-**63** scan batches run
+**68** scan batches run
 
-**15,547** of **23,980** available pages scanned (**64.8%** coverage)
+**16,097** of **23,552** available pages scanned (**68.3%** coverage)
 **0** pages with technology detections (**0.0%** of scanned)
 **0** unique technologies identified
 
@@ -19,9 +19,9 @@ _Stats as of 2026-12-27 01:41 UTC — last scan: 2026-12-22_
 
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
-| Usa Edu Master | 3,749 | 0 | 3,763 | 2026-12-21 |
-| Usa Edu Master Subdomains | 15,541 | 0 | 20,117 | 2026-12-22 |
-| Usa Edu Top100 | 100 | 0 | 100 | 2026-12-20 |
+| Usa Edu Master | 3,749 | 0 | 3,763 | 2026-12-28 |
+| Usa Edu Master Subdomains | 16,091 | 0 | 19,689 | 2026-12-28 |
+| Usa Edu Top100 | 100 | 0 | 100 | 2026-12-27 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
 
