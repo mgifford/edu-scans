@@ -5,13 +5,13 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-29 04:16 UTC — last scan: 2026-12-28_
+_Stats as of 2026-12-30 02:47 UTC — last scan: 2026-12-29_
 
-**68** scan batches run
+**71** scan batches run
 
 **16,097** of **23,552** available pages scanned (**68.3%** coverage)
-**0** pages with technology detections (**0.0%** of scanned)
-**0** unique technologies identified
+**3,374** pages with technology detections (**21.0%** of scanned)
+**603** unique technologies identified
 
 ---
 
@@ -19,13 +19,48 @@ _Stats as of 2026-12-29 04:16 UTC — last scan: 2026-12-28_
 
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
-| Usa Edu Master | 3,749 | 0 | 3,763 | 2026-12-28 |
-| Usa Edu Master Subdomains | 16,091 | 0 | 19,689 | 2026-12-28 |
-| Usa Edu Top100 | 100 | 0 | 100 | 2026-12-27 |
+| Usa Edu Master | 3,749 | 2,793 | 3,763 | 2026-12-29 |
+| Usa Edu Master Subdomains | 16,091 | 666 | 19,689 | 2026-12-29 |
+| Usa Edu Top100 | 100 | 91 | 100 | 2026-12-29 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
 
 ---
+
+### Top Technologies
+
+| # | Technology | Pages | Categories |
+|--:|-----------|------:|-----------|
+| 1 | Google Tag Manager | **2,442** |  |
+| 2 | jQuery | **2,371** |  |
+| 3 | HSTS | **1,589** |  |
+| 4 | Google Analytics | **1,114** |  |
+| 5 | Cloudflare | **907** |  |
+| 6 | Bootstrap | **897** |  |
+| 7 | jQuery Migrate | **844** |  |
+| 8 | HTTP/3 | **753** |  |
+| 9 | Nginx | **746** |  |
+| 10 | Apache HTTP Server | **656** |  |
+| 11 | Yoast SEO | **637** |  |
+| 12 | Adobe Fonts | **484** |  |
+| 13 | Typekit | **484** |  |
+| 14 | jsDelivr | **468** |  |
+| 15 | YouTube | **447** |  |
+| 16 | Font Awesome | **425** |  |
+| 17 | Varnish | **400** |  |
+| 18 | cdnjs | **394** |  |
+| 19 | Slick | **392** |  |
+| 20 | IIS | **361** |  |
+| 21 | Drupal | **352** |  |
+| 22 | Modernizr | **329** |  |
+| 23 | jQuery CDN | **324** |  |
+| 24 | Google Hosted Libraries | **315** |  |
+| 25 | jQuery UI | **294** |  |
+| 26 | Pantheon | **286** |  |
+| 27 | PHP | **261** |  |
+| 28 | The Events Calendar | **260** |  |
+| 29 | WordPress | **259** |  |
+| 30 | WordPress Block Editor | **253** |  |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json) · [Download as CSV](technology-data.csv)
 
