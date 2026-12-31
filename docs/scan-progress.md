@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-30 02:47 UTC_
+_Generated: 2026-12-31 02:50 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -13,12 +13,12 @@ Coverage is measured as pages scanned out of **23,552** pages available in the s
 
 | Scan Type | Pages Scanned | Available | Coverage |
 |-----------|--------------|-----------|----------|
-| **Combined Reachability** | **17,823 confirmed reachable** | 23,552 | **<span role="img" aria-label="75.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:91px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">75.7%</span></span>** |
-| Social Media | 19,625 scanned (17,823 reachable) | 23,552 | <span role="img" aria-label="83.3% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:100px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">83.3%</span></span> |
+| **Combined Reachability** | **17,975 confirmed reachable** | 23,552 | **<span role="img" aria-label="76.3% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:92px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">76.3%</span></span>** |
+| Social Media | 19,777 scanned (17,975 reachable) | 23,552 | <span role="img" aria-label="84.0% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:101px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">84.0%</span></span> |
 | Technology | 19,940 scanned | 23,552 | <span role="img" aria-label="84.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:102px;height:100%;background:#15803d;"></span></span><span style="font-size:0.85em;color:#374151;">84.7%</span></span> |
-| Lighthouse | 8,684 scanned | 23,552 | <span role="img" aria-label="36.9% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:44px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">36.9%</span></span> |
-| Accessibility Statements | 13,840 domains | 23,552 | <span role="img" aria-label="58.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:71px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">58.8%</span></span> |
-| Third-Party JS | 10,032 scanned | 23,552 | <span role="img" aria-label="42.6% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:51px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">42.6%</span></span> |
+| Lighthouse | 9,583 scanned | 23,552 | <span role="img" aria-label="40.7% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:49px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">40.7%</span></span> |
+| Accessibility Statements | 13,847 domains | 23,552 | <span role="img" aria-label="58.8% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:71px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">58.8%</span></span> |
+| Third-Party JS | 11,336 scanned | 23,552 | <span role="img" aria-label="48.1% complete" style="display:inline-flex;align-items:center;gap:4px;vertical-align:middle;"><span style="display:inline-block;width:120px;height:12px;background:#e2e8f0;border-radius:2px;overflow:hidden;"><span style="display:block;width:58px;height:100%;background:#b45309;"></span></span><span style="font-size:0.85em;color:#374151;">48.1%</span></span> |
 
 > **Combined Reachability** counts each URL once if it was confirmed reachable by any scan type.
 
@@ -28,6 +28,7 @@ Coverage percentage for each scan type, updated daily. When a scan type is far b
 
 | Date | Accessibility | Social Media | Technology | Third-Party JS | Lighthouse |
 |------|--------------|--------------|------------|----------------|------------|
+| 2026-12-31 | 58.8% | 84.0% | 84.7% | 48.1% | 40.7% |
 | 2026-12-30 | 58.8% | 83.3% | 84.7% | 42.6% | 36.9% |
 | 2026-12-29 | 58.8% | 82.3% | 84.7% | 36.5% | 36.0% |
 | 2026-12-27 | 57.7% | 80.9% | 80.9% | 13.9% | 32.6% |
@@ -41,7 +42,6 @@ Coverage percentage for each scan type, updated daily. When a scan type is far b
 | 2026-11-30 | 55.0% | 71.9% | 71.9% | 13.8% | 29.2% |
 | 2026-11-29 | 54.9% | 68.8% | 68.8% | 13.8% | 29.2% |
 | 2026-11-28 | 57.4% | 72.0% | 72.0% | 14.5% | 30.6% |
-| 2026-11-27 | 57.4% | 72.0% | 72.0% | 14.5% | 30.6% |
 
 > Percentages are calculated as *pages scanned* ÷ *total pages available* × 100. Lighthouse scans take longer per URL and may lag other scan types; the auto-prioritisation step compensates by triggering extra runs for the most-lagging scan each day.
 
@@ -51,7 +51,7 @@ Aggregated results across all institutions grouped by parent organization (syste
 
 | Parent Institution | URLs Scanned | Reachable | Coverage |
 |---|---|---|---|
-| Other | 6,047 | 6,013 | 99% |
+| Other | 6,182 | 6,148 | 99% |
 | Lesley University | 137 | 137 | 100% |
 | American International University - Bangladesh | 137 | 137 | 100% |
 | Frederick Community College | 134 | 134 | 100% |
@@ -70,26 +70,26 @@ Aggregated results across all institutions grouped by parent organization (syste
 | Eastern Kentucky University | 39 | 39 | 100% |
 | Colorado State University | 38 | 38 | 100% |
 | Duke University | 38 | 38 | 100% |
+| Fuller Theological Seminary | 38 | 38 | 100% |
 | Massachusetts Institute of Technology | 37 | 37 | 100% |
 | Antioch University | 36 | 36 | 100% |
 | Homepage — University of Louisville | 35 | 35 | 100% |
-| Fuller Theological Seminary | 34 | 34 | 100% |
 | Humboldt State University | 34 | 34 | 100% |
 | Cornell University | 33 | 33 | 100% |
 | Lafayette College · Lafayette College | 32 | 32 | 100% |
 | George Washington University | 32 | 32 | 100% |
+| Drexel University | 31 | 31 | 100% |
 | George Fox University | 31 | 31 | 100% |
 | California Institute of Technology | 30 | 30 | 100% |
 | Columbus State University | 30 | 30 | 100% |
 | Arizona State University | 29 | 29 | 100% |
-| Drexel University | 29 | 29 | 100% |
 | California State University, Fullerton | 27 | 27 | 100% |
 | International University of Business Agriculture and Technology | 27 | 27 | 100% |
 | Case Western Reserve University | 27 | 27 | 100% |
 | Al-Quds University - The Arab University in Jerusalem | 26 | 26 | 100% |
+| Dartmouth College | 26 | 26 | 100% |
 | Howard University | 26 | 26 | 100% |
 | Auburn University | 25 | 25 | 100% |
-| Dartmouth College | 25 | 25 | 100% |
 | Foothill College Home | 25 | 25 | 100% |
 | Iowa State University of Science and Technology | 25 | 25 | 100% |
 | Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges) | 23 | 23 | 100% |
@@ -119,8 +119,8 @@ Aggregated results across all institutions grouped by parent organization (syste
 
 | Country | Scanned | Available | Reachable | Twitter-only | Modern | Mixed | No Social | Twitter | X | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|-------------|--------|-------|-----------|---------|---|---------|----------|-------------|
-| Usa Edu Master | 3,749 | 3,763 | 2,867 | 1,527 | 8 | 965 | 1,193 | 1,241 | 477 | 60 | 951 | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 15,776 | 19,689 | 14,865 | 4,407 | 33 | 2,021 | 9,267 | 3,308 | 1,356 | 124 | 2,011 | Oct 2026 – Dec 2026 |
+| Usa Edu Master | 3,749 | 3,763 | 2,867 | 1,527 | 8 | 967 | 1,195 | 1,241 | 479 | 60 | 953 | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 15,928 | 19,689 | 15,017 | 4,412 | 33 | 2,021 | 9,419 | 3,313 | 1,357 | 124 | 2,011 | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 100 | 100 | 91 | 35 | 0 | 49 | 32 | 48 | 28 | 9 | 45 | Oct 2026 – Dec 2026 |
 
 > **Tier columns** (Twitter-only / Modern / Mixed / No Social) classify each page by its overall social media presence. **Platform columns** (Twitter / X / Bluesky / Mastodon) count pages with at least one link to that platform — a page may appear in more than one platform column.
@@ -132,14 +132,14 @@ Aggregated results across all institutions grouped by parent organization (syste
 | Country | URLs Scanned | Last Scan |
 |---------|-------------|----------|
 | Usa Edu Master | 3,749 | 2026-12-29 |
-| Usa Edu Master Subdomains | 16,091 | 2026-12-29 |
+| Usa Edu Master Subdomains | 16,091 | 2026-12-30 |
 | Usa Edu Top100 | 100 | 2026-12-29 |
 
 ## Lighthouse Scan by Country
 
 | Country | URLs | Perf | A11y | Best Practices | SEO | Last Scan |
 |---------|------|------|------|----------------|-----|----------|
-| Usa Edu Master Subdomains | 8,585 | 93 | 92 | 81 | 83 | 2026-12-29 |
+| Usa Edu Master Subdomains | 9,484 | 93 | 92 | 81 | 83 | 2026-12-30 |
 | Usa Edu Top100 | 99 | 87 | 95 | 77 | 92 | 2026-12-28 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (multiply source values × 100).
@@ -151,7 +151,7 @@ Checks whether each institution's website links to an accessibility statement. E
 | Country | Domains | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|--------------|-----------|------------|-------------|
 | Usa Edu Master | 3,780 | 2,871 | 1,576 | 1,296 | 55% | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 9,959 | 9,026 | 3,417 | 2,816 | 38% | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 9,966 | 9,034 | 3,420 | 2,818 | 38% | Oct 2026 – Dec 2026 |
 | Usa Edu Top100 | 101 | 92 | 77 | 72 | 84% | Oct 2026 – Dec 2026 |
 
 > **Statement %** is the percentage of *reachable* domains that contain at least one link to an accessibility statement.
@@ -160,8 +160,8 @@ Checks whether each institution's website links to an accessibility statement. E
 
 | Country | URLs Scanned | Last Scan |
 |---------|-------------|----------|
-| Usa Edu Master | 3,749 | 2026-12-29 |
-| Usa Edu Master Subdomains | 6,283 | 2026-12-29 |
+| Usa Edu Master | 3,749 | 2026-12-30 |
+| Usa Edu Master Subdomains | 7,587 | 2026-12-30 |
 
 ## Countries With Social Scan But No URL Validation
 

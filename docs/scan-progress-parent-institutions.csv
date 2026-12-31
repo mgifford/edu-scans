@@ -1,5 +1,5 @@
 ﻿rank,parent_institution,urls_scanned,reachable,coverage_pct
-1,Other,6047,6013,99.4
+1,Other,6182,6148,99.5
 2,Lesley University,137,137,100.0
 3,American International University - Bangladesh,137,137,100.0
 4,Frederick Community College,134,134,100.0
@@ -18,26 +18,26 @@
 17,Eastern Kentucky University,39,39,100.0
 18,Colorado State University,38,38,100.0
 19,Duke University,38,38,100.0
-20,Massachusetts Institute of Technology,37,37,100.0
-21,Antioch University,36,36,100.0
-22,Homepage — University of Louisville,35,35,100.0
-23,Fuller Theological Seminary,34,34,100.0
+20,Fuller Theological Seminary,38,38,100.0
+21,Massachusetts Institute of Technology,37,37,100.0
+22,Antioch University,36,36,100.0
+23,Homepage — University of Louisville,35,35,100.0
 24,Humboldt State University,34,34,100.0
 25,Cornell University,33,33,100.0
 26,Lafayette College · Lafayette College,32,32,100.0
 27,George Washington University,32,32,100.0
-28,George Fox University,31,31,100.0
-29,California Institute of Technology,30,30,100.0
-30,Columbus State University,30,30,100.0
-31,Arizona State University,29,29,100.0
-32,Drexel University,29,29,100.0
+28,Drexel University,31,31,100.0
+29,George Fox University,31,31,100.0
+30,California Institute of Technology,30,30,100.0
+31,Columbus State University,30,30,100.0
+32,Arizona State University,29,29,100.0
 33,"California State University, Fullerton",27,27,100.0
 34,International University of Business Agriculture and Technology,27,27,100.0
 35,Case Western Reserve University,27,27,100.0
 36,Al-Quds University - The Arab University in Jerusalem,26,26,100.0
-37,Howard University,26,26,100.0
-38,Auburn University,25,25,100.0
-39,Dartmouth College,25,25,100.0
+37,Dartmouth College,26,26,100.0
+38,Howard University,26,26,100.0
+39,Auburn University,25,25,100.0
 40,Foothill College Home,25,25,100.0
 41,Iowa State University of Science and Technology,25,25,100.0
 42,"Highline Community College (HCC), Des Moines, WA (Washington State Community Colleges)",23,23,100.0
@@ -53,53 +53,53 @@
 52,King University,20,20,100.0
 53,Kenyon College,20,20,100.0
 54,Louisiana State University and Agricultural and Mechanical College,20,20,100.0
-55,Harvard University,19,19,100.0
-56,Brenau University,19,19,100.0
-57,Hobart and William Smith Colleges,19,19,100.0
-58,Illinois Institute of Technology,19,19,100.0
-59,California Polytechnic State University - San Luis Obispo,18,18,100.0
-60,John Wood Community College,18,18,100.0
-61,Barnard College,18,18,100.0
-62,Kalamazoo College,18,18,100.0
-63,Florida SouthWestern State College,18,18,100.0
-64,Indiana University at South Bend,17,17,100.0
-65,McMurry University,17,17,100.0
-66,College of William and Mary,17,17,100.0
-67,Georgia Southern University,17,17,100.0
-68,Biola University,17,17,100.0
-69,Excelsior College,17,17,100.0
-70,Hanover College,16,16,100.0
-71,"Alliant International University; California Graduate Schools, Graduate Degrees; Undergraduate Bachelors Completion Degrees",16,16,100.0
-72,Clemson University,16,16,100.0
-73,Florida Polytechnic University,16,16,100.0
-74,Elizabethtown College,16,16,100.0
-75,Hinds Community College in Mississippi,16,16,100.0
-76,DePaul University,15,15,100.0
-77,Assumption University of Thailand,15,15,100.0
-78,Ave Maria University > Home,15,15,100.0
-79,Campbell University,15,15,100.0
-80,Lincoln Memorial University,15,15,100.0
-81,Bethune-Cookman University,15,15,100.0
-82,Arkansas State University,15,15,100.0
-83,East Tennessee State University,15,15,100.0
-84,Fairleigh Dickinson University (FDU),15,15,100.0
-85,Essex County College,15,15,100.0
-86,Hampshire College,15,15,100.0
-87,"Barry University, Miami Shores, Florida",14,14,100.0
-88,Family of Faith College â A Light to the Nations,14,13,92.9
-89,Bryant University,14,14,100.0
-90,Grinnell College,14,14,100.0
-91,Hawaii Pacific University,14,14,100.0
-92,Kennesaw State University,14,14,100.0
-93,Bowling Green State University,14,14,100.0
-94,Kansas State University,14,14,100.0
-95,Calumet College of St. Joseph,14,14,100.0
-96,Central Connecticut State University,14,14,100.0
-97,College of the Marshall Islands,14,14,100.0
-98,Hesston College,14,14,100.0
-99,Howard Community College,14,14,100.0
-100,"College Degrees, Nebraska Community College, Online Classes",14,14,100.0
-101,Florida Southern College,14,14,100.0
+55,Florida SouthWestern State College,20,20,100.0
+56,Harvard University,19,19,100.0
+57,Brenau University,19,19,100.0
+58,Hobart and William Smith Colleges,19,19,100.0
+59,Illinois Institute of Technology,19,19,100.0
+60,California Polytechnic State University - San Luis Obispo,18,18,100.0
+61,John Wood Community College,18,18,100.0
+62,Barnard College,18,18,100.0
+63,Kalamazoo College,18,18,100.0
+64,Elizabethtown College,18,18,100.0
+65,Indiana University at South Bend,17,17,100.0
+66,McMurry University,17,17,100.0
+67,College of William and Mary,17,17,100.0
+68,Florida Polytechnic University,17,17,100.0
+69,Georgia Southern University,17,17,100.0
+70,Biola University,17,17,100.0
+71,Excelsior College,17,17,100.0
+72,Hanover College,16,16,100.0
+73,"Alliant International University; California Graduate Schools, Graduate Degrees; Undergraduate Bachelors Completion Degrees",16,16,100.0
+74,Clemson University,16,16,100.0
+75,Essex County College,16,16,100.0
+76,Hinds Community College in Mississippi,16,16,100.0
+77,DePaul University,15,15,100.0
+78,Assumption University of Thailand,15,15,100.0
+79,Ave Maria University > Home,15,15,100.0
+80,Campbell University,15,15,100.0
+81,Grinnell College,15,15,100.0
+82,Lincoln Memorial University,15,15,100.0
+83,Bethune-Cookman University,15,15,100.0
+84,Arkansas State University,15,15,100.0
+85,East Tennessee State University,15,15,100.0
+86,College of the Marshall Islands,15,15,100.0
+87,Fairleigh Dickinson University (FDU),15,15,100.0
+88,Florida Southern College,15,15,100.0
+89,Hampshire College,15,15,100.0
+90,"Barry University, Miami Shores, Florida",14,14,100.0
+91,Family of Faith College â A Light to the Nations,14,13,92.9
+92,Bryant University,14,14,100.0
+93,Hawaii Pacific University,14,14,100.0
+94,Kennesaw State University,14,14,100.0
+95,Bowling Green State University,14,14,100.0
+96,Kansas State University,14,14,100.0
+97,Calumet College of St. Joseph,14,14,100.0
+98,Central Connecticut State University,14,14,100.0
+99,Hesston College,14,14,100.0
+100,Howard Community College,14,14,100.0
+101,"College Degrees, Nebraska Community College, Online Classes",14,14,100.0
 102,Fullerton College,13,12,92.3
 103,Eastern Maine Community College,13,13,100.0
 104,College Degree Online,13,13,100.0
@@ -127,30 +127,30 @@
 126,"Career College in Miami Dade with Computer, Business, Medical, and Art Classes",12,12,100.0
 127,Columbia University in the City of New York,12,12,100.0
 128,Clover Park Technical College,12,12,100.0
-129,Iona College,12,12,100.0
-130,Colgate is a nationally recognized liberal arts college set on a beautiful campus in central New York.,11,11,100.0
-131,Eastern Washington University,11,11,100.0
-132,Hofstra University,11,11,100.0
-133,Martin Luther College,11,11,100.0
-134,Edgewood College,11,11,100.0
-135,Loyola University New Orleans,11,11,100.0
-136,Christendom College,11,11,100.0
-137,Creighton University,11,11,100.0
-138,"A Liberal Arts College in Colorado, Fort Lewis College, Durango, CO",11,11,100.0
-139,Lane Community College,11,11,100.0
-140,American University in Dubai,11,11,100.0
-141,Elmhurst College,11,11,100.0
-142,Cedarville University,11,11,100.0
-143,[CSI] College of Southern Idaho,11,11,100.0
-144,Indiana University/Purdue University at Indianapolis,11,11,100.0
-145,Caribbean University,11,11,100.0
-146,Columbia College of Missouri,11,11,100.0
-147,Clark University,11,11,100.0
-148,Cloud County Community College,11,11,100.0
-149,Coahoma Community College,11,11,100.0
-150,Coastal Carolina University,11,11,100.0
-151,Dakota County Technical College,11,11,100.0
-152,Goshen College,11,11,100.0
+129,Goshen College,12,12,100.0
+130,Iona College,12,12,100.0
+131,Colgate is a nationally recognized liberal arts college set on a beautiful campus in central New York.,11,11,100.0
+132,Eastern Washington University,11,11,100.0
+133,Hofstra University,11,11,100.0
+134,Martin Luther College,11,11,100.0
+135,Edgewood College,11,11,100.0
+136,Loyola University New Orleans,11,11,100.0
+137,Christendom College,11,11,100.0
+138,Creighton University,11,11,100.0
+139,"A Liberal Arts College in Colorado, Fort Lewis College, Durango, CO",11,11,100.0
+140,Lane Community College,11,11,100.0
+141,American University in Dubai,11,11,100.0
+142,Elmhurst College,11,11,100.0
+143,Cedarville University,11,11,100.0
+144,[CSI] College of Southern Idaho,11,11,100.0
+145,Indiana University/Purdue University at Indianapolis,11,11,100.0
+146,Caribbean University,11,11,100.0
+147,Columbia College of Missouri,11,11,100.0
+148,Clark University,11,11,100.0
+149,Cloud County Community College,11,11,100.0
+150,Coahoma Community College,11,11,100.0
+151,Coastal Carolina University,11,11,100.0
+152,Dakota County Technical College,11,11,100.0
 153,Kirtland Community College,11,10,90.9
 154,Abraham Baldwin Agricultural College,10,10,100.0
 155,Austin Community College,10,10,100.0

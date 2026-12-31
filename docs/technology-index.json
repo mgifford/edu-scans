@@ -1,1356 +1,1955 @@
 {
-  "generated_at": "2026-12-30 02:47 UTC",
+  "generated_at": "2026-12-31 02:50 UTC",
   "base_url": "https://mgifford.github.io/edu-scans/",
   "note": "Compact cross-reference index: technology → page count, categories, and per-country page counts. For full per-URL drilldown data see the technology-data.json workflow artifact.",
   "by_technology": {
-    "Google Tag Manager": {
-      "pages": 2442,
+    "jQuery": {
+      "pages": 4721,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2108,
-        "USA_EDU_MASTER_SUBDOMAINS": 330,
+        "USA_EDU_MASTER": 1291,
+        "USA_EDU_MASTER_SUBDOMAINS": 3426,
         "USA_EDU_TOP100": 4
       }
     },
-    "jQuery": {
-      "pages": 2371,
+    "Google Tag Manager": {
+      "pages": 4556,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1881,
-        "USA_EDU_MASTER_SUBDOMAINS": 486,
+        "USA_EDU_MASTER": 1459,
+        "USA_EDU_MASTER_SUBDOMAINS": 3093,
         "USA_EDU_TOP100": 4
       }
     },
     "HSTS": {
-      "pages": 1589,
+      "pages": 4272,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1333,
-        "USA_EDU_MASTER_SUBDOMAINS": 254,
+        "USA_EDU_MASTER": 924,
+        "USA_EDU_MASTER_SUBDOMAINS": 3346,
         "USA_EDU_TOP100": 2
       }
     },
-    "Google Analytics": {
-      "pages": 1114,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 910,
-        "USA_EDU_MASTER_SUBDOMAINS": 204
-      }
-    },
-    "Cloudflare": {
-      "pages": 907,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 826,
-        "USA_EDU_MASTER_SUBDOMAINS": 81
-      }
-    },
     "Bootstrap": {
-      "pages": 897,
+      "pages": 2046,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 664,
-        "USA_EDU_MASTER_SUBDOMAINS": 230,
+        "USA_EDU_MASTER": 451,
+        "USA_EDU_MASTER_SUBDOMAINS": 1592,
         "USA_EDU_TOP100": 3
       }
     },
-    "jQuery Migrate": {
-      "pages": 844,
+    "Google Analytics": {
+      "pages": 1883,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 759,
-        "USA_EDU_MASTER_SUBDOMAINS": 84,
+        "USA_EDU_MASTER": 615,
+        "USA_EDU_MASTER_SUBDOMAINS": 1268
+      }
+    },
+    "Cloudflare": {
+      "pages": 1653,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 559,
+        "USA_EDU_MASTER_SUBDOMAINS": 1094
+      }
+    },
+    "Nginx": {
+      "pages": 1617,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 444,
+        "USA_EDU_MASTER_SUBDOMAINS": 1172,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "jQuery Migrate": {
+      "pages": 1483,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 498,
+        "USA_EDU_MASTER_SUBDOMAINS": 984,
         "USA_EDU_TOP100": 1
       }
     },
     "HTTP/3": {
-      "pages": 753,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 674,
-        "USA_EDU_MASTER_SUBDOMAINS": 79
-      }
-    },
-    "Nginx": {
-      "pages": 746,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 635,
-        "USA_EDU_MASTER_SUBDOMAINS": 110,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Apache HTTP Server": {
-      "pages": 656,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 497,
-        "USA_EDU_MASTER_SUBDOMAINS": 156,
-        "USA_EDU_TOP100": 3
-      }
-    },
-    "Yoast SEO": {
-      "pages": 637,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 585,
-        "USA_EDU_MASTER_SUBDOMAINS": 51,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Adobe Fonts": {
-      "pages": 484,
+      "pages": 1405,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 453,
-        "USA_EDU_MASTER_SUBDOMAINS": 30,
+        "USA_EDU_MASTER_SUBDOMAINS": 952
+      }
+    },
+    "Apache HTTP Server": {
+      "pages": 1318,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 356,
+        "USA_EDU_MASTER_SUBDOMAINS": 959,
+        "USA_EDU_TOP100": 3
+      }
+    },
+    "Adobe Fonts": {
+      "pages": 1185,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 297,
+        "USA_EDU_MASTER_SUBDOMAINS": 887,
         "USA_EDU_TOP100": 1
       }
     },
     "Typekit": {
-      "pages": 484,
+      "pages": 1185,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 453,
-        "USA_EDU_MASTER_SUBDOMAINS": 30,
+        "USA_EDU_MASTER": 297,
+        "USA_EDU_MASTER_SUBDOMAINS": 887,
         "USA_EDU_TOP100": 1
       }
     },
-    "jsDelivr": {
-      "pages": 468,
+    "Yoast SEO": {
+      "pages": 1020,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 395,
-        "USA_EDU_MASTER_SUBDOMAINS": 72,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "YouTube": {
-      "pages": 447,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 321,
-        "USA_EDU_MASTER_SUBDOMAINS": 125,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Font Awesome": {
-      "pages": 425,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 395,
-        "USA_EDU_MASTER_SUBDOMAINS": 29,
+        "USA_EDU_MASTER": 383,
+        "USA_EDU_MASTER_SUBDOMAINS": 636,
         "USA_EDU_TOP100": 1
       }
     },
     "Varnish": {
-      "pages": 400,
+      "pages": 939,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 373,
-        "USA_EDU_MASTER_SUBDOMAINS": 27
+        "USA_EDU_MASTER": 271,
+        "USA_EDU_MASTER_SUBDOMAINS": 668
       }
     },
     "cdnjs": {
-      "pages": 394,
+      "pages": 892,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 372,
-        "USA_EDU_MASTER_SUBDOMAINS": 20,
+        "USA_EDU_MASTER": 253,
+        "USA_EDU_MASTER_SUBDOMAINS": 637,
         "USA_EDU_TOP100": 2
       }
     },
-    "Slick": {
-      "pages": 392,
+    "jsDelivr": {
+      "pages": 866,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 363,
-        "USA_EDU_MASTER_SUBDOMAINS": 28,
+        "USA_EDU_MASTER": 283,
+        "USA_EDU_MASTER_SUBDOMAINS": 582,
         "USA_EDU_TOP100": 1
       }
     },
-    "IIS": {
-      "pages": 361,
+    "Font Awesome": {
+      "pages": 864,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 189,
-        "USA_EDU_MASTER_SUBDOMAINS": 171,
+        "USA_EDU_MASTER": 268,
+        "USA_EDU_MASTER_SUBDOMAINS": 595,
         "USA_EDU_TOP100": 1
       }
     },
     "Drupal": {
-      "pages": 352,
+      "pages": 812,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 328,
-        "USA_EDU_MASTER_SUBDOMAINS": 24
-      }
-    },
-    "Modernizr": {
-      "pages": 329,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 202,
-        "USA_EDU_MASTER_SUBDOMAINS": 127
-      }
-    },
-    "jQuery CDN": {
-      "pages": 324,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 282,
-        "USA_EDU_MASTER_SUBDOMAINS": 41,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Google Hosted Libraries": {
-      "pages": 315,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 193,
-        "USA_EDU_MASTER_SUBDOMAINS": 121,
-        "USA_EDU_TOP100": 1
+        "USA_EDU_MASTER": 236,
+        "USA_EDU_MASTER_SUBDOMAINS": 576
       }
     },
     "jQuery UI": {
-      "pages": 294,
+      "pages": 745,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 118,
-        "USA_EDU_MASTER_SUBDOMAINS": 176
+        "USA_EDU_MASTER": 85,
+        "USA_EDU_MASTER_SUBDOMAINS": 660
       }
     },
-    "Pantheon": {
-      "pages": 286,
+    "IIS": {
+      "pages": 740,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 265,
-        "USA_EDU_MASTER_SUBDOMAINS": 21
+        "USA_EDU_MASTER": 141,
+        "USA_EDU_MASTER_SUBDOMAINS": 598,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "jQuery CDN": {
+      "pages": 720,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 204,
+        "USA_EDU_MASTER_SUBDOMAINS": 515,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Slick": {
+      "pages": 712,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 255,
+        "USA_EDU_MASTER_SUBDOMAINS": 456,
+        "USA_EDU_TOP100": 1
       }
     },
     "PHP": {
-      "pages": 261,
+      "pages": 695,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 245,
-        "USA_EDU_MASTER_SUBDOMAINS": 16
+        "USA_EDU_MASTER": 160,
+        "USA_EDU_MASTER_SUBDOMAINS": 535
       }
     },
-    "The Events Calendar": {
-      "pages": 260,
+    "YouTube": {
+      "pages": 653,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 252,
-        "USA_EDU_MASTER_SUBDOMAINS": 8
+        "USA_EDU_MASTER": 225,
+        "USA_EDU_MASTER_SUBDOMAINS": 427,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Pantheon": {
+      "pages": 612,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 190,
+        "USA_EDU_MASTER_SUBDOMAINS": 422
+      }
+    },
+    "Modernizr": {
+      "pages": 610,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 149,
+        "USA_EDU_MASTER_SUBDOMAINS": 461
       }
     },
     "WordPress": {
-      "pages": 259,
+      "pages": 527,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 208,
-        "USA_EDU_MASTER_SUBDOMAINS": 51
+        "USA_EDU_MASTER": 137,
+        "USA_EDU_MASTER_SUBDOMAINS": 390
       }
     },
-    "WordPress Block Editor": {
-      "pages": 253,
+    "Google Hosted Libraries": {
+      "pages": 511,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 241,
-        "USA_EDU_MASTER_SUBDOMAINS": 11,
+        "USA_EDU_MASTER": 137,
+        "USA_EDU_MASTER_SUBDOMAINS": 373,
         "USA_EDU_TOP100": 1
-      }
-    },
-    "Elementor": {
-      "pages": 211,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 195,
-        "USA_EDU_MASTER_SUBDOMAINS": 16
-      }
-    },
-    "OWL Carousel": {
-      "pages": 208,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 188,
-        "USA_EDU_MASTER_SUBDOMAINS": 20
-      }
-    },
-    "imagesLoaded": {
-      "pages": 208,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 196,
-        "USA_EDU_MASTER_SUBDOMAINS": 12
       }
     },
     "Lightbox": {
-      "pages": 207,
+      "pages": 498,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 200,
-        "USA_EDU_MASTER_SUBDOMAINS": 7
+        "USA_EDU_MASTER": 135,
+        "USA_EDU_MASTER_SUBDOMAINS": 363
       }
     },
-    "reCAPTCHA": {
-      "pages": 204,
+    "WordPress Block Editor": {
+      "pages": 469,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 176,
-        "USA_EDU_MASTER_SUBDOMAINS": 28
-      }
-    },
-    "Yoast SEO Premium": {
-      "pages": 187,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 171,
-        "USA_EDU_MASTER_SUBDOMAINS": 15,
+        "USA_EDU_MASTER": 159,
+        "USA_EDU_MASTER_SUBDOMAINS": 309,
         "USA_EDU_TOP100": 1
       }
     },
-    "Swiper": {
-      "pages": 171,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 150,
-        "USA_EDU_MASTER_SUBDOMAINS": 21
-      }
-    },
-    "Magnific Popup": {
-      "pages": 154,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 148,
-        "USA_EDU_MASTER_SUBDOMAINS": 6
-      }
-    },
-    "Popper": {
-      "pages": 150,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 138,
-        "USA_EDU_MASTER_SUBDOMAINS": 12
-      }
-    },
-    "particles.js": {
-      "pages": 146,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 136
-      }
-    },
-    "Underscore.js": {
-      "pages": 142,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 132,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
-      }
-    },
-    "Express": {
-      "pages": 137,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3,
-        "USA_EDU_MASTER_SUBDOMAINS": 134
-      }
-    },
-    "bxSlider": {
-      "pages": 134,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 24,
-        "USA_EDU_MASTER_SUBDOMAINS": 110
-      }
-    },
-    "Site Kit": {
-      "pages": 123,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 119,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
     "Amazon CloudFront": {
-      "pages": 122,
+      "pages": 443,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 111,
-        "USA_EDU_MASTER_SUBDOMAINS": 10,
+        "USA_EDU_MASTER": 71,
+        "USA_EDU_MASTER_SUBDOMAINS": 371,
         "USA_EDU_TOP100": 1
       }
     },
     "Microsoft ASP.NET": {
-      "pages": 121,
+      "pages": 412,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 86,
-        "USA_EDU_MASTER_SUBDOMAINS": 35
+        "USA_EDU_MASTER": 64,
+        "USA_EDU_MASTER_SUBDOMAINS": 348
       }
     },
-    "Unpkg": {
-      "pages": 121,
+    "The Events Calendar": {
+      "pages": 357,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 111,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
+        "USA_EDU_MASTER": 172,
+        "USA_EDU_MASTER_SUBDOMAINS": 185
       }
     },
-    "FitVids.JS": {
-      "pages": 120,
+    "reCAPTCHA": {
+      "pages": 335,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 117,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
+        "USA_EDU_MASTER": 103,
+        "USA_EDU_MASTER_SUBDOMAINS": 232
       }
     },
-    "ZURB Foundation": {
-      "pages": 113,
+    "Yoast SEO Premium": {
+      "pages": 327,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 109,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Moment.js": {
-      "pages": 110,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 102,
-        "USA_EDU_MASTER_SUBDOMAINS": 6,
-        "USA_EDU_TOP100": 2
-      }
-    },
-    "Simpli.fi": {
-      "pages": 110,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 106,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Slider Revolution": {
-      "pages": 103,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 95,
-        "USA_EDU_MASTER_SUBDOMAINS": 7,
+        "USA_EDU_MASTER": 114,
+        "USA_EDU_MASTER_SUBDOMAINS": 212,
         "USA_EDU_TOP100": 1
       }
     },
-    "Siteimprove": {
-      "pages": 102,
+    "Underscore.js": {
+      "pages": 322,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 98,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
+        "USA_EDU_MASTER": 91,
+        "USA_EDU_MASTER_SUBDOMAINS": 231
       }
     },
-    "Gravity Forms": {
-      "pages": 95,
+    "Elementor": {
+      "pages": 308,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 89,
-        "USA_EDU_MASTER_SUBDOMAINS": 6
+        "USA_EDU_MASTER": 131,
+        "USA_EDU_MASTER_SUBDOMAINS": 177
       }
     },
-    "DataTables": {
-      "pages": 94,
+    "imagesLoaded": {
+      "pages": 298,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 84,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
+        "USA_EDU_MASTER": 133,
+        "USA_EDU_MASTER_SUBDOMAINS": 165
+      }
+    },
+    "Popper": {
+      "pages": 286,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 92,
+        "USA_EDU_MASTER_SUBDOMAINS": 194
+      }
+    },
+    "OWL Carousel": {
+      "pages": 284,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 138,
+        "USA_EDU_MASTER_SUBDOMAINS": 146
       }
     },
     "Acquia Cloud Platform": {
-      "pages": 87,
+      "pages": 255,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 82,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
+        "USA_EDU_MASTER": 57,
+        "USA_EDU_MASTER_SUBDOMAINS": 198
       }
     },
-    "Contact Form 7": {
-      "pages": 81,
+    "Magnific Popup": {
+      "pages": 234,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 73,
-        "USA_EDU_MASTER_SUBDOMAINS": 8
+        "USA_EDU_MASTER": 101,
+        "USA_EDU_MASTER_SUBDOMAINS": 133
       }
     },
-    "Lodash": {
-      "pages": 80,
+    "DataTables": {
+      "pages": 230,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 73,
-        "USA_EDU_MASTER_SUBDOMAINS": 6,
-        "USA_EDU_TOP100": 1
+        "USA_EDU_MASTER": 53,
+        "USA_EDU_MASTER_SUBDOMAINS": 177
       }
     },
-    "BootstrapCDN": {
-      "pages": 79,
+    "Swiper": {
+      "pages": 227,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 97,
+        "USA_EDU_MASTER_SUBDOMAINS": 130
+      }
+    },
+    "Moment.js": {
+      "pages": 218,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 70,
-        "USA_EDU_MASTER_SUBDOMAINS": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 146,
+        "USA_EDU_TOP100": 2
+      }
+    },
+    "ZURB Foundation": {
+      "pages": 208,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 79,
+        "USA_EDU_MASTER_SUBDOMAINS": 129
+      }
+    },
+    "FitVids.JS": {
+      "pages": 196,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 83,
+        "USA_EDU_MASTER_SUBDOMAINS": 113
+      }
+    },
+    "BootstrapCDN": {
+      "pages": 188,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 47,
+        "USA_EDU_MASTER_SUBDOMAINS": 140,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Site Kit": {
+      "pages": 172,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 78,
+        "USA_EDU_MASTER_SUBDOMAINS": 94
+      }
+    },
+    "Siteimprove": {
+      "pages": 172,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 75,
+        "USA_EDU_MASTER_SUBDOMAINS": 97
+      }
+    },
+    "Unpkg": {
+      "pages": 168,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 80,
+        "USA_EDU_MASTER_SUBDOMAINS": 88
+      }
+    },
+    "AddToAny": {
+      "pages": 157,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 51,
+        "USA_EDU_MASTER_SUBDOMAINS": 106
+      }
+    },
+    "Amazon S3": {
+      "pages": 156,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 46,
+        "USA_EDU_MASTER_SUBDOMAINS": 110
+      }
+    },
+    "Linkedin Insight Tag": {
+      "pages": 156,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 32,
+        "USA_EDU_MASTER_SUBDOMAINS": 124
+      }
+    },
+    "OpenSSL": {
+      "pages": 148,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 39,
+        "USA_EDU_MASTER_SUBDOMAINS": 107,
+        "USA_EDU_TOP100": 2
+      }
+    },
+    "parallax.js": {
+      "pages": 148,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 55,
+        "USA_EDU_MASTER_SUBDOMAINS": 92,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "particles.js": {
+      "pages": 148,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 141
+      }
+    },
+    "Slider Revolution": {
+      "pages": 147,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 61,
+        "USA_EDU_MASTER_SUBDOMAINS": 85,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Ubuntu": {
+      "pages": 147,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 42,
+        "USA_EDU_MASTER_SUBDOMAINS": 105
+      }
+    },
+    "Azure Edge Network": {
+      "pages": 144,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 136
+      }
+    },
+    "Express": {
+      "pages": 144,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 141
+      }
+    },
+    "bxSlider": {
+      "pages": 144,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 131
+      }
+    },
+    "Drupal Multisite": {
+      "pages": 143,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 23,
+        "USA_EDU_MASTER_SUBDOMAINS": 120
+      }
+    },
+    "Ruby on Rails": {
+      "pages": 137,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 137
+      }
+    },
+    "Simpli.fi": {
+      "pages": 126,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 79,
+        "USA_EDU_MASTER_SUBDOMAINS": 47
+      }
+    },
+    "Lodash": {
+      "pages": 120,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 55,
+        "USA_EDU_MASTER_SUBDOMAINS": 64,
         "USA_EDU_TOP100": 1
       }
     },
     "Linkedin Ads": {
-      "pages": 79,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 69,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
-      }
-    },
-    "theTradeDesk": {
-      "pages": 79,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 76,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Amazon S3": {
-      "pages": 78,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 63,
-        "USA_EDU_MASTER_SUBDOMAINS": 15
-      }
-    },
-    "WP Rocket": {
-      "pages": 78,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 72,
-        "USA_EDU_MASTER_SUBDOMAINS": 6
-      }
-    },
-    "parallax.js": {
-      "pages": 78,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 74,
-        "USA_EDU_MASTER_SUBDOMAINS": 3,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "AddToAny": {
-      "pages": 75,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 72,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "CookieYes": {
-      "pages": 73,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 62,
-        "USA_EDU_MASTER_SUBDOMAINS": 11
-      }
-    },
-    "FancyBox": {
-      "pages": 64,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 58,
-        "USA_EDU_MASTER_SUBDOMAINS": 6
-      }
-    },
-    "HubSpot": {
-      "pages": 58,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 50,
-        "USA_EDU_MASTER_SUBDOMAINS": 8
-      }
-    },
-    "OpenSSL": {
-      "pages": 58,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 56,
-        "USA_EDU_TOP100": 2
-      }
-    },
-    "Ubuntu": {
-      "pages": 57,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 52,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
-      }
-    },
-    "All in One SEO": {
-      "pages": 56,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 55,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "WordPress Site Editor": {
-      "pages": 54,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 54
-      }
-    },
-    "Linkedin Insight Tag": {
-      "pages": 53,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 44,
-        "USA_EDU_MASTER_SUBDOMAINS": 9
-      }
-    },
-    "Alpine.js": {
-      "pages": 52,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 49,
-        "USA_EDU_MASTER_SUBDOMAINS": 2,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Crazy Egg": {
-      "pages": 52,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 48,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Max Mega Menu": {
-      "pages": 52,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 49,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "LiteSpeed": {
-      "pages": 51,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 45,
-        "USA_EDU_MASTER_SUBDOMAINS": 6
-      }
-    },
-    "Terminalfour": {
-      "pages": 50,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 50
-      }
-    },
-    "Easy Pie Chart": {
-      "pages": 48,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 47,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "wpBakery": {
-      "pages": 48,
+      "pages": 119,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 43,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
-      }
-    },
-    "MonsterInsights": {
-      "pages": 47,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 45,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Onsen UI": {
-      "pages": 45,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 42,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Google Maps": {
-      "pages": 44,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 36,
-        "USA_EDU_MASTER_SUBDOMAINS": 8
-      }
-    },
-    "OneTrust": {
-      "pages": 44,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 36,
-        "USA_EDU_MASTER_SUBDOMAINS": 8
-      }
-    },
-    "ShareThis": {
-      "pages": 44,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 43,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "UserWay": {
-      "pages": 44,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 44
-      }
-    },
-    "Vue.js": {
-      "pages": 43,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 36,
-        "USA_EDU_MASTER_SUBDOMAINS": 7
-      }
-    },
-    "Juicer": {
-      "pages": 42,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 42
-      }
-    },
-    "Astra": {
-      "pages": 41,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 40,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "jQuery Mobile": {
-      "pages": 41,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 39,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Redis Object Cache": {
-      "pages": 38,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 38
-      }
-    },
-    "Adobe Experience Manager": {
-      "pages": 37,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 22,
-        "USA_EDU_MASTER_SUBDOMAINS": 15
-      }
-    },
-    "W3 Total Cache": {
-      "pages": 37,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 35,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "WooCommerce": {
-      "pages": 37,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 37
-      }
-    },
-    "Essential Addons for Elementor": {
-      "pages": 35,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 32,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Kinsta": {
-      "pages": 35,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 34,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Select2": {
-      "pages": 35,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 30,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
+        "USA_EDU_MASTER_SUBDOMAINS": 76
       }
     },
     "Azure Front Door": {
-      "pages": 34,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 29,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
-      }
-    },
-    "WOW": {
-      "pages": 34,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 33,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "WPMU DEV Smush": {
-      "pages": 34,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 32,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Cludo": {
-      "pages": 33,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 33
-      }
-    },
-    "SiteGround": {
-      "pages": 33,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 30,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Draftpress HFCM": {
-      "pages": 32,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 29,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "LiteSpeed Cache": {
-      "pages": 31,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 27,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Litespeed Cache": {
-      "pages": 31,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 27,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Sentry": {
-      "pages": 31,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 27,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Chosen": {
-      "pages": 30,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 30
-      }
-    },
-    "Drupal Multisite": {
-      "pages": 30,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 30
-      }
-    },
-    "Red Hat": {
-      "pages": 30,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 29,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Mainstay": {
-      "pages": 29,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 14,
-        "USA_EDU_MASTER_SUBDOMAINS": 15
-      }
-    },
-    "WordPress Super Cache": {
-      "pages": 29,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 29
-      }
-    },
-    "Instagram Feed for WordPress": {
-      "pages": 27,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 27
-      }
-    },
-    "Backbone.js": {
-      "pages": 26,
+      "pages": 118,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 25,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 93
       }
     },
-    "Smash Balloon Instagram Feed": {
-      "pages": 26,
+    "Gravity Forms": {
+      "pages": 116,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 26
+        "USA_EDU_MASTER": 58,
+        "USA_EDU_MASTER_SUBDOMAINS": 58
       }
     },
-    "WebsiteBuilder": {
-      "pages": 26,
+    "Contact Form 7": {
+      "pages": 109,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 23,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Wix": {
-      "pages": 26,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 23,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Constant Contact": {
-      "pages": 25,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 25
-      }
-    },
-    "Premion": {
-      "pages": 25,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 15,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
-      }
-    },
-    "Debian": {
-      "pages": 24,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 21,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Google Tag Manager for WordPress": {
-      "pages": 24,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 23,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Azure Edge Network": {
-      "pages": 23,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 12,
-        "USA_EDU_MASTER_SUBDOMAINS": 11
-      }
-    },
-    "AddToAny Share Buttons": {
-      "pages": 22,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 20,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Microsoft Power BI": {
-      "pages": 22,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 12
-      }
-    },
-    "AOS": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 16,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
-      }
-    },
-    "Cookiebot": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 21
-      }
-    },
-    "Infinite Scroll": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 21
-      }
-    },
-    "PixelYourSite": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 17,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Silktide": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 19,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Vercel": {
-      "pages": 21,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 20,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Clipboard.js": {
-      "pages": 20,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 17,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Handlebars": {
-      "pages": 20,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 12,
-        "USA_EDU_MASTER_SUBDOMAINS": 7,
-        "USA_EDU_TOP100": 1
-      }
-    },
-    "Mixitup": {
-      "pages": 20,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 20
-      }
-    },
-    "Smart Slider 3": {
-      "pages": 20,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 20
-      }
-    },
-    "The SEO Framework": {
-      "pages": 20,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 20
-      }
-    },
-    "Akismet": {
-      "pages": 19,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 17,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Merit": {
-      "pages": 19,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 19
-      }
-    },
-    "Weglot": {
-      "pages": 19,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 19
-      }
-    },
-    "prettyPhoto": {
-      "pages": 19,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 18,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "wp.cloud": {
-      "pages": 19,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 19
-      }
-    },
-    "BugHerd": {
-      "pages": 18,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 18
-      }
-    },
-    "Elfsight": {
-      "pages": 18,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 18
-      }
-    },
-    "Imperva": {
-      "pages": 18,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 16,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Ivory Search": {
-      "pages": 18,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 16,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 47,
+        "USA_EDU_MASTER_SUBDOMAINS": 62
       }
     },
     "RequireJS": {
-      "pages": 18,
+      "pages": 106,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 10
+        "USA_EDU_MASTER_SUBDOMAINS": 98
       }
     },
-    "Squarespace Commerce": {
-      "pages": 18,
+    "CookieYes": {
+      "pages": 104,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 16,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 41,
+        "USA_EDU_MASTER_SUBDOMAINS": 63
       }
     },
-    "WP-Optimize": {
-      "pages": 18,
+    "Crazy Egg": {
+      "pages": 104,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 15,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
+        "USA_EDU_MASTER": 29,
+        "USA_EDU_MASTER_SUBDOMAINS": 75
       }
     },
-    "Cookie Notice": {
-      "pages": 17,
+    "theTradeDesk": {
+      "pages": 100,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 16,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 54,
+        "USA_EDU_MASTER_SUBDOMAINS": 46
       }
     },
-    "Flywheel": {
-      "pages": 17,
+    "WP Rocket": {
+      "pages": 97,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 17
+        "USA_EDU_MASTER": 54,
+        "USA_EDU_MASTER_SUBDOMAINS": 43
       }
     },
-    "Next.js": {
-      "pages": 17,
+    "wpBakery": {
+      "pages": 89,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 13,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
+        "USA_EDU_MASTER": 26,
+        "USA_EDU_MASTER_SUBDOMAINS": 63
       }
     },
-    "Squarespace": {
-      "pages": 17,
+    "HubSpot": {
+      "pages": 86,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 15,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 30,
+        "USA_EDU_MASTER_SUBDOMAINS": 56
       }
     },
-    "Stimulus": {
-      "pages": 17,
+    "W3 Total Cache": {
+      "pages": 86,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 15,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 26,
+        "USA_EDU_MASTER_SUBDOMAINS": 60
       }
     },
-    "Google Cloud CDN": {
-      "pages": 16,
+    "Google Maps": {
+      "pages": 85,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7,
-        "USA_EDU_MASTER_SUBDOMAINS": 9
+        "USA_EDU_MASTER": 17,
+        "USA_EDU_MASTER_SUBDOMAINS": 68
       }
     },
-    "HubSpot CMS Hub": {
-      "pages": 16,
+    "OneTrust": {
+      "pages": 85,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 16
+        "USA_EDU_MASTER": 24,
+        "USA_EDU_MASTER_SUBDOMAINS": 61
       }
     },
-    "UIKit": {
-      "pages": 16,
+    "Alpine.js": {
+      "pages": 84,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 16
+        "USA_EDU_MASTER": 39,
+        "USA_EDU_MASTER_SUBDOMAINS": 44,
+        "USA_EDU_TOP100": 1
       }
     },
-    "Autoptimize": {
-      "pages": 15,
+    "Max Mega Menu": {
+      "pages": 83,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 14,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 36,
+        "USA_EDU_MASTER_SUBDOMAINS": 47
       }
     },
-    "Chart.js": {
-      "pages": 15,
+    "WordPress Site Editor": {
+      "pages": 82,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 14,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 32,
+        "USA_EDU_MASTER_SUBDOMAINS": 50
       }
     },
-    "Complianz": {
-      "pages": 15,
+    "All in One SEO": {
+      "pages": 81,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 15
+        "USA_EDU_MASTER": 36,
+        "USA_EDU_MASTER_SUBDOMAINS": 45
       }
     },
     "Envoy": {
-      "pages": 15,
+      "pages": 81,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 9
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 79
       }
     },
-    "Genesis theme": {
-      "pages": 15,
+    "FancyBox": {
+      "pages": 81,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 15
+        "USA_EDU_MASTER": 42,
+        "USA_EDU_MASTER_SUBDOMAINS": 39
+      }
+    },
+    "Google Cloud CDN": {
+      "pages": 81,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 76
+      }
+    },
+    "Terminalfour": {
+      "pages": 81,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 34,
+        "USA_EDU_MASTER_SUBDOMAINS": 47
+      }
+    },
+    "Vue.js": {
+      "pages": 77,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 28,
+        "USA_EDU_MASTER_SUBDOMAINS": 49
+      }
+    },
+    "Handlebars": {
+      "pages": 76,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 67,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Backbone.js": {
+      "pages": 75,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 18,
+        "USA_EDU_MASTER_SUBDOMAINS": 57
+      }
+    },
+    "Debian": {
+      "pages": 75,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 64
       }
     },
     "AngularJS": {
-      "pages": 14,
+      "pages": 73,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 68
+      }
+    },
+    "Microsoft HTTPAPI": {
+      "pages": 73,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 73
+      }
+    },
+    "Redis Object Cache": {
+      "pages": 71,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 26,
+        "USA_EDU_MASTER_SUBDOMAINS": 45
+      }
+    },
+    "Acquia Cloud Site Factory": {
+      "pages": 70,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 66
+      }
+    },
+    "Easy Pie Chart": {
+      "pages": 69,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 35,
+        "USA_EDU_MASTER_SUBDOMAINS": 34
+      }
+    },
+    "Onsen UI": {
+      "pages": 69,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 36,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "Red Hat": {
+      "pages": 69,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 23,
+        "USA_EDU_MASTER_SUBDOMAINS": 45,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Select2": {
+      "pages": 69,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 21,
+        "USA_EDU_MASTER_SUBDOMAINS": 48
+      }
+    },
+    "ShareThis": {
+      "pages": 68,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 31,
+        "USA_EDU_MASTER_SUBDOMAINS": 37
+      }
+    },
+    "LiteSpeed": {
+      "pages": 67,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 35,
+        "USA_EDU_MASTER_SUBDOMAINS": 32
+      }
+    },
+    "Fourthwall": {
+      "pages": 65,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 65
+      }
+    },
+    "MonsterInsights": {
+      "pages": 62,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 29,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "jQuery Mobile": {
+      "pages": 62,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 28,
+        "USA_EDU_MASTER_SUBDOMAINS": 34
+      }
+    },
+    "Genesis theme": {
+      "pages": 61,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 53
+      }
+    },
+    "Juicer": {
+      "pages": 61,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 28,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "Osano": {
+      "pages": 60,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 54
+      }
+    },
+    "Chart.js": {
+      "pages": 59,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 49
+      }
+    },
+    "Astra": {
+      "pages": 56,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 25,
+        "USA_EDU_MASTER_SUBDOMAINS": 31
+      }
+    },
+    "UserWay": {
+      "pages": 55,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 30,
+        "USA_EDU_MASTER_SUBDOMAINS": 25
+      }
+    },
+    "WooCommerce": {
+      "pages": 54,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 28,
+        "USA_EDU_MASTER_SUBDOMAINS": 26
+      }
+    },
+    "Draftpress HFCM": {
+      "pages": 52,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 19,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "WOW": {
+      "pages": 52,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 25,
+        "USA_EDU_MASTER_SUBDOMAINS": 27
+      }
+    },
+    "Cludo": {
+      "pages": 51,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 22,
+        "USA_EDU_MASTER_SUBDOMAINS": 29
+      }
+    },
+    "WordPress Super Cache": {
+      "pages": 51,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 18,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "Cookie Notice": {
+      "pages": 50,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 40
+      }
+    },
+    "Microsoft Power BI": {
+      "pages": 50,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 9,
-        "USA_EDU_MASTER_SUBDOMAINS": 5
+        "USA_EDU_MASTER_SUBDOMAINS": 41
       }
     },
-    "AppNexus": {
-      "pages": 14,
+    "Vercel": {
+      "pages": 50,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 14
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 37
+      }
+    },
+    "Moodle": {
+      "pages": 48,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 48
+      }
+    },
+    "Next.js": {
+      "pages": 48,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 37
+      }
+    },
+    "Kinsta": {
+      "pages": 47,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 26,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "Adobe Experience Manager": {
+      "pages": 45,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 12,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "Chosen": {
+      "pages": 45,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 22,
+        "USA_EDU_MASTER_SUBDOMAINS": 23
+      }
+    },
+    "SiteGround": {
+      "pages": 43,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 22,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "WPMU DEV Smush": {
+      "pages": 43,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 21,
+        "USA_EDU_MASTER_SUBDOMAINS": 22
+      }
+    },
+    "prettyPhoto": {
+      "pages": 43,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 33
+      }
+    },
+    "Sentry": {
+      "pages": 42,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 19,
+        "USA_EDU_MASTER_SUBDOMAINS": 23
+      }
+    },
+    "SignalR": {
+      "pages": 42,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 42
+      }
+    },
+    "Google Tag Manager for WordPress": {
+      "pages": 41,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 27
+      }
+    },
+    "Essential Addons for Elementor": {
+      "pages": 39,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 20,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "Pagely": {
+      "pages": 39,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 35
+      }
+    },
+    "Cookiebot": {
+      "pages": 38,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 25
+      }
+    },
+    "LiteSpeed Cache": {
+      "pages": 38,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 18,
+        "USA_EDU_MASTER_SUBDOMAINS": 20
+      }
+    },
+    "Litespeed Cache": {
+      "pages": 38,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 18,
+        "USA_EDU_MASTER_SUBDOMAINS": 20
+      }
+    },
+    "Mainstay": {
+      "pages": 38,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 28
+      }
+    },
+    "Clipboard.js": {
+      "pages": 35,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 22
+      }
+    },
+    "Platform.sh": {
+      "pages": 35,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 27
+      }
+    },
+    "Optimizely": {
+      "pages": 34,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 29
+      }
+    },
+    "Weglot": {
+      "pages": 34,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "Instagram Feed for WordPress": {
+      "pages": 33,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 15,
+        "USA_EDU_MASTER_SUBDOMAINS": 18
+      }
+    },
+    "Pingdom RUM": {
+      "pages": 33,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 31
+      }
+    },
+    "MathJax": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 29
+      }
+    },
+    "Mixitup": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 16,
+        "USA_EDU_MASTER_SUBDOMAINS": 16
+      }
+    },
+    "Smash Balloon Instagram Feed": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 18
+      }
+    },
+    "Stimulus": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "WebsiteBuilder": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 17,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "Wix": {
+      "pages": 32,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 17,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "AOS": {
+      "pages": 31,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "Nuxt.js": {
+      "pages": 31,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 24
+      }
+    },
+    "Smart Slider 3": {
+      "pages": 30,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 16,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "BugHerd": {
+      "pages": 29,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 12,
+        "USA_EDU_MASTER_SUBDOMAINS": 17
+      }
+    },
+    "Constant Contact": {
+      "pages": 29,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 19,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Ivory Search": {
+      "pages": 29,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "AddToAny Share Buttons": {
+      "pages": 28,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Zendesk": {
+      "pages": 28,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 25
+      }
+    },
+    "crypto-js": {
+      "pages": 28,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 28
+      }
+    },
+    "Akismet": {
+      "pages": 27,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 20
+      }
+    },
+    "Bluehost": {
+      "pages": 27,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "UIKit": {
+      "pages": 27,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 16
+      }
+    },
+    "Zendesk Widget": {
+      "pages": 27,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 24
+      }
+    },
+    "CentOS": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 20
+      }
+    },
+    "FullCalendar": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "Imperva": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "Infinite Scroll": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 15,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
+      }
+    },
+    "Outlook Web App": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 26
+      }
+    },
+    "Premion": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 12,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Silktide": {
+      "pages": 26,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 12
+      }
+    },
+    "Tablesorter": {
+      "pages": 25,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 18
+      }
+    },
+    "Atlassian Statuspage": {
+      "pages": 24,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 24
+      }
+    },
+    "Enquire.js": {
+      "pages": 24,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "wp.cloud": {
+      "pages": 24,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
+      }
+    },
+    "AlmaLinux": {
+      "pages": 23,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 18,
+        "USA_EDU_TOP100": 1
+      }
+    },
+    "Merit": {
+      "pages": 23,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "MyFonts": {
+      "pages": 23,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "OpenResty": {
+      "pages": 23,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 18
+      }
+    },
+    "TrustArc": {
+      "pages": 23,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "Cloudways": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 16
+      }
+    },
+    "Divi": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "Flockler": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "GoDaddy CoBlocks": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 17
+      }
+    },
+    "Microsoft Ajax Content Delivery Network": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "Packery": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "PixelYourSite": {
+      "pages": 22,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
       }
     },
     "EmbedPlus": {
+      "pages": 21,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 13
+      }
+    },
+    "Floating UI": {
+      "pages": 21,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 21
+      }
+    },
+    "Squarespace Commerce": {
+      "pages": 21,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "The SEO Framework": {
+      "pages": 21,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 18,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Acquia Cloud Platform CDN": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Autoptimize": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 12
+      }
+    },
+    "F5 Distributed Cloud Services": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 19
+      }
+    },
+    "Flywheel": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "Squarespace": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "WP-Optimize": {
+      "pages": 20,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 13
+      }
+    },
+    "Amazon ELB": {
+      "pages": 19,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "Elfsight": {
+      "pages": 19,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "GSAP": {
+      "pages": 19,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Apache Tomcat": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 17
+      }
+    },
+    "AppNexus": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 11,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Endurance Page Cache": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
+      }
+    },
+    "Flickity": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Gatsby": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "Microsoft SharePoint": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 18
+      }
+    },
+    "Taggbox": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 13
+      }
+    },
+    "Wistia": {
+      "pages": 18,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "AddThis": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "Complianz": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "HubSpot CMS Hub": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 14,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Modern Image Formats": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Perfmatters": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "React": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Tailwind CSS": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "p5.js": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 12
+      }
+    },
+    "spin.js": {
+      "pages": 17,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 15
+      }
+    },
+    "Ahrefs": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "FlexSlider": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Morphext": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "Tiny Slider": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 13,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Unbounce": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "jQuery BlockUI": {
+      "pages": 16,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 16
+      }
+    },
+    "D3": {
+      "pages": 15,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "DNN": {
       "pages": 14,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 14
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Google Font API": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Jetpack": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
       }
     },
     "Joomla": {
       "pages": 14,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Perfmatters": {
+    "MailChimp": {
       "pages": 14,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 12,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Platform.sh": {
+    "Moneris": {
       "pages": 14,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 14
+        "USA_EDU_MASTER_SUBDOMAINS": 14
       }
     },
-    "Tiny Slider": {
+    "Moxie": {
       "pages": 14,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 13,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "Ahrefs": {
+    "SnapWidget": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "SweetAlert2": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 13
+      }
+    },
+    "VideoJS": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 14
+      }
+    },
+    "iubenda": {
+      "pages": 14,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Download Monitor": {
       "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 12,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
       }
     },
-    "Amazon ELB": {
+    "EWWW Image Optimizer": {
       "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 13
+        "USA_EDU_MASTER": 8,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "Bluehost": {
+    "Ensighten": {
       "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 13
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
       }
     },
-    "DNN": {
+    "Fathom": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Google Cloud Trace": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
+      }
+    },
+    "Headroom.js": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Mailcheck": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "Mautic": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "MetaSlider": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Netlify": {
       "pages": 13,
       "categories": [],
       "by_country": {
@@ -1358,312 +1957,360 @@
         "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Endurance Page Cache": {
+    "OpenGSE": {
       "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 11,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 13
       }
     },
-    "Moxie": {
+    "PayPal": {
       "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 12,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
       }
     },
-    "Divi": {
-      "pages": 12,
+    "Plesk": {
+      "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 12
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Nuxt.js": {
-      "pages": 12,
+    "Slate": {
+      "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
-      }
-    },
-    "Osano": {
-      "pages": 12,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 12
-      }
-    },
-    "SnapWidget": {
-      "pages": 12,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Unbounce": {
-      "pages": 12,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 12
-      }
-    },
-    "Wistia": {
-      "pages": 12,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 11,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Enquire.js": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "FlexSlider": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 11
-      }
-    },
-    "FullCalendar": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 11
-      }
-    },
-    "Pagely": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
-      }
-    },
-    "Plupload": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 11
-      }
-    },
-    "Ruby on Rails": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 9
-      }
-    },
-    "Typed.js": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 9,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "sidr": {
-      "pages": 11,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "AddThis": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "ArtsAI": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "Cloudways": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "EWWW Image Optimizer": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "Flockler": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "GSAP": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "GoDaddy CoBlocks": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "Google Font API": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "Hostinger": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 9,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Instafeed.js": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 9,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Mailcheck": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 9,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Netlify": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
-      }
-    },
-    "NitroPack": {
-      "pages": 10,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 10
+        "USA_EDU_MASTER_SUBDOMAINS": 13
       }
     },
     "Stripe": {
-      "pages": 10,
+      "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 10
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Twitter typeahead.js": {
-      "pages": 10,
+    "Three.js": {
+      "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 4
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 11
       }
     },
-    "iubenda": {
-      "pages": 10,
+    "WPML": {
+      "pages": 13,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 10
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "bowser": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 12
+      }
+    },
+    "sidr": {
+      "pages": 13,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 10,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "Accessible360": {
-      "pages": 9,
+      "pages": 12,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Acquia Cloud Platform CDN": {
-      "pages": 9,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
     "Allyant": {
-      "pages": 9,
+      "pages": 12,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "CentOS": {
-      "pages": 9,
+    "EX.CO": {
+      "pages": 12,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER_SUBDOMAINS": 12
+      }
+    },
+    "Google Optimize": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "Kadence WP Kadence": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "Plupload": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "SEOmatic": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 6,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Twitter": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "Typed.js": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "authorize.net": {
+      "pages": 12,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Akamai": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "ArtsAI": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 7,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "C3.js": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "ClientJS": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 11
       }
     },
     "Craft CMS": {
-      "pages": 9,
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Embed Any Document": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 10
+      }
+    },
+    "Hostinger": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Instafeed.js": {
+      "pages": 11,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Ensighten": {
-      "pages": 9,
+    "NitroPack": {
+      "pages": 11,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER": 9,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Flickity": {
-      "pages": 9,
+    "Okta": {
+      "pages": 11,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER_SUBDOMAINS": 11
       }
     },
-    "MailChimp": {
-      "pages": 9,
+    "Photo Gallery": {
+      "pages": 11,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "MetaSlider": {
+    "Twitter typeahead.js": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "libphonenumber": {
+      "pages": 11,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 11
+      }
+    },
+    "ActiveCampaign": {
+      "pages": 10,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Caddy": {
+      "pages": 10,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "ContentViews": {
+      "pages": 10,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Matter.js": {
+      "pages": 10,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Adobe ColdFusion": {
       "pages": 9,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Morphext": {
+    "Akamai mPulse": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Bricks": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "Bunny": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "Conditional Fields for Contact Form 7": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Django": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 9
+      }
+    },
+    "DreamWeaver": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "Phusion Passenger": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 8
+      }
+    },
+    "Popup Maker": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "ReadSpeaker": {
       "pages": 9,
       "categories": [],
       "by_country": {
@@ -1671,321 +2318,353 @@
         "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Photo Gallery": {
+    "Redux Framework": {
       "pages": 9,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "React": {
+    "Responsive Lightbox & Gallery": {
       "pages": 9,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "SEOmatic": {
+    "SVG Support": {
       "pages": 9,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Tablesorter": {
+    "Spectra": {
       "pages": 9,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 9
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Bricks": {
-      "pages": 8,
+    "Stellar.js": {
+      "pages": 9,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 7,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "ContentViews": {
+    "Tippy.js": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Tockify": {
+      "pages": 9,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "Brightspot": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER_SUBDOMAINS": 8
       }
     },
-    "Headroom.js": {
+    "Dynamic Conditions": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "FingerprintJS": {
+      "pages": 8,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Hammer.js": {
+      "pages": 8,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
     "JetEngine": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Jetpack": {
+    "Jetty": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER_SUBDOMAINS": 8
       }
     },
-    "Optimizely": {
+    "LazySizes unveilhooks plugin": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "PayPal": {
+    "Oracle Dynamic Monitoring Service": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 8
       }
     },
-    "ReadSpeaker": {
+    "Prism": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "Responsive Lightbox & Gallery": {
+    "Pure CSS": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Spectra": {
+    "Tagembed": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
-      }
-    },
-    "Tippy.js": {
-      "pages": 8,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
     "Usercentrics": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "WP Fastest Cache": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "WPML": {
+    "Whova": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "p5.js": {
+    "WordPress.com": {
       "pages": 8,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 8
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Acquia Cloud Site Factory": {
+    "jQuery Modal": {
+      "pages": 8,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 7
+      }
+    },
+    "AddEvent": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "ActiveCampaign": {
+    "All in One SEO Pack": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "AlmaLinux": {
+    "Azure Monitor": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_TOP100": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "C3.js": {
+    "Bootbox.js": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Concrete CMS": {
+    "Cart Functionality": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Conditional Fields for Contact Form 7": {
+    "Google Cloud Load Balancing": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Download Monitor": {
+    "Gutenberg": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "Dynamic Conditions": {
+    "Kestrel": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
-    "Fathom": {
+    "Koha": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Google Optimize": {
+    "Pannellum": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Kadence WP Kadence": {
+    "Perl": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "LazySizes unveilhooks plugin": {
+    "Plyr": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Matter.js": {
+    "Poptin": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "OpenResty": {
+    "ProfilePress": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Packery": {
+    "Semantic UI": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER_SUBDOMAINS": 7
       }
     },
-    "Plesk": {
+    "TinyMCE": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Popup Maker": {
-      "pages": 7,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 7
-      }
-    },
-    "Stellar.js": {
-      "pages": 7,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 7
-      }
-    },
-    "Taggbox": {
-      "pages": 7,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 7
-      }
-    },
-    "Tockify": {
-      "pages": 7,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 7
-      }
-    },
-    "Twitter": {
-      "pages": 7,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 7
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
     "WP Engine": {
       "pages": 7,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Web Font Loader": {
+      "pages": 7,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "hCaptcha": {
+      "pages": 7,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "mod_perl": {
+      "pages": 7,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "Animate It": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "DreamWeaver": {
+    "Astro": {
       "pages": 6,
       "categories": [],
       "by_country": {
@@ -1993,19 +2672,73 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
+    "BigIP - F5": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Blitz": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Concrete CMS": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "EZproxy": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "ExactMetrics": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "F5 BigIP": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
     "GiveWP": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 5,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Google AdSense": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Google Looker Studio": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "HighLevel": {
@@ -2016,7 +2749,7 @@
         "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Microsoft HTTPAPI": {
+    "Highcharts": {
       "pages": 6,
       "categories": [],
       "by_country": {
@@ -2024,27 +2757,34 @@
         "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "Modern Image Formats": {
+    "MailChimp for WordPress": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "MyFonts": {
+    "Marketo Forms": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "Material Design Lite": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 6
       }
     },
     "OceanWP": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3,
-        "USA_EDU_MASTER_SUBDOMAINS": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "Oxygen": {
@@ -2054,63 +2794,83 @@
         "USA_EDU_MASTER": 6
       }
     },
-    "SVG Support": {
+    "RawGit": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
-      }
-    },
-    "Tailwind CSS": {
-      "pages": 6,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "Translate WordPress": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
-      }
-    },
-    "TrustArc": {
-      "pages": 6,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "TrustedSite": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 6
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "WP Featherlight": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "Webflow": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Windows Server": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 6
+      }
+    },
+    "WordPress Popular Posts": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "WordPress VIP": {
+      "pages": 6,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Zoho PageSense": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "hCaptcha": {
-      "pages": 6,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 4,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "punycode": {
       "pages": 6,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "scrollreveal": {
@@ -2121,50 +2881,31 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Akamai": {
+    "AMP": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "All in One SEO Pack": {
+    "Advanced Custom Fields": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Astro": {
+    "Application Request Routing": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Blitz": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "Gatsby": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "Google Sign-in": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "MathJax": {
+    "CIVIC": {
       "pages": 5,
       "categories": [],
       "by_country": {
@@ -2172,11 +2913,66 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Microsoft Ajax Content Delivery Network": {
+    "Cloudflare Browser Insights": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Cookie Control": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Dynatrace RUM": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "Email Encoder for Wordpress": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "GeneratePress": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Google Sign-in": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "HashThemes Total": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 5
+      }
+    },
+    "Jotform": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "MooTools": {
@@ -2187,11 +2983,11 @@
         "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "Pannellum": {
+    "PageUp": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
     "Parsley.js": {
@@ -2201,15 +2997,15 @@
         "USA_EDU_MASTER": 5
       }
     },
-    "Poptin": {
+    "Prototype": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Prism": {
+    "SWFObject": {
       "pages": 5,
       "categories": [],
       "by_country": {
@@ -2217,131 +3013,94 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "ProfilePress": {
+    "Speculative Loading": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "Redux Framework": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Sugar": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "SugarJS": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "SweetAlert": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "UltimatelySocial": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "WP Featherlight": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "WordPress VIP": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 5
-      }
-    },
-    "Zendesk": {
-      "pages": 5,
-      "categories": [],
-      "by_country": {
         "USA_EDU_MASTER": 4,
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Zendesk Widget": {
+    "UsableNet": {
       "pages": 5,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 5
       }
     },
-    "AMP": {
+    "WP Google Map Plugin": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "a3 Lazy Load": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "metisMenu": {
+      "pages": 5,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "ConveyThis": {
       "pages": 4,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 2,
         "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "AddEvent": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Akamai mPulse": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Bunny": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
       }
     },
     "Easy Accordion": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Elementor Addon Elements": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
         "USA_EDU_MASTER": 3,
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Email Encoder for Wordpress": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Gutenberg": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Hammer.js": {
+    "Elementor Addon Elements": {
       "pages": 4,
       "categories": [],
       "by_country": {
@@ -2349,51 +3108,95 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "MailChimp for WordPress": {
+    "Flying Pages": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Mautic": {
+    "Framer Sites": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Outlook Web App": {
+    "GitHub Pages": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 4
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Perl": {
+    "Glyphicons": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Plyr": {
+    "Instant.Page": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Leaflet": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Lucky Orange": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Moment Timezone": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Mura CMS": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "OptinMonster plugin": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Pinterest": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "PublishPress Blocks": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Pure CSS": {
       "pages": 4,
       "categories": [],
       "by_country": {
@@ -2404,31 +3207,11 @@
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "SWFObject": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "SiteOrigin Page Builder": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Speculative Loading": {
-      "pages": 4,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "WP Google Map Plugin": {
       "pages": 4,
       "categories": [],
       "by_country": {
@@ -2436,68 +3219,86 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Webflow": {
+    "Statcounter": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "WordPress Popular Posts": {
+    "SyntaxHighlighter": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "WordPress.com": {
+    "Timeago": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "a3 Lazy Load": {
+    "Twenty Sixteen": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
-    "jQuery Modal": {
+    "Twenty Twenty-One": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "mod_perl": {
+    "UNIX": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
+        "USA_EDU_MASTER": 3,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Weebly": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "YUI": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 4
+      }
+    },
+    "mod_jk": {
+      "pages": 4,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "pickadate.js": {
       "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 4
-      }
-    },
-    "Adobe ColdFusion": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER": 3,
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Advanced Custom Fields": {
-      "pages": 3,
+    "timeago": {
+      "pages": 4,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 4
       }
     },
     "Algolia": {
@@ -2508,7 +3309,7 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Apache Tomcat": {
+    "Amplitude": {
       "pages": 3,
       "categories": [],
       "by_country": {
@@ -2516,25 +3317,25 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Brightspot": {
+    "AnythingSlider": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "CIVIC": {
+    "Atlassian Jira Issue Collector": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Caddy": {
+    "Azure AD B2C": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "CalendarWiz": {
@@ -2544,43 +3345,47 @@
         "USA_EDU_MASTER": 3
       }
     },
+    "Calendly": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
     "Cleave.js": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "ConveyThis": {
+    "Contentful": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Cookie Control": {
+    "Contentsquare": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Cornerstone": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Embed Any Document": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Flying Pages": {
+    "Distributor": {
       "pages": 3,
       "categories": [],
       "by_country": {
@@ -2588,49 +3393,29 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Fourthwall": {
+    "Embed Optimizer": {
       "pages": 3,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Framer Sites": {
+    "EqualWeb": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "GeneratePress": {
+    "GeneratePress GP Premium": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Glyphicons": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Google Cloud Load Balancing": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Google Cloud Trace": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Google Looker Studio": {
+    "Google PageSpeed": {
       "pages": 3,
       "categories": [],
       "by_country": {
@@ -2638,39 +3423,51 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
+    "Gravatar": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
     "HT Mega": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Hello Bar": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Highcharts": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Highlight.js": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Hostinger CDN": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Hugo": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "HurryTimer": {
@@ -2680,25 +3477,28 @@
         "USA_EDU_MASTER": 3
       }
     },
-    "Instant.Page": {
+    "Image Prioritizer": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Intersection Observer": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Jotform": {
+    "Liferay": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "LottieFiles": {
@@ -2708,53 +3508,58 @@
         "USA_EDU_MASTER": 3
       }
     },
-    "Lucky Orange": {
+    "Mapbox GL JS": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Marchex": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Moodle": {
+    "Microsoft Word": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Mustache": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "POWR": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Press Customizr": {
       "pages": 3,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Mura CMS": {
+    "Qualified": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "OptinMonster plugin": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Pingdom RUM": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "RawGit": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
     "Reveal.js": {
@@ -2764,6 +3569,20 @@
         "USA_EDU_MASTER": 3
       }
     },
+    "Salesforce Desk": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Salesforce Experience Cloud": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
     "Salesforce Interaction Studio": {
       "pages": 3,
       "categories": [],
@@ -2771,25 +3590,42 @@
         "USA_EDU_MASTER": 3
       }
     },
-    "Statcounter": {
+    "Screenfull.js": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "Tagembed": {
+    "SiteOrigin Widgets Bundle": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Swiffy Slider": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "Themify Builder": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "ThimPress LearnPress": {
       "pages": 3,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 3
+        "USA_EDU_MASTER": 2,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Tidio": {
@@ -2799,107 +3635,69 @@
         "USA_EDU_MASTER": 3
       }
     },
-    "TinyMCE": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Twenty Twenty-One": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "UNIX": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "WP Job Openings": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Web Font Loader": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Weebly": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "Whova": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "authorize.net": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "bowser": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "crypto-js": {
+    "Twenty Seventeen": {
       "pages": 3,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 3
       }
     },
-    "metisMenu": {
+    "Twenty Twenty": {
       "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 3
-      }
-    },
-    "spin.js": {
-      "pages": 3,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Amplitude": {
-      "pages": 2,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 1,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "AnythingSlider": {
+    "Uvicorn": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "WP Job Openings": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "WPForms": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "gunicorn": {
+      "pages": 3,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 3
+      }
+    },
+    "AB Tasty": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Adobe Dynamic Media Classic": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "AndersNoren Lovecraft": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Awesomplete": {
@@ -2923,19 +3721,18 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Bootbox.js": {
+    "Blazor": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Calendly": {
+    "Canvas LMS": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Citrix": {
@@ -2945,32 +3742,19 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "ClientJS": {
+    "Clicky": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Convert": {
       "pages": 2,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "Cloudflare Browser Insights": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Contentful": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Contentsquare": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
       }
     },
     "Coveo": {
@@ -2980,14 +3764,14 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Custom Twitter Feeds": {
+    "Creativ.eMail": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Distributor": {
+    "Custom Twitter Feeds": {
       "pages": 2,
       "categories": [],
       "by_country": {
@@ -3015,18 +3799,12 @@
         "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Embed Optimizer": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
     "EmbedSocial": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Engintron": {
@@ -3036,41 +3814,25 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "ExactMetrics": {
+    "Essential Blocks": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "F5 Distributed Cloud Services": {
+    "Exhibit": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1,
-        "USA_EDU_MASTER_SUBDOMAINS": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "FingerprintJS": {
+    "FrontPage": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Floating UI": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "GeneratePress GP Premium": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Google Ads Conversion Tracking": {
@@ -3080,25 +3842,19 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Google PageSpeed": {
+    "Google Sites": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "Grav": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Gravatar": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Htmx": {
@@ -3108,25 +3864,27 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Hugo": {
+    "Imagely NextGEN Gallery": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Image Prioritizer": {
+    "Inertia.js": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "JivoChat": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Joinchat": {
@@ -3143,13 +3901,6 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Kestrel": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
     "Klaviyo": {
       "pages": 2,
       "categories": [],
@@ -3157,35 +3908,28 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Leaflet": {
+    "Linkedin Sign-in": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Liferay": {
+    "List.js": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Marketo Forms": {
+    "Livewire": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
-    "Microsoft SharePoint": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Moment Timezone": {
+    "Lovable": {
       "pages": 2,
       "categories": [],
       "by_country": {
@@ -3193,39 +3937,19 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Mustache": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
     "Neve": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Oracle Dynamic Monitoring Service": {
+    "Percussion": {
       "pages": 2,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 2
-      }
-    },
-    "POWR": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Pinterest": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
       }
     },
     "Plausible": {
@@ -3235,18 +3959,20 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Prototype": {
+    "Provide Support": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Qualified": {
+    "Python": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Rich Plugins Reviews": {
@@ -3291,33 +4017,33 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "SiteOrigin Widgets Bundle": {
+    "Sizmek": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "SkyVerge": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "SweetAlert": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "SweetAlert2": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
         "USA_EDU_MASTER": 1,
         "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "SnapEngage": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 2
+      }
+    },
+    "Swup": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "TYPO3 CMS": {
@@ -3334,18 +4060,12 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "Themify Builder": {
+    "Tagboard": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "Three.js": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Thrive Quiz Builder": {
@@ -3359,14 +4079,15 @@
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Twenty Twenty": {
+    "WebAwesome": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER_SUBDOMAINS": 2
       }
     },
     "WhatsApp Business Chat": {
@@ -3374,6 +4095,14 @@
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 2
+      }
+    },
+    "X-Clacks-Overhead": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Zepto": {
@@ -3387,21 +4116,16 @@
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
-      }
-    },
-    "jQuery BlockUI": {
-      "pages": 2,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "jQuery Payment": {
       "pages": 2,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 2
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "mobile-detect.js": {
@@ -3411,18 +4135,56 @@
         "USA_EDU_MASTER": 2
       }
     },
-    "AB Tasty": {
+    "mod_wsgi": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "pdfmake": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "waitForImages": {
+      "pages": 2,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER": 1,
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "42Chat": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "AFThemes CoverNews": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "AWS WAF Captcha": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Acquia Personalization": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "AcuityAds": {
@@ -3446,13 +4208,6 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Adobe Dynamic Media Classic": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
     "Agility CMS": {
       "pages": 1,
       "categories": [],
@@ -3464,7 +4219,7 @@
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Ant Design": {
@@ -3474,21 +4229,14 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Application Request Routing": {
+    "ArcGIS API for JavaScript": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Atlassian Jira Issue Collector": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Atlassian Statuspage": {
+    "Atlassian Confluence": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3502,14 +4250,21 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Axios": {
+    "Auth0": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Azure Monitor": {
+    "Auth0 Lock": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Axios": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3530,18 +4285,11 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "BigIP - F5": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
     "Birdeye": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Breadcrumb NavXT": {
@@ -3565,20 +4313,6 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Canvas LMS": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
-    "Cart Functionality": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
     "Ceros": {
       "pages": 1,
       "categories": [],
@@ -3593,18 +4327,18 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Clicky": {
+    "ClickDimensions": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Convert": {
+    "Cloudinary": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Convertful": {
@@ -3635,25 +4369,25 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Creativ.eMail": {
+    "Datadog": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "D3": {
+    "DatoCMS": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Django": {
+    "DoubleClick Floodlight": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "DoubleClick for Publishers (DFP)": {
@@ -3670,14 +4404,7 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Dynatrace RUM": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "EZproxy": {
+    "ECharts": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3712,21 +4439,7 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "EqualWeb": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Exhibit": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "F5 BigIP": {
+    "Firebase": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3754,6 +4467,20 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Foxy.io": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Frappe": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "Front Chat": {
       "pages": 1,
       "categories": [],
@@ -3761,14 +4488,14 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Genially": {
+    "Frontify": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "GitHub Pages": {
+    "Genially": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3793,7 +4520,21 @@
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "GoDaddy Website Builder": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "GoatCounter": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Google Pay": {
@@ -3811,13 +4552,6 @@
       }
     },
     "Griddo": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "HashThemes Total": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -3845,18 +4579,11 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Imagely NextGEN Gallery": {
+    "Humblytics": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Inertia.js": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Inspectlet": {
@@ -3873,53 +4600,60 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Koha": {
+    "JSZip": {
       "pages": 1,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "List.js": {
+    "JW Player": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Jadu Central Content": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "JavaServer Pages": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Jekyll": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Locomotive Scroll": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Lovable": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "MDBootstrap": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "MailChimp for WooCommerce": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Mapbox GL JS": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Mapplic": {
@@ -3943,13 +4677,6 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Material Design Lite": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
     "MaxMind": {
       "pages": 1,
       "categories": [],
@@ -3964,20 +4691,6 @@
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Microsoft Word": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Moneris": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
     "Morris.js": {
       "pages": 1,
       "categories": [],
@@ -3985,11 +4698,25 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Mosio": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "MudBlazor": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "NVD3": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Naver Analytics": {
@@ -3997,6 +4724,13 @@
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 1
+      }
+    },
+    "Ninja Forms": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Odoo": {
@@ -4020,11 +4754,18 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "OpenLayers": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "OptiMonk": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Optimizely Content Management": {
@@ -4048,11 +4789,11 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Phusion Passenger": {
+    "Phenom": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "PieEye": {
@@ -4083,6 +4824,13 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Polyfill": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "Preline UI": {
       "pages": 1,
       "categories": [],
@@ -4094,14 +4842,7 @@
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Press Customizr": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Privado": {
@@ -4111,18 +4852,11 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Provide Support": {
+    "Pulse Secure": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Python": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Raphael": {
@@ -4137,6 +4871,13 @@
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 1
+      }
+    },
+    "RxJS": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Rybbit": {
@@ -4160,21 +4901,28 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Salesforce Commerce Cloud": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Salesforce Service Cloud": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Sapper": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "Satori Studio Bento": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Screenfull.js": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Semantic UI": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -4195,7 +4943,7 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "SignalR": {
+    "Shopify": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -4209,20 +4957,6 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Sizmek": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Slate": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER_SUBDOMAINS": 1
-      }
-    },
     "Slimbox 2": {
       "pages": 1,
       "categories": [],
@@ -4230,11 +4964,18 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "SnapEngage": {
+    "Snap.svg": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Snowplow Analytics": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "SociableKIT": {
@@ -4244,11 +4985,25 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Sorry": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "Statamic": {
       "pages": 1,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER": 1
+      }
+    },
+    "Status.io": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Strikingly": {
@@ -4258,6 +5013,13 @@
         "USA_EDU_MASTER": 1
       }
     },
+    "Supersized": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
     "Supsystic": {
       "pages": 1,
       "categories": [],
@@ -4265,39 +5027,18 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Swiffy Slider": {
+    "Swagger UI": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Swup": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "SyntaxHighlighter": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Tagboard": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Tawk.to": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Tealium": {
@@ -4307,21 +5048,28 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "Timeago": {
+    "ThemeZee Poseidon": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Twenty Seventeen": {
+    "Themonic Iconic One": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "Twenty Sixteen": {
+    "Tiki Wiki CMS Groupware": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "Twenty Thirteen": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -4332,14 +5080,14 @@
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "UsableNet": {
+    "Useberry": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "Varify": {
@@ -4349,56 +5097,28 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "VideoJS": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "WP Portfolio": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "WPForms": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "Windows Server": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "WookMark": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "X-Clacks-Overhead": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "YUI": {
+    "Vercel Analytics": {
       "pages": 1,
       "categories": [],
       "by_country": {
         "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "gunicorn": {
+    "WEN Themes Education Hub": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "WP Portfolio": {
+      "pages": 1,
+      "categories": [],
+      "by_country": {
+        "USA_EDU_MASTER_SUBDOMAINS": 1
+      }
+    },
+    "WookMark": {
       "pages": 1,
       "categories": [],
       "by_country": {
@@ -4426,46 +5146,25 @@
         "USA_EDU_MASTER": 1
       }
     },
-    "mod_jk": {
+    "lighttpd": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
-    "mod_wsgi": {
+    "otrs": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "pdfmake": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     },
     "slideout": {
       "pages": 1,
       "categories": [],
       "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "timeago": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
-      }
-    },
-    "waitForImages": {
-      "pages": 1,
-      "categories": [],
-      "by_country": {
-        "USA_EDU_MASTER": 1
+        "USA_EDU_MASTER_SUBDOMAINS": 1
       }
     }
   },
