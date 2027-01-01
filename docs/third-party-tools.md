@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
+_Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
 
-**153** scan batches run
+**155** scan batches run
 
-**9,791** of **23,552** available pages scanned (**41.6%** coverage)
-**8,899** of **9,791** scanned pages were reachable (**90.9%**)
-**6,551** reachable pages loaded at least one third-party script (**73.6%** of reachable)
-**9,773** known third-party service loads identified
+**10,638** of **23,552** available pages scanned (**45.2%** coverage)
+**9,734** of **10,638** scanned pages were reachable (**91.5%**)
+**7,040** reachable pages loaded at least one third-party script (**72.3%** of reachable)
+**10,379** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -21,8 +21,8 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 
 | Country | Scanned | Available | Reachable | URLs with 3rd-Party JS | Known Service Loads | Last Scan |
 |---------|---------|-----------|-----------|------------------------|--------------------|----------|
-| Usa Edu Master | 3,749 | 3,763 | 2,866 | 2,399 | 4,258 | 2026-12-30 |
-| Usa Edu Master Subdomains | 7,587 | 19,689 | 7,196 | 5,096 | 7,300 | 2026-12-30 |
+| Usa Edu Master | 3,749 | 3,763 | 2,867 | 2,400 | 4,258 | 2026-12-31 |
+| Usa Edu Master Subdomains | 8,708 | 19,689 | 8,218 | 5,725 | 8,166 | 2026-12-31 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -32,46 +32,46 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | cdnjs (Cloudflare CDN) | **2,041** |
-| 2 | Google Analytics (GA4) | **1,652** |
-| 3 | jsDelivr CDN | **1,286** |
-| 4 | Google Tag Manager | **993** |
-| 5 | jQuery | **927** |
-| 6 | Font Awesome | **811** |
-| 7 | Google Hosted Libraries | **647** |
-| 8 | Google reCAPTCHA | **398** |
-| 9 | unpkg CDN | **290** |
-| 10 | Bootstrap | **216** |
-| 11 | OneTrust | **118** |
-| 12 | Facebook Pixel | **74** |
-| 13 | HubSpot | **71** |
-| 14 | Cookiebot | **50** |
-| 15 | Adobe Dynamic Tag Management / Launch | **47** |
-| 16 | Sentry | **46** |
+| 1 | cdnjs (Cloudflare CDN) | **2,164** |
+| 2 | Google Analytics (GA4) | **1,707** |
+| 3 | jsDelivr CDN | **1,384** |
+| 4 | Google Tag Manager | **1,054** |
+| 5 | jQuery | **968** |
+| 6 | Font Awesome | **892** |
+| 7 | Google Hosted Libraries | **686** |
+| 8 | Google reCAPTCHA | **414** |
+| 9 | unpkg CDN | **320** |
+| 10 | Bootstrap | **238** |
+| 11 | OneTrust | **122** |
+| 12 | Facebook Pixel | **92** |
+| 13 | HubSpot | **78** |
+| 14 | Cookiebot | **53** |
+| 15 | Sentry | **49** |
+| 16 | Adobe Dynamic Tag Management / Launch | **47** |
 | 17 | Cloudflare Turnstile / Challenge | **38** |
-| 18 | Zendesk | **29** |
-| 19 | Stripe | **12** |
+| 18 | Zendesk | **31** |
+| 19 | Stripe | **14** |
 | 20 | Google Analytics (Universal) | **11** |
 
 ### Top Service Categories
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **4,264** |
-| 2 | Analytics | **1,798** |
-| 3 | JavaScript Library | **1,574** |
-| 4 | Tag Manager | **1,040** |
-| 5 | Icon Library | **811** |
-| 6 | Security | **436** |
-| 7 | CAPTCHA | **398** |
-| 8 | UI Framework | **216** |
-| 9 | Cookie Consent | **170** |
-| 10 | Advertising | **76** |
-| 11 | CRM | **71** |
-| 12 | Marketing | **71** |
-| 13 | Error Tracking | **46** |
-| 14 | Customer Support | **29** |
-| 15 | Chat | **29** |
+| 1 | CDN | **4,554** |
+| 2 | Analytics | **1,872** |
+| 3 | JavaScript Library | **1,654** |
+| 4 | Tag Manager | **1,101** |
+| 5 | Icon Library | **892** |
+| 6 | Security | **452** |
+| 7 | CAPTCHA | **414** |
+| 8 | UI Framework | **238** |
+| 9 | Cookie Consent | **177** |
+| 10 | Advertising | **94** |
+| 11 | CRM | **78** |
+| 12 | Marketing | **78** |
+| 13 | Error Tracking | **49** |
+| 14 | Customer Support | **31** |
+| 15 | Chat | **31** |
 
 📥 Machine-readable results: [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json)
 

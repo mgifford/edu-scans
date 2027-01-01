@@ -5,13 +5,13 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
+_Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
 
-**72** scan batches run
+**73** scan batches run
 
 **16,097** of **23,552** available pages scanned (**68.3%** coverage)
-**7,550** pages with technology detections (**46.9%** of scanned)
-**674** unique technologies identified
+**9,591** pages with technology detections (**59.6%** of scanned)
+**709** unique technologies identified
 
 ---
 
@@ -20,7 +20,7 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
 | Usa Edu Master | 3,749 | 2,793 | 3,763 | 2026-12-29 |
-| Usa Edu Master Subdomains | 16,091 | 5,664 | 19,689 | 2026-12-30 |
+| Usa Edu Master Subdomains | 16,091 | 8,893 | 19,689 | 2026-12-31 |
 | Usa Edu Top100 | 100 | 91 | 100 | 2026-12-29 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable technology data (JSON)](technology-data.json).
@@ -31,36 +31,36 @@ _Stats as of 2026-12-31 02:50 UTC — last scan: 2026-12-30_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **4,721** |  |
-| 2 | Google Tag Manager | **4,556** |  |
-| 3 | HSTS | **4,272** |  |
-| 4 | Bootstrap | **2,046** |  |
-| 5 | Google Analytics | **1,883** |  |
-| 6 | Cloudflare | **1,653** |  |
-| 7 | Nginx | **1,617** |  |
-| 8 | jQuery Migrate | **1,483** |  |
-| 9 | HTTP/3 | **1,405** |  |
-| 10 | Apache HTTP Server | **1,318** |  |
-| 11 | Adobe Fonts | **1,185** |  |
-| 12 | Typekit | **1,185** |  |
-| 13 | Yoast SEO | **1,020** |  |
-| 14 | Varnish | **939** |  |
-| 15 | cdnjs | **892** |  |
-| 16 | jsDelivr | **866** |  |
-| 17 | Font Awesome | **864** |  |
-| 18 | Drupal | **812** |  |
-| 19 | jQuery UI | **745** |  |
-| 20 | IIS | **740** |  |
-| 21 | jQuery CDN | **720** |  |
-| 22 | Slick | **712** |  |
-| 23 | PHP | **695** |  |
-| 24 | YouTube | **653** |  |
-| 25 | Pantheon | **612** |  |
-| 26 | Modernizr | **610** |  |
-| 27 | WordPress | **527** |  |
-| 28 | Google Hosted Libraries | **511** |  |
-| 29 | Lightbox | **498** |  |
-| 30 | WordPress Block Editor | **469** |  |
+| 1 | jQuery | **5,744** |  |
+| 2 | Google Tag Manager | **5,502** |  |
+| 3 | HSTS | **5,319** |  |
+| 4 | Bootstrap | **2,427** |  |
+| 5 | Google Analytics | **2,156** |  |
+| 6 | Nginx | **2,078** |  |
+| 7 | Cloudflare | **1,879** |  |
+| 8 | Apache HTTP Server | **1,811** |  |
+| 9 | jQuery Migrate | **1,759** |  |
+| 10 | HTTP/3 | **1,640** |  |
+| 11 | Adobe Fonts | **1,412** |  |
+| 12 | Typekit | **1,412** |  |
+| 13 | Yoast SEO | **1,187** |  |
+| 14 | Varnish | **1,187** |  |
+| 15 | Drupal | **1,058** |  |
+| 16 | cdnjs | **1,039** |  |
+| 17 | Font Awesome | **1,035** |  |
+| 18 | jsDelivr | **1,002** |  |
+| 19 | jQuery UI | **924** |  |
+| 20 | jQuery CDN | **905** |  |
+| 21 | PHP | **874** |  |
+| 22 | Slick | **848** |  |
+| 23 | IIS | **829** |  |
+| 24 | Modernizr | **788** |  |
+| 25 | Pantheon | **761** |  |
+| 26 | YouTube | **750** |  |
+| 27 | WordPress | **655** |  |
+| 28 | Google Hosted Libraries | **621** |  |
+| 29 | Amazon CloudFront | **600** |  |
+| 30 | WordPress Block Editor | **571** |  |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json) · [Download as CSV](technology-data.csv)
 
