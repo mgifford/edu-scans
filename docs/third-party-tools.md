@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
+_Stats as of 2027-01-02 02:44 UTC — last scan: 2027-01-01_
 
-**155** scan batches run
+**157** scan batches run
 
 **10,638** of **23,552** available pages scanned (**45.2%** coverage)
 **9,734** of **10,638** scanned pages were reachable (**91.5%**)
 **7,040** reachable pages loaded at least one third-party script (**72.3%** of reachable)
-**10,379** known third-party service loads identified
+**10,339** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -21,8 +21,8 @@ _Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
 
 | Country | Scanned | Available | Reachable | URLs with 3rd-Party JS | Known Service Loads | Last Scan |
 |---------|---------|-----------|-----------|------------------------|--------------------|----------|
-| Usa Edu Master | 3,749 | 3,763 | 2,867 | 2,400 | 4,258 | 2026-12-31 |
-| Usa Edu Master Subdomains | 8,708 | 19,689 | 8,218 | 5,725 | 8,166 | 2026-12-31 |
+| Usa Edu Master | 3,749 | 3,763 | 2,867 | 2,400 | 4,258 | 2027-01-01 |
+| Usa Edu Master Subdomains | 9,331 | 19,689 | 8,664 | 6,053 | 8,736 | 2027-01-01 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
 
@@ -32,23 +32,23 @@ _Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | cdnjs (Cloudflare CDN) | **2,164** |
-| 2 | Google Analytics (GA4) | **1,707** |
-| 3 | jsDelivr CDN | **1,384** |
-| 4 | Google Tag Manager | **1,054** |
-| 5 | jQuery | **968** |
-| 6 | Font Awesome | **892** |
-| 7 | Google Hosted Libraries | **686** |
-| 8 | Google reCAPTCHA | **414** |
-| 9 | unpkg CDN | **320** |
-| 10 | Bootstrap | **238** |
+| 1 | cdnjs (Cloudflare CDN) | **2,161** |
+| 2 | Google Analytics (GA4) | **1,698** |
+| 3 | jsDelivr CDN | **1,377** |
+| 4 | Google Tag Manager | **1,046** |
+| 5 | jQuery | **969** |
+| 6 | Font Awesome | **889** |
+| 7 | Google Hosted Libraries | **683** |
+| 8 | Google reCAPTCHA | **411** |
+| 9 | unpkg CDN | **319** |
+| 10 | Bootstrap | **237** |
 | 11 | OneTrust | **122** |
 | 12 | Facebook Pixel | **92** |
-| 13 | HubSpot | **78** |
+| 13 | HubSpot | **77** |
 | 14 | Cookiebot | **53** |
 | 15 | Sentry | **49** |
 | 16 | Adobe Dynamic Tag Management / Launch | **47** |
-| 17 | Cloudflare Turnstile / Challenge | **38** |
+| 17 | Cloudflare Turnstile / Challenge | **37** |
 | 18 | Zendesk | **31** |
 | 19 | Stripe | **14** |
 | 20 | Google Analytics (Universal) | **11** |
@@ -57,18 +57,18 @@ _Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **4,554** |
-| 2 | Analytics | **1,872** |
-| 3 | JavaScript Library | **1,654** |
-| 4 | Tag Manager | **1,101** |
-| 5 | Icon Library | **892** |
-| 6 | Security | **452** |
-| 7 | CAPTCHA | **414** |
-| 8 | UI Framework | **238** |
-| 9 | Cookie Consent | **177** |
+| 1 | CDN | **4,540** |
+| 2 | Analytics | **1,863** |
+| 3 | JavaScript Library | **1,652** |
+| 4 | Tag Manager | **1,093** |
+| 5 | Icon Library | **889** |
+| 6 | Security | **448** |
+| 7 | CAPTCHA | **411** |
+| 8 | UI Framework | **237** |
+| 9 | Cookie Consent | **176** |
 | 10 | Advertising | **94** |
-| 11 | CRM | **78** |
-| 12 | Marketing | **78** |
+| 11 | CRM | **77** |
+| 12 | Marketing | **77** |
 | 13 | Error Tracking | **49** |
 | 14 | Customer Support | **31** |
 | 15 | Chat | **31** |

@@ -8,11 +8,11 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 19,940 scanned pages. Legacy only: 5,975 (30.0%), Modern only: 41 (0.2%), Mixed: 3,038 (15.2%), No Social: 10,815 (54.2%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 205.468,138.198 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,975 (30.1%)</title></path>
-<path d="M 120,110 L 205.468,138.198 A 90,90 0 0,1 205.096,139.304 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 41 (0.2%)</title></path>
-<path d="M 120,110 L 205.096,139.304 A 90,90 0 0,1 144.737,196.534 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 3,038 (15.3%)</title></path>
-<path d="M 120,110 L 144.737,196.534 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 10,815 (54.4%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 19,940 scanned pages. Legacy only: 5,977 (30.0%), Modern only: 41 (0.2%), Mixed: 3,039 (15.2%), No Social: 10,827 (54.3%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 205.491,138.130 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 5,977 (30.1%)</title></path>
+<path d="M 120,110 L 205.491,138.130 A 90,90 0 0,1 205.119,139.236 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 41 (0.2%)</title></path>
+<path d="M 120,110 L 205.119,139.236 A 90,90 0 0,1 144.842,196.504 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 3,039 (15.3%)</title></path>
+<path d="M 120,110 L 144.842,196.504 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 10,827 (54.5%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
 <text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (30.1%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
@@ -20,26 +20,26 @@ layout: page
 <rect x="20" y="260" width="14" height="14" fill="#7856ff"/>
 <text x="40" y="271" font-size="11" font-family="sans-serif" fill="#333">Mixed (15.3%)</text>
 <rect x="20" y="282" width="14" height="14" fill="#cccccc"/>
-<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (54.4%)</text>
+<text x="40" y="293" font-size="11" font-family="sans-serif" fill="#333">No Social (54.5%)</text>
 </svg>
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2027-01-01 02:52 UTC — last scan: 2026-12-31_
+_Stats as of 2027-01-02 02:44 UTC — last scan: 2027-01-01_
 
-**76** scan batches run
+**77** scan batches run
 
 **16,097** of **23,552** available pages scanned (**68.3%** coverage)
-**15,187** of **16,097** scanned pages were reachable (**94.3%**)
+**15,188** of **16,097** scanned pages were reachable (**94.4%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
 | 🐦 Twitter | **3,323** | 20.6% | 21.9% |
-| ✖ X | **1,360** | 8.4% | 9.0% |
-| 👍 Facebook | **6,279** | 39.0% | 41.3% |
-| 💼 LinkedIn | **4,485** | 27.9% | 29.5% |
+| ✖ X | **1,361** | 8.5% | 9.0% |
+| 👍 Facebook | **6,281** | 39.0% | 41.4% |
+| 💼 LinkedIn | **4,486** | 27.9% | 29.5% |
 
 **Modern / open social media** (decentralised or open platforms):
 
@@ -60,7 +60,7 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 
 | Rank | Country | Sovereignty Score | No Social | Modern Only | Legacy Exposure | Tier |
 |------|---------|:-----------------:|:---------:|:-----------:|:---------------:|------|
-| 1 | Usa Edu Master Subdomains | 63.4% | 9,588 | 33 | 42.1% | 🥉 Growing |
+| 1 | Usa Edu Master Subdomains | 63.4% | 9,600 | 33 | 42.1% | 🥉 Growing |
 | 2 | Usa Edu Master | 42.0% | 1,195 | 8 | 86.1% | 🥉 Growing |
 | 3 | Usa Edu Top100 | 35.2% | 32 | 0 | 90.1% | ⚠️ Legacy-heavy |
 
@@ -73,9 +73,9 @@ Countries ranked by **Digital Sovereignty Score** — the percentage of reachabl
 | Country | Scanned | Available | Reachable | Sov. Score | No Social | Legacy-only | Twitter | X | Facebook | LinkedIn | Modern | Mixed | Bluesky | Mastodon | Scan Period |
 |---------|---------|-----------|-----------|:----------:|-----------|-------------|---------|---|----------|----------|--------|-------|---------|----------|-------------|
 | Usa Edu Master | 3,749 | 3,763 | 2,867 | 42.0% | 1,195 | 1,527 | 1,241 | 479 | 2,459 | 1,717 | 8 | 967 | 60 | 953 | Oct 2026 – Dec 2026 |
-| Usa Edu Master Subdomains | 16,091 | 19,689 | 15,182 | 63.4% | 9,588 | 4,413 | 3,315 | 1,358 | 6,266 | 4,479 | 33 | 2,022 | 124 | 2,012 | Oct 2026 – Dec 2026 |
+| Usa Edu Master Subdomains | 16,091 | 19,689 | 15,183 | 63.4% | 9,600 | 4,415 | 3,315 | 1,359 | 6,268 | 4,480 | 33 | 2,023 | 124 | 2,013 | Oct 2026 – Jan 2027 |
 | Usa Edu Top100 | 100 | 100 | 91 | 35.2% | 32 | 35 | 48 | 28 | 82 | 65 | 0 | 49 | 9 | 45 | Oct 2026 – Dec 2026 |
-| **Total** | **19,940** | **23,552** | **18,140** | **59.8%** | **10,815** | **5,975** | **4,604** | **1,865** | **8,807** | **6,261** | **41** | **3,038** | **193** | **3,010** | — |
+| **Total** | **19,940** | **23,552** | **18,141** | **59.9%** | **10,827** | **5,977** | **4,604** | **1,866** | **8,809** | **6,262** | **41** | **3,039** | **193** | **3,011** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/edu-scans/actions/workflows/generate-scan-progress.yml).
 
